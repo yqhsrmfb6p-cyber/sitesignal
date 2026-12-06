@@ -25,6 +25,14 @@ Full write-up: **SiteSignal — Methodology** (Claude doc).
 
 AUC is the chance that a county which got a new site ranks above one that didn't (0.5 is random).
 
+## Energy cost simulator
+
+The dashboard also compares what a data center would pay for electricity in any two states: IT capacity, utilization,
+PUE, price growth and planning horizon are inputs, and it shows annual and lifetime cost, the non-IT overhead and the
+savings between the two states. Prices are EIA's 2025 average retail rates by state (industrial or commercial), built by
+`src/build_state_prices_json.py`; the formulas are those in `src/energy_calculator.py`. It leaves out demand charges,
+negotiated large-load contracts, taxes and capital costs.
+
 ## What it can't do
 
 It can't predict a parcel, a company or a date. It can't see private deals before any public record exists. Its probabilities run low during the current boom, so use the ranking.
@@ -38,6 +46,8 @@ All of these are public and free:
 - **Power:** EIA-860 (2013–2025) and HIFLD transmission lines and substations.
 - **Labels:** state air permits (VA DEQ, GA EPD, OR DEQ), Texas TDLR TABS and the Texas Comptroller, and EPA ICIS-Air for the other states.
 - **Incentives:** Texas Ch. 380/381 agreements and Ch. 312 abatements, Indiana IEDC, Illinois DCEO, the Ohio Tax Credit Authority, Wisconsin WEDC, and Louisiana FastLane and LED.
+- **Washington, Oregon, Iowa (signals only):** WA Ecology data center approval orders, local filings and reported construction starts, added by hand each month (Step 171).
+- **Electricity prices:** EIA Electric Power Annual, average retail price by state and sector (data for 2025).
 
 The `data/` folder (about 1.5 GB) is not part of the code. Each notebook downloads or reads its own sources; files collected by hand from state portals are in `data/raw/`, and each file names its source in its header.
 
