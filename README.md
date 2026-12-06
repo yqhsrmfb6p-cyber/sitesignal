@@ -7,7 +7,7 @@ SiteSignal ranks all 3,144 U.S. counties using only free public data. It has two
 - **A forecast model.** A logistic regression on a few county features: population (size, density, growth, people within 100 km), past and nearby data center sites, and high-voltage substations within 50 km. It ranks counties well in established markets.
 - **A watch list.** Dated public records showing a project is under way or being prepared: state and local incentive deals, construction permits and registrations, and power plants proposed for data centers. It covers the model's blind spot, which is rural megacampuses.
 
-Full write-up: **SiteSignal — Methodology** (Claude doc).
+Full write-up: **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**: the question, data, labels, model, where it fails, the watch list, the incentive tests and the prospective test.
 
 ## Results so far
 
@@ -27,7 +27,7 @@ AUC is the chance that a county which got a new site ranks above one that didn't
 
 ## Energy cost simulator
 
-The dashboard also compares what a data center would pay for electricity in any two states: IT capacity, utilization,
+The project's private dashboard also has an energy cost simulator. It compares what a data center would pay for electricity in any two states: IT capacity, utilization,
 PUE, price growth and planning horizon are inputs, and it shows annual and lifetime cost, the non-IT overhead and the
 savings between the two states. Prices are EIA's 2025 average retail rates by state (industrial or commercial), built by
 `src/build_state_prices_json.py`; the formulas are those in `src/energy_calculator.py`. It leaves out demand charges,
