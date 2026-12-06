@@ -1,0 +1,373 @@
+{
+ "rows": [
+  {
+   "state": "AL",
+   "state_name": "Alabama",
+   "industrial_cents_kwh": 7.73,
+   "commercial_cents_kwh": 14.6,
+   "data_year": 2025
+  },
+  {
+   "state": "AK",
+   "state_name": "Alaska",
+   "industrial_cents_kwh": 19.86,
+   "commercial_cents_kwh": 22.35,
+   "data_year": 2025
+  },
+  {
+   "state": "AZ",
+   "state_name": "Arizona",
+   "industrial_cents_kwh": 8.05,
+   "commercial_cents_kwh": 12.45,
+   "data_year": 2025
+  },
+  {
+   "state": "AR",
+   "state_name": "Arkansas",
+   "industrial_cents_kwh": 6.69,
+   "commercial_cents_kwh": 10.76,
+   "data_year": 2025
+  },
+  {
+   "state": "CA",
+   "state_name": "California",
+   "industrial_cents_kwh": 20.96,
+   "commercial_cents_kwh": 26.16,
+   "data_year": 2025
+  },
+  {
+   "state": "CO",
+   "state_name": "Colorado",
+   "industrial_cents_kwh": 9.02,
+   "commercial_cents_kwh": 12.37,
+   "data_year": 2025
+  },
+  {
+   "state": "CT",
+   "state_name": "Connecticut",
+   "industrial_cents_kwh": 18.43,
+   "commercial_cents_kwh": 22.92,
+   "data_year": 2025
+  },
+  {
+   "state": "DE",
+   "state_name": "Delaware",
+   "industrial_cents_kwh": 9.62,
+   "commercial_cents_kwh": 12.68,
+   "data_year": 2025
+  },
+  {
+   "state": "DC",
+   "state_name": "District of Columbia",
+   "industrial_cents_kwh": 14.82,
+   "commercial_cents_kwh": 20.43,
+   "data_year": 2025
+  },
+  {
+   "state": "FL",
+   "state_name": "Florida",
+   "industrial_cents_kwh": 8.91,
+   "commercial_cents_kwh": 11.53,
+   "data_year": 2025
+  },
+  {
+   "state": "GA",
+   "state_name": "Georgia",
+   "industrial_cents_kwh": 7.88,
+   "commercial_cents_kwh": 11.53,
+   "data_year": 2025
+  },
+  {
+   "state": "HI",
+   "state_name": "Hawaii",
+   "industrial_cents_kwh": 31.45,
+   "commercial_cents_kwh": 36.31,
+   "data_year": 2025
+  },
+  {
+   "state": "ID",
+   "state_name": "Idaho",
+   "industrial_cents_kwh": 7.88,
+   "commercial_cents_kwh": 9.29,
+   "data_year": 2025
+  },
+  {
+   "state": "IL",
+   "state_name": "Illinois",
+   "industrial_cents_kwh": 9.63,
+   "commercial_cents_kwh": 13.1,
+   "data_year": 2025
+  },
+  {
+   "state": "IN",
+   "state_name": "Indiana",
+   "industrial_cents_kwh": 8.66,
+   "commercial_cents_kwh": 13.7,
+   "data_year": 2025
+  },
+  {
+   "state": "IA",
+   "state_name": "Iowa",
+   "industrial_cents_kwh": 7.15,
+   "commercial_cents_kwh": 10.84,
+   "data_year": 2025
+  },
+  {
+   "state": "KS",
+   "state_name": "Kansas",
+   "industrial_cents_kwh": 8.04,
+   "commercial_cents_kwh": 11.19,
+   "data_year": 2025
+  },
+  {
+   "state": "KY",
+   "state_name": "Kentucky",
+   "industrial_cents_kwh": 6.78,
+   "commercial_cents_kwh": 11.75,
+   "data_year": 2025
+  },
+  {
+   "state": "LA",
+   "state_name": "Louisiana",
+   "industrial_cents_kwh": 6.18,
+   "commercial_cents_kwh": 11.19,
+   "data_year": 2025
+  },
+  {
+   "state": "ME",
+   "state_name": "Maine",
+   "industrial_cents_kwh": 14.88,
+   "commercial_cents_kwh": 20.86,
+   "data_year": 2025
+  },
+  {
+   "state": "MD",
+   "state_name": "Maryland",
+   "industrial_cents_kwh": 12.52,
+   "commercial_cents_kwh": 14.72,
+   "data_year": 2025
+  },
+  {
+   "state": "MA",
+   "state_name": "Massachusetts",
+   "industrial_cents_kwh": 19.04,
+   "commercial_cents_kwh": 23.1,
+   "data_year": 2025
+  },
+  {
+   "state": "MI",
+   "state_name": "Michigan",
+   "industrial_cents_kwh": 8.51,
+   "commercial_cents_kwh": 14.48,
+   "data_year": 2025
+  },
+  {
+   "state": "MN",
+   "state_name": "Minnesota",
+   "industrial_cents_kwh": 9.31,
+   "commercial_cents_kwh": 12.35,
+   "data_year": 2025
+  },
+  {
+   "state": "MS",
+   "state_name": "Mississippi",
+   "industrial_cents_kwh": 7.28,
+   "commercial_cents_kwh": 13.2,
+   "data_year": 2025
+  },
+  {
+   "state": "MO",
+   "state_name": "Missouri",
+   "industrial_cents_kwh": 8.25,
+   "commercial_cents_kwh": 10.46,
+   "data_year": 2025
+  },
+  {
+   "state": "MT",
+   "state_name": "Montana",
+   "industrial_cents_kwh": 7.03,
+   "commercial_cents_kwh": 11.88,
+   "data_year": 2025
+  },
+  {
+   "state": "NE",
+   "state_name": "Nebraska",
+   "industrial_cents_kwh": 8.05,
+   "commercial_cents_kwh": 8.5,
+   "data_year": 2025
+  },
+  {
+   "state": "NV",
+   "state_name": "Nevada",
+   "industrial_cents_kwh": 8.09,
+   "commercial_cents_kwh": 9.21,
+   "data_year": 2025
+  },
+  {
+   "state": "NH",
+   "state_name": "New Hampshire",
+   "industrial_cents_kwh": 16.82,
+   "commercial_cents_kwh": 20.11,
+   "data_year": 2025
+  },
+  {
+   "state": "NJ",
+   "state_name": "New Jersey",
+   "industrial_cents_kwh": 13.79,
+   "commercial_cents_kwh": 16.53,
+   "data_year": 2025
+  },
+  {
+   "state": "NM",
+   "state_name": "New Mexico",
+   "industrial_cents_kwh": 5.85,
+   "commercial_cents_kwh": 11.01,
+   "data_year": 2025
+  },
+  {
+   "state": "NY",
+   "state_name": "New York",
+   "industrial_cents_kwh": 9.87,
+   "commercial_cents_kwh": 20.97,
+   "data_year": 2025
+  },
+  {
+   "state": "NC",
+   "state_name": "North Carolina",
+   "industrial_cents_kwh": 7.79,
+   "commercial_cents_kwh": 10.22,
+   "data_year": 2025
+  },
+  {
+   "state": "ND",
+   "state_name": "North Dakota",
+   "industrial_cents_kwh": 7.59,
+   "commercial_cents_kwh": 7.36,
+   "data_year": 2025
+  },
+  {
+   "state": "OH",
+   "state_name": "Ohio",
+   "industrial_cents_kwh": 8.39,
+   "commercial_cents_kwh": 11.58,
+   "data_year": 2025
+  },
+  {
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "industrial_cents_kwh": 6.14,
+   "commercial_cents_kwh": 9.09,
+   "data_year": 2025
+  },
+  {
+   "state": "OR",
+   "state_name": "Oregon",
+   "industrial_cents_kwh": 8.2,
+   "commercial_cents_kwh": 9.8,
+   "data_year": 2025
+  },
+  {
+   "state": "PA",
+   "state_name": "Pennsylvania",
+   "industrial_cents_kwh": 9.34,
+   "commercial_cents_kwh": 12.42,
+   "data_year": 2025
+  },
+  {
+   "state": "RI",
+   "state_name": "Rhode Island",
+   "industrial_cents_kwh": 21.4,
+   "commercial_cents_kwh": 23.4,
+   "data_year": 2025
+  },
+  {
+   "state": "SC",
+   "state_name": "South Carolina",
+   "industrial_cents_kwh": 7.26,
+   "commercial_cents_kwh": 11.18,
+   "data_year": 2025
+  },
+  {
+   "state": "SD",
+   "state_name": "South Dakota",
+   "industrial_cents_kwh": 8.65,
+   "commercial_cents_kwh": 10.61,
+   "data_year": 2025
+  },
+  {
+   "state": "TN",
+   "state_name": "Tennessee",
+   "industrial_cents_kwh": 6.59,
+   "commercial_cents_kwh": 12.87,
+   "data_year": 2025
+  },
+  {
+   "state": "TX",
+   "state_name": "Texas",
+   "industrial_cents_kwh": 6.35,
+   "commercial_cents_kwh": 8.56,
+   "data_year": 2025
+  },
+  {
+   "state": "UT",
+   "state_name": "Utah",
+   "industrial_cents_kwh": 8.45,
+   "commercial_cents_kwh": 10.06,
+   "data_year": 2025
+  },
+  {
+   "state": "VT",
+   "state_name": "Vermont",
+   "industrial_cents_kwh": 12.23,
+   "commercial_cents_kwh": 19.78,
+   "data_year": 2025
+  },
+  {
+   "state": "VA",
+   "state_name": "Virginia",
+   "industrial_cents_kwh": 9.49,
+   "commercial_cents_kwh": 9.95,
+   "data_year": 2025
+  },
+  {
+   "state": "WA",
+   "state_name": "Washington",
+   "industrial_cents_kwh": 7.0,
+   "commercial_cents_kwh": 10.97,
+   "data_year": 2025
+  },
+  {
+   "state": "WV",
+   "state_name": "West Virginia",
+   "industrial_cents_kwh": 8.11,
+   "commercial_cents_kwh": 11.73,
+   "data_year": 2025
+  },
+  {
+   "state": "WI",
+   "state_name": "Wisconsin",
+   "industrial_cents_kwh": 8.94,
+   "commercial_cents_kwh": 13.06,
+   "data_year": 2025
+  },
+  {
+   "state": "WY",
+   "state_name": "Wyoming",
+   "industrial_cents_kwh": 8.65,
+   "commercial_cents_kwh": 9.53,
+   "data_year": 2025
+  }
+ ],
+ "meta": [
+  {
+   "label": "build_state_prices_json.py",
+   "value": "\"\"\"Build data/dashboard/state_prices.json for the dashboard's Energy cost simulator (Step 171).\n\nReads data/processed/state_electricity_prices.csv, which Notebook 04 parsed from EIA's Electric Power Annual\n(https://www.eia.gov/electricity/annual/secrev-map.php; data for 2025, released 2026-10-21): average retail price\nof electricity by state and sector, in cents per kWh. Keeps the 50 states and DC.\n\"\"\"\nimport csv, json\nfrom pathlib import Path\n\nroot = Path(__file__).resolve().parent.parent\nrows = []\nwith open(root / \"data/processed/state_electricity_prices.csv\", newline=\"\") as f:\n    for r in csv.DictReader(f):\n        rows.append({\"state\": r[\"state\"], \"state_name\": r[\"state_name\"],\n                     \"industrial_cents_kwh\": float(r[\"industrial_cents_kwh\"]),\n                     \"commercial_cents_kwh\": float(r[\"commercial_cents_kwh\"]),\n                     \"data_year\": int(r[\"energy_data_year\"])})\nrows.sort(key=lambda r: r[\"state_name\"])\nmeta = [{\"label\": \"build_state_prices_json.py\", \"value\": Path(__file__).read_text(), \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"state_electricity_prices.csv (EIA Electric Power Annual, data for 2025)\"}]\nout = root / \"data/dashboard/state_prices.json\"\nout.write_text(json.dumps({\"rows\": rows, \"meta\": meta}, indent=1))\nprint(len(rows), \"states;\", rows[0], \"->\", out)\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "state_electricity_prices.csv (EIA Electric Power Annual, data for 2025)"
+  }
+ ]
+}
