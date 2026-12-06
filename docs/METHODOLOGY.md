@@ -95,6 +95,8 @@ The rate in those rural counties rose about 8×, against about 3× elsewhere. Ru
 
 **Decision:** keep the current model, and cover this segment with dated public records of those deals: the watch list.
 
+**More labels didn't fix it either (Step 172).** Indiana and Ohio incentive approvals were added as training labels (60 positive county-years, including rural megacampuses), and each state was scored only by a model that hadn't trained on it. Texas got worse: AUC fell from 0.848 to 0.814, and from 0.66 to 0.56 in rural counties; a county-level bootstrap puts both drops below zero. Indiana's small gain (+0.009) was within noise. The likely reason: 85% of the new positives are non-rural, mostly suburban Columbus, so the model leaned harder on population and turned its high-voltage substation weight negative. The model stays as it is (`32_six_state_retrain.py`, `data/processed/six_state_retrain_test.csv`).
+
 ## Signals and the watch list
 
 The watch list flags counties where a dated public record says a data center project is under way or being prepared, whatever the model's rank. As of 2026-12-06, 140 counties have a live signal and 113 are on the list; 98 of those rank below 100 nationally.

@@ -83,6 +83,7 @@ src/               energy_calculator.py (for the planned energy-cost simulator)
 | 26–27, 29 | Indiana and Ohio checks; megacampus features |
 | 28, 30 | Frozen-snapshot scoring; audit fixes (reruns the main steps offline) |
 | 31 | Incentive signal backtest |
+| 32 | Six-state retrain test (Step 172; not adopted) |
 
 ## Running it
 

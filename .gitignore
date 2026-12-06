@@ -37,3 +37,4 @@ data/processed/*
 # Plotly HTML maps: each embeds its own ~4.8 MB copy of plotly.js (61.5 MB in all).
 # The notebooks regenerate them.
 visualizations/*.html
+!data/processed/six_state_retrain_test.csv

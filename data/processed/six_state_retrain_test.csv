@@ -1,0 +1,15 @@
+experiment,held_out,labels,train,AUC,avg_precision,rural_AUC,new_market_AUC,positives,rural_positives,county_years
+reproduce IN test,IN,all,VA/GA/OR/TX,0.689,0.127,0.385,0.704,21,7,644
+reproduce OH test,OH,all,VA/GA/OR/TX,0.842,0.318,0.579,0.764,53,9,1056
+Indiana held out,IN,all,VA/GA/OR/TX,0.694,0.127,0.403,0.709,21,7,644
+Indiana held out,IN,all,VA/GA/OR/TX + OH,0.699,0.126,0.432,0.714,21,7,644
+Ohio held out,OH,all,VA/GA/OR/TX,0.842,0.319,0.578,0.764,53,9,1056
+Ohio held out,OH,all,VA/GA/OR/TX + IN,0.839,0.314,0.573,0.759,53,9,1056
+Texas held out,TX,all,VA/GA/OR,0.848,0.446,0.663,0.729,93,32,2032
+Texas held out,TX,all,VA/GA/OR + IN + OH,0.812,0.433,0.553,0.677,93,32,2032
+Indiana held out,IN,clean,VA/GA/OR/TX,0.835,0.081,0.715,0.861,15,2,644
+Indiana held out,IN,clean,VA/GA/OR/TX + OH,0.846,0.083,0.812,0.872,15,2,644
+Ohio held out,OH,clean,VA/GA/OR/TX,0.855,0.289,0.745,0.791,45,7,1056
+Ohio held out,OH,clean,VA/GA/OR/TX + IN,0.854,0.281,0.746,0.789,45,7,1056
+Texas held out,TX,clean,VA/GA/OR,0.848,0.446,0.663,0.729,93,32,2032
+Texas held out,TX,clean,VA/GA/OR + IN + OH,0.814,0.427,0.56,0.682,93,32,2032
