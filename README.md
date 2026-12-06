@@ -37,6 +37,10 @@ savings between the two states. Prices are EIA's 2025 average retail rates by st
 `src/build_state_prices_json.py`; the formulas are those in `src/energy_calculator.py`. It leaves out demand charges,
 negotiated large-load contracts, taxes and capital costs.
 
+![Energy cost simulator comparing Virginia and Texas: 100 MW IT load, PUE 1.3, 10 years; Texas costs $368.9M less](docs/energy-cost-simulator.png)
+
+*Default comparison: a 100 MW data center (90% utilization, PUE 1.3, 3% yearly price growth) would pay $368.9M less for electricity over 10 years in Texas than in Virginia, at 2025 industrial rates.*
+
 ## What it can't do
 
 It can't predict a parcel, a company or a date. It can't see private deals before any public record exists. Its probabilities run low during the current boom, so use the ranking.
