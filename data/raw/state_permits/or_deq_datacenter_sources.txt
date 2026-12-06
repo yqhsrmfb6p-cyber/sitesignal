@@ -1,0 +1,27 @@
+source_no|source_name|plant_site|city|county|permit_no|permit_type|first_doc_year|first_permit_doc_year|last_doc_year
+25-0007|Amazon Data Services, Inc.|AWS Environmental - PDX01|BOARDMAN|MORROW|25-0007-ST-01|Standard ACDP|2013|2018|2023
+25-0008|Amazon Data Services, Inc.|AWS Environmental - PDX04|Boardman|MORROW|25-0008-ST-01|Standard ACDP|2013|2018|2023
+25-0029|Amazon Data Services, Inc.|PDX 62|BOARDMAN|MORROW|25-0029-ST-01|Standard ACDP|2018|2018|2023
+25-0059|Amazon Data Services, Inc.|AWS Environmental - PDX90|BOARDMAN|MORROW|25-0059-ST-01|Standard ACDP|2019|2019|2023
+25-0062|Amazon Data Services, Inc.|PDX 109|BOARDMAN|MORROW|25-0062-ST-01|Standard ACDP|2021|2021|2023
+25-0063|Amazon Data Services, Inc.|PDX 178|Boardman|MORROW|25-0063-ST-01|Standard ACDP|2023|2023|2023
+25-0067|Amazon Data Services, Inc.|AWS Environmental - PDX170|BOARDMAN|MORROW|25-0067-ST-01|Standard ACDP|2024|2024|2024
+30-0028|Amazon Data Services, Inc.|PDX02|UMATILLA|UMATILLA|30-0028-ST-01|Standard ACDP|2014|2018|2023
+30-0054|Amazon Data Services, Inc.|AWS Environmental - PDX80|HERMISTON|UMATILLA|30-0054-ST-01|Standard ACDP|2018|2018|2024
+30-0071|Amazon Data Services, Inc.|PDX 63|HERMISTON|UMATILLA|30-0071-ST-01|Standard ACDP|2018|2018|2023
+30-0086|Amazon Data Services, Inc.|PDX130|UMATILLA|UMATILLA|30-0086-ST-01|Standard ACDP|2021|2021|2023
+30-0121|Amazon Data Services, Inc.|AWS Environmental - PDX194|HERMISTON|UMATILLA|30-0121-ST-01|Standard ACDP|2024|2024|2024
+30-0123|Amazon Data Services, Inc.|PDX138|HERMISTON|UMATILLA|30-0123-ST-01|Standard ACDP|2023|2023|2023
+07-0046|Apple Inc.|Prineville Data Center|PRINEVILLE|CROOK|07-0046-ST-01|Standard ACDP|2013|2019|2024
+07-0037|Vitesse, LLC (Meta)|Prineville|PRINEVILLE|CROOK|07-0037-ST-01|Standard ACDP|2012|2018|2024
+34-0157|Stack Infrastructure, Inc.|dba: PORL01|Hillsboro|WASHINGTON|34-0157-ST-01|Standard ACDP|2022|2022|2023
+34-0183|STACK Infrastructure, Inc.|SI POR02 ABS, LLC|Hillsboro|WASHINGTON|34-0183-SI-01|Simple ACDP|2018|2018|2023
+34-0245|SI POR03A-C, LLC|SI POR03A-C (formerly STACK/SI PORL02)|HILLSBORO|WASHINGTON|34-0245-ST-01|Standard ACDP|2021|2021|2023
+34-0336|Aligned Data Centers (PDX) PropCo, LLC|Aligned Data Center PDX01|HILLSBORO|WASHINGTON|34-0336-ST-01|Standard ACDP|2024|2024|2024
+34-0222|QTS Investment Properties Hillsboro, LLC||Hillsboro|WASHINGTON|34-0222-ST-01|Standard ACDP|2020|2020|2023
+34-0235|NTT Global Data Centers HI, LLC||Hillsboro|WASHINGTON|34-0235-ST-01|Standard ACDP|2020|2020|2024
+34-0083|Flexential Colorado Corp.|Hillsboro-1 Data Center (Bldg C-100)|Hillsboro|WASHINGTON|34-0083-18-01|General ACDP Type 18|2011|2022|2023
+34-0241|Flexential Colorado Corp|Hillsboro-2 data center|Hillsboro|WASHINGTON|34-0241-SI-01|Simple ACDP|2020|2020|2023
+34-0244|Flexential Colorado Corp.|Hillsboro-3 Data Center|Hillsboro|WASHINGTON|34-0244-ST-01|Standard ACDP|2021|2021|2023
+34-0251|Flexential Corp|Hillsboro 4/5 Data Center Facility|Hillsboro|WASHINGTON|34-0251-ST-01|Standard ACDP|2024|2024|2024
+26-0479|H5 Fund IV, LLC|H5 Data Centers|PORTLAND|MULTNOMAH|26-0479-18-01|General ACDP Type 18|2023|2023|2023

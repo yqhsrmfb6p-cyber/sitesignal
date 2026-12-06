@@ -1,0 +1,21 @@
+{
+  "snapshot": "2026-12-03",
+  "as_of": "2026-11-30",
+  "window": "new data center site starting 2026-12-01 through 2028-11-30",
+  "model": "Logistic Model A + HV substations within 50 km, trained on VA/GA/OR/TX labels (Steps 139/145/148)",
+  "watch_list": "Steps 147/149 + incentive deals (151 TX, 152 IN)",
+  "files": {
+    "early_warning_watchlist_national.csv": {
+      "rows": 89,
+      "sha256": "55d69fb9d27e382a6ca0c5dd327df57dc2277ee1ba3b0abc8b200790349196b8"
+    },
+    "forecast_2026_12_four_states.csv": {
+      "rows": 582,
+      "sha256": "63c322facce2370df8debb26edb6e245b9b110892c7ce64ff33564f9cc15b6aa"
+    },
+    "forecast_2026_12_national.csv": {
+      "rows": 3144,
+      "sha256": "79e21ed573daf3c69a8e38662e91d8f99a03ea741964544bcf76dc62f2c6f277"
+    }
+  }
+}

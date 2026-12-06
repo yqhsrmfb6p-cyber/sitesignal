@@ -1,0 +1,9 @@
+# Step 160 (2026-12-03): crypto-mining sites that were converted to AI/HPC data centers.
+# Name-based crypto flags are LIFTED for records at these sites dated on or after ai_from (each checked against a source).
+# Records before ai_from stay excluded as crypto. Sites not listed here keep the crypto flag.
+state,pattern,ai_from,basis,source
+TX,RIOT ROCKDALE|^RIOT$,2025-01-01,Riot converting Rockdale (Milam) to AI: AMD lease then 191 MW frontier-AI-lab lease,https://www.datacenterdynamics.com/en/news/riot-platforms-agrees-191mw-20-year-lease-agreement-with-anthropic-worth-91bn-report/
+TX,RIOT CORSICANA,2025-06-01,Riot Corsicana (Navarro) full-site AI lease (LOI Q2 2026; 15-year lease Q3 2026),https://cryptobriefing.com/riot-platforms-q3-revenue-corsicana-lease/
+TX,CEDARVALE|NSCALE,2025-10-01,Ionic Digital Cedarvale (Ward) leased in full to AI cloud Nscale (Oct 2025),https://www.davispolk.com/experience/ionic-digital-2-billion-lease-agreement-hyperscale-data-center-nscale
+GA,CORE SCIENTIFIC-DALTON,2024-06-01,Core Scientific Dalton rebuilt to host CoreWeave AI GPUs,https://epoch.ai/data/ai-data-centers/directory/coreweave-dalton-1-2
+UT,JOULE CAPITAL,2025-08-01,Joule Capital Partners Millard County campus is an AI data center (groundbreaking Nov 2025),https://www.ksl.com/article/51402125/groundbreaking-for-new-millard-county-artificial-intelligence-data-center

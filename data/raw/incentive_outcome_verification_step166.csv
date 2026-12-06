@@ -1,0 +1,36 @@
+# Step 166: non-EPA check of the 29 county-years in Step 165 where an incentive signal had no new EPA air record within 24 months.
+# verdict: new_site_started_in_window (a new data center began construction in the county in the 24 months after prediction_date)
+#          no_new_site (built before the window, expansion of the same campus, reuse of an existing building, or start outside the window)
+#          crypto_excluded (project policy: crypto mining is not a data center label)
+#          not_verified (no public source found for a construction start; NOT counted either way)
+# Only signal county-years were checked, so these verdicts must not be used to re-score the model vs signal head-to-head (it would favor the signal).
+prediction_date,state,county,model_rank_in_state,signal_record,verdict,construction_start,note,source
+2016-12-31,OH,Licking,4,Amazon (Vadata) New Albany campus 2015-05-29,new_site_started_in_window,2017-08,Meta (Facebook) broke ground on its New Albany campus in Licking County (different company from the signal record),https://www.wosu.org/news/2020-02-07/facebook-announces-more-buildings-for-new-albany-campus
+2017-12-31,OH,Licking,4,Meta (Sidecat) New Albany 2017-07-31,new_site_started_in_window,2019-11-01,Google New Albany broke ground (same county; the Meta site itself broke ground Aug 2017 before this prediction date),https://www.constructiondive.com/news/google-starts-construction-on-600m-data-center-in-unlikely-burgeoning-tech/566813/
+2018-12-31,OH,Cuyahoga,4,Progressive Insurance 2018-12-10,not_verified,,enterprise data center; no construction date found,
+2018-12-31,OH,Franklin,1,AEP 2018-06-25,not_verified,,enterprise data center; no construction date found,
+2019-12-31,IN,Lake,2,DX Hammond Opco 2019-04-17,no_new_site,2018-08-16,Digital Crossroad (Hammond) broke ground Aug 2018 - before the incentive record; finished Nov 2020,https://www.datacenterdynamics.com/en/tags/digital-crossroad/
+2019-12-31,OH,Cuyahoga,6,Progressive Insurance 2018-12-10,not_verified,,enterprise data center; no construction date found,
+2019-12-31,OH,Franklin,1,AEP 2018-06-25,not_verified,,enterprise data center; no construction date found,
+2020-12-31,IL,Cook,1,Digital Realty Trust 2020 (IL dates are program-year placeholders),not_verified,,Illinois record does not name the site,
+2020-12-31,IL,DuPage,2,NTT Global Data Centers 2020,not_verified,,CH1 steel topped out Mar 2020 (before window); CH2 opened 2023 but no start date found,https://services.global.ntt/insights/blog/chicago-construction-updates
+2020-12-31,IN,Lake,2,DX Hammond Opco 2019-04-17,not_verified,,June 2021 funding to expand the existing Hammond campus (expansion; no new-site start found),https://www.datacenterdynamics.com/en/tags/digital-crossroad/
+2020-12-31,OH,Hamilton,4,Kroger 2020-07-27,not_verified,,exemption covers enterprise data centers in Blue Ash (Hamilton Co.) and the city of Hamilton (Butler Co.); no construction dates,https://ir.kroger.com/news/news-details/2020/Kroger-Approved-for-15-year-Data-Center-Tax-Exemption-by-Ohio-Tax-Credit-Authority/default.aspx
+2021-12-31,IL,Cook,1,Digital Realty Trust 2021,not_verified,,Illinois record does not name the site,
+2021-12-31,IL,DeKalb,13,Goldframe LLC 2021 (Meta DeKalb),no_new_site,2020-06,Meta DeKalb under construction since June 2020 - before the incentive record; Jan 2022 work was added buildings on the same campus,https://shawlocal.com/daily-chronicle/news/2022/04/27/meta-expands-dekalb-data-center-totaling-1b-investment
+2021-12-31,IL,DuPage,2,NTT Global Data Centers 2020,not_verified,,CH2 opened 2023 (same campus); no start date found,https://itasca.com/2279/NTT
+2021-12-31,OH,Fairfield,8,Google Lancaster campus 2021-07-01,new_site_started_in_window,by 2023-05,construction already underway when announced May 2023,https://www.constructiondive.com/news/google-plans-2-new-data-centers-ohio-columbus-lancaster/649470/
+2021-12-31,OH,Franklin,1,Google Columbus (Hartman Farm) 2021-07-01,new_site_started_in_window,by 2023-05,construction already underway when announced May 2023,https://www.constructiondive.com/news/google-plans-2-new-data-centers-ohio-columbus-lancaster/649470/
+2021-12-31,OH,Hamilton,4,Kroger 2020-07-27,not_verified,,see 2020 row,
+2021-12-31,OH,Monroe,88,Ohio River Partners 2021-08-23 (Long Ridge),crypto_excluded,,Long Ridge exemption (Good Jobs First: Ohio River Partners Shareholder LLC; Monroe; 2021); site offered for hyperscale and blockchain mining; MARA crypto site now operating there,https://subsidytracker.goodjobsfirst.org/subsidy-tracker/oh-ohio-river-partners-shareholder-llc
+2021-12-31,OH,Union,14,Amazon Warner Road campus 2021-02-20,not_verified,,Building 1 operational 2023 - start date not found (may be before or inside the window),https://cleanview.co/data-centers/ohio/3295/aws-warner-road-building-1
+2022-12-31,IL,DeKalb,13,Goldframe LLC 2021 (Meta DeKalb),no_new_site,2020-06,same campus already built; no new site,https://shawlocal.com/daily-chronicle/news/2022/04/27/meta-expands-dekalb-data-center-totaling-1b-investment
+2022-12-31,OH,Delaware,3,Cologix 2022-08-29,no_new_site,2025-06,Cologix Lewis Center groundbreaking June 2025 - 30 months after this prediction date (outside the window),https://columbusconstruction.org/?p=5066
+2022-12-31,OH,Monroe,88,Ohio River Partners 2021-08-23 (Long Ridge),crypto_excluded,,see 2021 row,
+2022-12-31,OH,Union,17,Amazon Warner Road campus 2021-02-20,no_new_site,,buildings 2-4 operational 2024-2025 are expansion of the same campus,https://cleanview.co/data-centers/ohio/3298/aws-warner-road-building-4
+2023-12-31,IL,Lake,6,Chirisa Volo LLC 2023,no_new_site,,reuse of the former HSBC 160000 sq ft data center at 300 S Fish Lake Rd; YLO-02 is an addition,https://baxtel.com/news/bidding-in-illinois-for-an-unoccupied-hsbc-capitalone-facility
+2023-12-31,IN,Clark,12,Blocke LLC 2023-12-11 ($3.2B),new_site_started_in_window,2024-01,Meta Jeffersonville (Clark County) began construction Jan 2024; no source names Blocke LLC as Meta - county outcome verified but the link to the record is not,https://www.constructionequipmentguide.com/meta-to-build-800m-data-center-in-indiana/63906
+2023-12-31,IN,Fulton,76,Digital Egg Investments 2023-06-22,not_verified,,no public information found on the company or a site,
+2023-12-31,IN,Miami,70,Digital Egg Investments 2023-07-18,not_verified,,no public information found on the company or a site,
+2023-12-31,OH,Delaware,3,Cologix 2022-08-29,new_site_started_in_window,2025-06,Cologix Lewis Center groundbreaking June 2025,https://columbusconstruction.org/?p=5066
+2023-12-31,OH,Erie,79,Aligned Data 2023-09-25,new_site_started_in_window,2024-01-15,Aligned NEO-01 broke ground Jan 15 2024 (Perkins Township),https://www.datacenterdynamics.com/en/tags/eerie-county/

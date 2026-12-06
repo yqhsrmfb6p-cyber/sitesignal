@@ -1,0 +1,26 @@
+# Ohio sites built under the three STATEWIDE data center tax exemptions (Amazon/Vadata 2014, Meta/Sidecat 2017,
+# Google/Montauk 2018). These agreements cover every site the company builds in Ohio, so new campuses never get
+# their own Tax Credit Authority approval and are missing from oh_tca_data_center_exemptions.csv (Step 159b).
+# contract_date = the earliest DATED public record found for the site (announcement, rezoning, local tax
+# agreement, land purchase or permit); contract_status says which, and how precise the date is.
+# Compiled 2026-12-03 from news and agency sources listed per row. Sites with no dated public record
+# (e.g. Google Lima, Allen County; Amazon Industrial Parkway, Jerome Twp, separate from Warner Rd) are not included.
+state,project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs,source
+OH,SW-A1,Amazon (Vadata) - Dublin campus,Dublin,Franklin,2015-05-29,announced (3 campuses; Fortune 2015-05-29),,,,https://fortune.com/2015/05/29/ohio-amazon-data-center
+OH,SW-A2,Amazon (Vadata) - Hilliard campus,Hilliard,Franklin,2015-05-29,announced (3 campuses; Fortune 2015-05-29),,,,https://fortune.com/2015/05/29/ohio-amazon-data-center
+OH,SW-A3,Amazon (Vadata) - New Albany campus,New Albany,Licking,2015-05-29,announced (3 campuses; Fortune 2015-05-29),,,,https://fortune.com/2015/05/29/ohio-amazon-data-center
+OH,SW-A4,Amazon - Warner Road campus,Jerome Township,Union,2021-02-20,rezoning approved (Marysville Journal-Tribune 2021-02-20),200000000,,,https://marysvillejt.com/2021/02/20/rezoning-approved-for-amazon-data-center
+OH,SW-A5,Amazon - Sunbury campus,Sunbury,Delaware,2024-11-15,announced Nov 2024 (month precision; DCD),2000000000,,,https://datacenterdynamics.com/en/news/aws-gets-go-ahead-for-data-center-campus-in-marysville-ohio
+OH,SW-A6,Amazon - Jefferson Township campus,Jefferson Township,Fayette,2024-11-22,first reported as under consideration (DCD 2024-11-22); land bought Dec 2024; CRA approved,5000000000,,,https://www.datacenterdynamics.com/en/tags/jefferson-township/
+OH,SW-A7,Amazon - Marysville Innovation Park,Marysville,Union,2025-03-11,announced with CRA agreement (Spectrum News 2025-03-11),1000000000,,,https://spectrumnews1.com/oh/columbus/news/2025/03/11/amazon-to-invest--1-billion-into-marysville/
+OH,SW-A8,Amazon - Sprigg Township campus (Buck Canyon),Manchester,Adams,2026-02-15,US Army Corps site-work approval Feb 2026 (month precision; Baxtel),10000000000,,,https://baxtel.com/data-center/amazon-manchester-oh
+OH,SW-A9,Amazon - Perry Township campus (Panattoni),Canton,Stark,2026-04-15,Amazon named as end user Apr 2026 (month precision; Baxtel citing Canton Repository),,,,https://baxtel.com/data-center/amazon-perry-township
+OH,SW-A10,Amazon (Prologis) - Trenton campus,Trenton,Butler,2026-07-09,local abatement approval reported 2026-07-09 (SAVRN),,,,https://savrn.com/data-center-capital-atlas/ohio
+OH,SW-A11,Amazon - Project Galaxy,Sidney,Shelby,2026-08-04,site demolition began 2026-08-04 (SAVRN); CRA 30 yrs,3000000000,,,https://savrn.com/data-center-capital-atlas/ohio
+OH,SW-A12,Amazon - Wilmington campus,Wilmington,Clinton,2026-08-28,proposed with CRA (reported by Dayton Daily News by late Aug 2026; date = upper bound),4000000000,,,https://www.daytondailynews.com/local/trillion-dollar-tech-companies-getting-billions-in-state-local-tax-breaks/article_61697bd7-06a5-56ae-8d62-ee63177111f4.html
+OH,SW-M1,Meta (Sidecat) - New Albany campus,New Albany,Licking,2017-07-31,statewide TCA agreement date (site announced 2017),750000000,,,https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_data_centers_1/meetings/cmte_h_data_centers_1_2026-06-11-1000_1440/submissions/dcteprojectssummary.pdf
+OH,SW-M2,Meta - Bowling Green Data Center,Middleton Township,Wood,2025-04-09,announced (JobsOhio 2025-04-09),800000000,,,https://www.jobsohio.com/newsroom/news-press/regional-growth-partnership-and-jobsohio-welcome-meta-to-northwest-ohio-with-new-800-million-data-center-announcement
+OH,SW-M3,Meta (J5 LLC / Shaytura) - Project Klondike,Piqua,Miami,2025-11-12,city approval with tax exemptions Nov 2025 (DCD 2025-11-12),1000000000,,,https://www.datacenterdynamics.com/en/tags/piqua/
+OH,SW-G1,Google (Montauk) - New Albany campus,New Albany,Licking,2018-12-10,statewide TCA agreement date (groundbreaking 2019),600000000,,,https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_data_centers_1/meetings/cmte_h_data_centers_1_2026-06-11-1000_1440/submissions/dcteprojectssummary.pdf
+OH,SW-G2,Google - Columbus (Hartman Farm) campus,Columbus,Franklin,2021-07-01,land purchase announced 2021 (year precision); build announced 2023-05-03,,,,https://www.wkyc.com/article/news/local/ohio/google-announcement-ohio-governor-mike-dewine/95-8f5d43c2-d17e-4957-bfd0-52e1359e91f0
+OH,SW-G3,Google - Lancaster campus,Lancaster,Fairfield,2021-07-01,land purchase announced 2021 (year precision); build announced 2023-05-03,,,,https://www.wkyc.com/article/news/local/ohio/google-announcement-ohio-governor-mike-dewine/95-8f5d43c2-d17e-4957-bfd0-52e1359e91f0

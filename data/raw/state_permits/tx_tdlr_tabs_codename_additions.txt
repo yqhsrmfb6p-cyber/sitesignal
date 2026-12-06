@@ -1,0 +1,61 @@
+# Source: TDLR TABS, the 4,000 largest registered projects by estimated cost (all >= $40M), collected 2026-12-03.
+# Step 146 data-center fingerprint (name words, developer names, codename + generic building, cost) flagged 319
+# candidates; these are the ones judged to be data centers that the "data center" name search had missed.
+# Columns: project_number|project_name|facility_name|registered|est_start|county|city|est_cost_musd|why
+TABS2027005763|Core Scientific - Hunt|Core Scientific - Hunt|2026-11-13|2026-11-24|Hunt|Quinlan|1300|developer name
+TABS2026014893|Galaxy Helios Phase 2|Helios 3|2026-03-13|2026-04-06|Dickens|Afton|1300|developer name
+TABS2026014894|Galaxy Helios Phase 2|Helios 4|2026-03-13|2026-07-15|Dickens|Afton|1300|developer name
+TABS2027006560|Galaxy Helios Phase 3|Helios 5|2026-11-23|2026-11-02|Dickens|Afton|1300|developer name
+TABS2026014892|Galaxy Helios Phase 2|Helios 2|2026-03-13|2026-03-13|Dickens|Afton|900|developer name
+TABS2025012175|Helios Light Speed|Helios|2025-02-18|2025-03-30|Dickens|Afton|800|developer name
+TABS2026008297|Abilene Building 9|Building 9 Core & Shell (CS)|2025-12-17|2026-02-21|Taylor|Abilene|6300|campus name (cost as registered)
+TABS2026008318|Abilene Building 10|Building 10 Core & Shell (CS)|2025-12-17|2026-03-11|Taylor|Abilene|6300|campus name (cost as registered)
+TABS2024023596|Project Ludicrous Building 1|Project Ludicrous Building 1|2024-07-22|2024-06-01|Taylor|Abilene|292|codename at Abilene campus
+TABS2025000049|Project Ludicrous|Building 2|2024-09-03|2024-09-24|Taylor|Abilene|292|codename at Abilene campus
+TABS2026026121|AUS02|AUS02 (Building 2)|2026-07-24|2026-08-28|Bell|Temple|780|site code
+TABS2024017783|DFW04-01.01|DFW04-01.01|2024-05-06|2024-09-01|Tarrant|Fort Worth|545|site code
+TABS2024017792|DFW04-02.01|DFW04-02.01|2024-05-06|2024-09-01|Tarrant|Fort Worth|545|site code
+TABS2024017800|DFW04-03.01|DFW04-03.01|2024-05-06|2024-09-01|Tarrant|Fort Worth|495|site code
+TABS2024017805|DFW02-01|DFW02-01|2024-05-06|2024-07-22|Dallas|Garland|481|site code
+TABS2024017809|DFW02-02|DFW02-02|2024-05-06|2024-07-22|Dallas|Garland|454|site code
+TABS2027002755|DFW02B|DFW02B|2026-10-05|2027-03-01|Dallas|Lancaster|540|site code
+TABS2025010772|STACK - DFW02A|DFW02A|2025-01-30|2025-05-21|Dallas|Lancaster|79.7|developer name
+TABS2026026013|DFW20A|DFW20A|2026-07-23|2026-03-02|Freestone|Fairfield|500|site code
+TABS2026026016|DFW20B|DFW20B|2026-07-23|2026-05-02|Freestone|Fairfield|500|site code
+TABS2026026017|DFW20C|DFW20C|2026-07-23|2026-08-02|Freestone|Fairfield|500|site code
+TABS2027000488|Digital Garland Campus|DFW45|2026-09-08|2026-06-01|Dallas|Garland|300|developer campus
+TABS2026014266|Digital Garland Campus|DFW40|2026-03-05|2026-05-06|Dallas|Garland|140|developer campus
+TABS2025000114|Digital Garland|DFW37|2024-09-03|2025-03-01|Dallas|Garland|120|developer campus
+TABS2022026326|Digital Realty - Project Gold Lewisville|Digital Realty - Project Gold Lewisville|2022-08-16|2022-11-01|Denton|Lewisville|59.4|developer name
+TABS2023002649|Digital Realty-Project Gold Garland|Digital Realty|2022-10-06|2023-02-01|Dallas|Garland|59.4|developer name
+TABS2026008166|HICKS FIELD DFW11|DFW 11|2025-12-16|2026-01-26|Tarrant|Fort Worth|280|site code
+TABS2026019235|ACS DFW 13 Hicks Field|DFW 13|2026-05-04|2026-01-05|Tarrant|Fort Worth|100|site code
+TABS2025014250|serverfarm - CTX2|serverfarm|2025-03-14|2025-07-11|Harris|Houston|137|developer name
+TABS2025014265|serverfarm - HTX2|serverfarm|2025-03-14|2025-07-11|Harris|Hockley|137|developer name
+TABS2026018130|Edged Dallas|DFW1-2|2026-04-20|2026-07-16|Dallas|Irving|177.8|developer name
+TABS2027000903|Edged Energy - Project Outpost Building 2|Outpost Building 2|2026-09-14|2026-11-01|Tarrant|Fort Worth|300|developer name
+TABS2022014205|Southlake Data Hall Campus|VzW Mew Building|2022-03-16|2022-04-04|Tarrant|Southlake|187.7|"data hall"
+TABS2027000824|Project Hyper - Childress|Childress Building 1|2026-09-11|2026-07-06|Childress|Childress|2400|codename + generic buildings + cost
+TABS2027002494|Project Hyper - Spur Building 1|Spur Building 1|2026-10-01|2027-01-31|Kent|Jayton|2400|codename + generic buildings + cost
+TABS2025027064|Project Llano|Building 1 TI|2025-08-29|2025-09-05|Armstrong|Claude|500|codename + generic buildings + cost
+TABS2025026455|Llano Building 1|Llano Building 1|2025-08-21|2025-08-25|Armstrong|Claude|292|codename + generic buildings + cost
+TABS2027003019|Project Kati II|MFE-A-Kati2 - Building 1|2026-10-07|2026-10-08|Willacy|Raymondville|471.8|codename matches Comptroller "Project Kati II" (Soluna)
+TABS2027002962|Project Longhorn - Building One|Project Longhorn - Building One|2026-10-07|2026-11-30|Bastrop|Cedar Creek|366|codename (Cedar Creek campus)
+TABS2026025053|Project Rise 1A|Project Rise 1A|2026-07-11|2026-03-31|Wilbarger|Vernon|500|codename matches Comptroller "Rise Data Center" (Google)
+TABS2022017728|Project Pasca|Project Pasca|2022-04-28|2023-09-05|Bell|Temple|880|codename + cost (Temple)
+EABPRJB5816441|PROJECT ERNST|BUILDING 4.1|2015-05-22|2014-10-01|Tarrant|Fort Worth|219|codename matches Comptroller "Winner LLC d/b/a Ernst LLC" (2015)
+EABPRJB7806673|PROJECT ERNST|BUILDING 3|2016-12-14|2017-01-01|Tarrant|Fort Worth|300|codename matches Comptroller "Winner LLC d/b/a Ernst LLC"
+EABPRJB8802056|PROJECT ERNST|BUILDING 5-6|2017-10-10|2017-11-01|Tarrant|Fort Worth|531|codename matches Comptroller "Winner LLC d/b/a Ernst LLC"
+TABS2021007378|Project Whisper|SAT 6|2021-01-12|2021-01-11|Comal|San Marcos|62|codename + SAT site code
+EABPRJB6807299|MICROSOFT SAT 09|SAT 09|2015-12-29|2016-01-01|Bexar|San Antonio|90|developer name
+EABPRJB6807304|MICROSOFT SAT10|SAT 10|2015-12-29|2016-01-01|Bexar|San Antonio|90|developer name
+EABPRJB8824650|MICROSOFT SAT11-14|SAT11-14|2018-08-24|2018-10-01|Medina|San Antonio|62|developer name
+TABS2020003260|Microsoft SN7 Phase 2|Microsoft SN7 Colo 2 (full build out) & Colo 3 (shell & in)|2019-10-16|2019-11-01|Bexar|San Antonio|77|developer name
+TABS2024013318|SAT 16|SAT 16|2024-03-07|2024-08-01|Bexar|San Antonio|215|site code
+TABS2025001197|SAT 17|SAT 17|2024-09-17|2025-02-25|Bexar|San Antonio|215|site code
+TABS2021012189|SAT46|SAT46|2021-03-29|2021-05-01|Bexar|San Antonio|140|site code
+TABS2022014899|STREAM AUSTIN DALTON LANE|STREAM AUSTIN DALTON LANE - BUILDING 4|2022-03-24|2022-06-15|Travis|Austin|67.3|developer name
+TABS2022020307|STREAM CEDARPORT|STREAM|2022-05-31|2022-06-30|Harris|Baytown|56|developer name
+EABPRJB7821872|QUALITY TECH SERVICES DFW DC3|QTS DFW DC3|2017-07-25|2017-08-01|Dallas|Irving|86|developer name
+TABS2025016099|CyrusOne DFW8 / Core & Shell|DFW8|2025-04-07|2025-07-01|Tarrant|Fort Worth|275|developer name
+TABS2025001810|CyrusOne DFW7 / Shell and Upfit|DFW7|2024-09-25|2024-10-22|Tarrant|Fort Worth|200|developer name

@@ -1,0 +1,57 @@
+# Step 160 (2026-12-03): county lookups for Comptroller records whose county was "unknown" or a "not verified" guess.
+# Each row was looked up individually. confidence: verified = official filing (TDLR TABS) or operator/financing document names the county;
+# medium = trade press / tracker names the county; unresolved = not found -> record is EXCLUDED (listed in the step output).
+# Step 161 (2026-12-03): TDLR TABS searched by project/facility name for Goldeneye, Flamingo, Quest, Lightning, MAFA, Ranger, Innomatrix - no data center registration found; these stay unresolved.
+data_center,county,confidence,basis,source
+Stingray,Andrews,medium,Cipher Digital Stingray campus near Andrews; leased to AWS,https://thenextweb.com/news/cipher-digital-810m-junk-bond-amazon-data-center-texas
+Cottonwood Data Center,Reeves,medium,Core Scientific Pecos campus (Cottonwood 1 & 2) on FM 2119 NW of Pecos,https://baxtel.com/data-center/core-scientific-pecos-tx
+Lincoln Rackhouse,Collin,medium,CoreWeave at Lincoln Rackhouse 1000 Coit Rd Plano,https://www.datacentermap.com/usa/texas/dallas/coreweave-plano/
+Rise Data Center,Wilbarger,verified,TABS Rise 2A owner Platon Investments LLC; Location County Wilbarger,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026025297
+Cinco Data Center,Medina,verified,Rowan Cinco LLC project financing for data center in Medina County,https://www.davispolk.com/experience/rowan-551-million-project-financing-medina-county-texas-data-center
+Stampede Data Center,Bell,medium,Rowan Project Stampede in Synergy Park Temple; Polmer LLC occupant,https://baxtel.com/data-center/rowan-aus04
+Project Kati II,Willacy,verified,Soluna Project Kati 2 campus in Willacy County,https://www.barchart.com/story/news/37058172/soluna-and-metrobloks-to-partner-to-unlock-100-mw-of-ai-and-hpc-capacity-at-project-kati-2
+Project Dorothy 3A,Briscoe,medium,Soluna Project Dorothy 3 (STX-01 LLC) near Silverton,https://cleanview.co/data-centers/texas/project-dorothy-3-1028
+STN OD1 - Project Landman,Ector,medium,STN Project Landman south of Odessa; Comptroller registration June 2026,https://baxtel.com/data-centers/stn
+Project Woodrow,Nolan,medium,Crusoe Woodrow Data Center planned in Nolan County (owner Nolan Ranch DC Owner LLC),https://cleanview.co/data-centers/texas/crusoe-woodrow-data-center-2605
+ROMAN,Deaf Smith,medium,Google Project Roman north of Hereford,https://baxtel.com/data-center/google-roman-energy-center
+Hackberry Data Center,Pecos,medium,Hut 8 Hackberry (Silver Basin Digital Infrastructure) in Pecos County,https://baxtel.com/data-center/hut-8-hackberry
+Independence Data Center,Dallas,medium,Core42/Cerebras Dallas AI supercomputer site in Dallas County,https://morethanjustparks.com/data-center-tracker/cerebras-dallas-ai-supercompute-campus-tx--0986a12a-f24e-4b7c-89f3-2862032c539d
+Wurldwide LLC DBA Statue LLC,El Paso,medium,TABS Project Seafox owner Wurldwide LLC; Location County El Paso,https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026017750
+Austin Data Center 2 LLC,Travis,medium,Google Austin DC 2 in Pflugerville (Travis County),https://subtxtpress.github.io/home/projects/tx-data-centers/dashboard
+Winner LLC d/b/a Ernst LLC,Tarrant,verified,TABS PROJECT ERNST buildings in Fort Worth; Location County Tarrant,TDLR TABS EABPRJB5816441
+Project Goodnight,Armstrong,verified,TABS Project Llano owner GN DC1 LLC at 10001 Lima Rd Claude; Location County Armstrong,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026026002
+1102 McKinzie LLC Data Center,Nueces,verified,TABS 1102 McKinzie Rd Corpus Christi; Location County Nueces,https://www.tdlr.texas.gov/TABS/Projects/TABS2023019970
+1242 McKinzie LLC Data Center,Nueces,medium,Adjacent Saxet Energy Park parcel on McKinzie Rd Corpus Christi,https://baxtel.com/data-center/peak-mining-texas-2
+C1 Richardson LLC Data Center,Dallas,verified,TABS CyrusOne DFW6 tenant C1 Richardson LLC at E Lookout Dr Richardson; Location County Dallas,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026022507
+State Farm Richardson Data Center,Dallas,medium,State Farm Richardson (DigiCo DAL1) is 0.08 mi from CyrusOne DFW6 (TABS: Dallas County),https://baxtel.com/data-center/cyrusone-dallas-dfw6
+SDC DFW VIII L.P.,Dallas,verified,TABS Project Fir owner SDC DFW VIII L.P. at 300 S Sunrise Rd Wilmer; Location County Dallas,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026004027
+Project Royse,Hunt,verified,TABS BT Gateway Data Center 4989 County Road 2656 Royse City; Location County Hunt,https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026023619
+Hockley Data Center,Harris,verified,TABS serverfarm HTX2 4801 Betka Rd Hockley; Location County Harris,https://www.tdlr.texas.gov/TABS/Projects/TABS2025014265
+Cutten Data Center,Harris,medium,Serverfarm 15555 Cutten Road Houston,https://www.datacenterdynamics.com/en/tags/15555-cutten-road/
+Long Draw Data Center,Borden,medium,SWI Digital (Genesis Digital Assets) Long Draw site on FM 1054 in Borden County,https://baxtel.com/data-center/swi-digital-long-draw
+Leon Creek,Pecos,medium,SWI Digital Leon Creek parcel near Fort Stockton in Pecos County (was guessed Bexar),https://baxtel.com/data-center/swi-digital-leon-creek
+Lonestar Taproot LLC - Tarbush,Pecos,medium,Tarbush data center is in Pecos (was guessed Ward),https://www.oaoa.com/?p=282206
+Project Sunrise,Stonewall,medium,Crusoe Stonewall County land bank; owner Stonewall DC Owner 1 LLC,https://baxtel.com/data-center/crusoe-stonewall-county
+Project Watertower,Dallas,medium,Yondr Group Dallas Campus listed in Dallas County,https://morethanjustparks.com/data-center-tracker/cerebras-dallas-ai-supercompute-campus-tx--0986a12a-f24e-4b7c-89f3-2862032c539d
+Ranger Data Center,,unresolved,Two candidates: Ranger (Eastland Co.) or Rowan Project Ranger in Temple (Bell Co.); no filing found that settles it,https://baxtel.com/data-center/rowan-ranger
+Flamingo,,unresolved,Amazon; no location found,
+TX4,,unresolved,Vantage Data Centers TX41 LLC; no location found,
+TX5,,unresolved,Vantage Data Centers TX51 LLC; no location found,
+Quest Data Center,,unresolved,Google (Design LLC); no location found,
+Fort Blocks LLC Data Center,,unresolved,no location found (crypto per name list),
+Innomatrix Downing AIDC 1 LLC,,unresolved,no location found,
+MAFA Data Center,,unresolved,no location found,
+Project Lightning,,unresolved,no location found,
+Project Goldeneye,,unresolved,Montera Infrastructure; no location found,
+Bull Data Center,,unresolved,IREN; Sweetwater campuses reported in both Nolan and Fisher counties,
+NADC,,unresolved,Microsoft owner / Chevron occupant 2013; no location found,
+Project Star,,unresolved,3350 Marquis LP; no location found,
+West Texas Data Center,,unresolved,WTDM OZB LLC (crypto per name list); no location found,
+EDC AUSTIN LLC,,unresolved,no location found,
+Polmer LLC Data Center,,unresolved,Polmer LLC (Meta entity) 2022; Meta has Texas sites in Tarrant / Bell / El Paso - not settled,
+East Prairie Ridge 1,Ellis,medium,AREP Power House - Prairie Ridge Phase 1 Owner LP at 881 Miller Rd Midlothian; TABS Location County Ellis,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026016734
+East Prairie Ridge 2,Ellis,medium,same AREP Prairie Ridge campus,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026016734
+East Prairie Ridge 3,Ellis,medium,same AREP Prairie Ridge campus,https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026016734
+Horizon,Childress,medium,IREN Childress site (Horizon 1 AI build),https://datacenterdynamics.com/en/news/iren-plans-75mw-liquid-cooled-ai-data-center-in-texas
+Princeton ProjectCo LLC,Collin,medium,Name places it in Princeton TX which lies in Collin County; no filing found,
+Fort Haskell Data Center,,unresolved,name only (Haskell); no filing or article found,

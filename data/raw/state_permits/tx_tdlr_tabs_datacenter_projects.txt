@@ -1,0 +1,231 @@
+# Source: Texas Department of Licensing and Regulation (TDLR), TABS Architectural Barriers project search
+# https://www.tdlr.texas.gov/TABS/Search  (collected 2026-12-03 via the built-in browser)
+# Queries: Project Name or Facility Name contains "data center" / "datacenter"; Owner Name contains
+#          "Vantage Data" (server matched many data center owners), "CyrusOne", "Compass Datacenters", "QTS", "DataBank".
+# Kept here: Type of Work = New Construction and Estimated Cost >= $5M (225 of 1,033 rows collected).
+# Columns: project_number|project_name|facility_name|registered|est_start|county|city|est_cost_musd|matched_queries
+TABS2027005532|PECOS COUNTY DATA CENTER|Building L|2026-11-10|2027-01-01|Pecos|Fort Stockton|16|pn:data center;own:Vantage Data;own:Stream Data
+TABS2027002808|EG AI RICE CAMPUS DATA CENTER|EG AI RICE CAMPUS|2026-10-05|2026-11-06|Navarro|Rice|5|pn:data center
+TABS2027002672|DAL130 - Data Center|Circle T Ranch DAL130 Campus|2026-10-02|2026-12-01|Tarrant|Westlake|83|pn:data center
+TABS2027000611|Beacon Point Data Center Project|Beacon Point Data Center|2026-09-09|2026-09-28|Nueces|Corpus Christi|399|pn:data center;fn:data center
+TABS2026026959|PECOS COUNTY DATA CENTER|Building C|2026-08-04|2026-08-01|Pecos|Fort Stockton|300|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026026955|PECOS COUNTY DATA CENTER|Building B|2026-08-04|2026-08-01|Pecos|Fort Stockton|300|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026026954|PECOS COUNTY DATA CENTER|Building A|2026-08-04|2026-08-01|Pecos|Fort Stockton|300|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026025594|CONFIDENTIAL DATA CENTER|BUILDING A|2026-07-20|2026-08-01|Floyd|Floydada|300|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026023619|BT Gateway Data Center|BT Gateway Data Center|2026-06-23|2026-08-01|Hunt|Royse City|384|pn:data center;fn:data center
+TABS2026019473|Prime Data Center AUS-01|Prime Data Center AUS01 and AUS02|2026-05-05|2026-06-01|Caldwell|Lockhart|400|pn:data center;fn:data center
+TABS2026017746|FREEBIRD DATA CENTER PHASE 1|DC01|2026-04-15|2025-10-20|Milam|Burlington|470|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026008231|Microsoft SAT82 Data Center|SAT82|2025-12-17|2026-08-13|Medina|Castroville|400|pn:data center
+TABS2026008019|Temple Data Center|TTX03|2025-12-15|2025-12-15|Bell|Temple|197|pn:data center
+TABS2026007451|Data Center THM2A|Data Center 2|2025-12-08|2025-12-01|Haskell|Haskell|350|pn:data center;fn:data center
+TABS2026007415|Sharka Data Center - Building 5|Sharka Data Center - Building 5|2025-12-08|2026-01-28|Ellis|Midlothian|513.7|pn:data center;fn:data center
+TABS2026004413|TRG Datacenters Phase 3|TRG Datacenters|2025-10-28|2025-10-31|Harris|Spring|6.6|pn:data center;fn:data center;pn:datacenter;fn:datacenter
+TABS2026003980|Childress Data Center Campus Upgrades|Childress Operations Building|2025-10-22|2025-10-27|Childress|Childress|15|pn:data center
+TABS2026003003|Vantage Data Centers TX22|TX22|2025-10-09|2025-10-22|Bexar|San Antonio|272.2|pn:data center;own:Vantage Data;own:Stream Data
+TABS2026001400|Stream Data Centers - DFWC1|SDC DFWC1|2025-09-21|2026-04-01|Dallas|Wilmer|300|pn:data center
+TABS2026001234|VANTAGE DATA CENTER (TX12)|TX12|2025-09-18|2025-10-14|Bexar|San Antonio|276.9|pn:data center;own:Vantage Data;own:Stream Data
+TABS2025019833|Data Center THM1A|Data Center 1|2025-05-27|2025-06-18|Haskell|Haskell|350|pn:data center;fn:data center
+TABS2025015318|5MW Temple Data Center|5MW Data Center|2025-03-28|2025-07-14|Bell|Temple|31|pn:data center;fn:data center
+TABS2025012765|SAT89/90 Data Center|SAT89/90 Data Center|2025-02-25|2025-06-01|Medina|Castroville|765|pn:data center;fn:data center
+TABS2025001763|Black Pearl Data Center|Black Pearl Data Center|2024-09-25|2024-08-07|Winkler|Wink|7|pn:data center;fn:data center
+TABS2024025975|EX West Green Data Center|Ex West New MMR's|2024-08-21|2024-12-16|Bexar|San Antonio|15|pn:data center
+TABS2024025831|Willis Data Center|Comcast|2024-08-20|2024-11-01|Montgomery|Willis|7.5|pn:data center
+TABS2024025587|Oppidan 5MW Data Center|Oppidan 5MW Data Center|2024-08-15|2025-01-06|El Paso|El Paso|27.2|pn:data center;fn:data center
+TABS2024023976|SAT82 Data Center|SAT82 Data Center|2024-07-25|2026-04-11|Medina|Castroville|482.6|pn:data center;fn:data center
+TABS2024014529|QTS Data Center|QTS DFW1-DC6|2024-03-24|2024-08-01|Dallas|Irving|152|pn:data center;own:Vantage Data;own:QTS
+TABS2024013301|Sharka Data Center - Building 4|Sharka Data Center|2024-03-07|2024-04-01|Ellis|Midlothian|350|pn:data center;fn:data center
+TABS2024009618|PRIME DATA CENTER|DFW01-02|2024-01-19|2024-08-05|Dallas|Dallas|22|pn:data center
+TABS2024007561|Data Center Building TX11|TX11|2023-12-15|2023-12-15|Bexar|San Antonio|95.8|pn:data center;own:Vantage Data
+TABS2024005974|Vantage Data Centers TX21 Core and Shell +16MW Fit-Out|VDC TX21|2023-11-22|2023-12-11|Bexar|San Antonio|157|pn:data center;own:Vantage Data
+TABS2024004718|Rellis Campus Data and Research Center|Rellis Campus Data and Research Center|2023-11-03|2024-01-01|Brazos|College Station|10|pn:data center;fn:data center
+TABS2024000855|EX West Green Data Center|EX West Green Data Center|2023-09-13|2023-10-02|Bexar|San Antonio|7.4|pn:data center;fn:data center
+TABS2023021880|American Tower Data Center|American Tower Data Center - Highway 90|2023-06-21|2024-09-01|Bexar|San Antonio|15|pn:data center;fn:data center
+TABS2022007939|Temple Data Center|Temple Data Center|2021-12-21|2021-10-11|Bell|Unknown|70|pn:data center;fn:data center;own:Vantage Data
+TABS2022006398|DPN Data Center|DPN Data Center Facility|2021-12-01|2021-12-06|Dickens|Afton|7|pn:data center;fn:data center
+TABS2021019574|Arlington Data Center|Arlington Data Center|2021-07-12|2021-09-01|Tarrant|Arlington|15|pn:data center;fn:data center
+TABS2021016220|PEC Control and Data Center|Pedernales Electric Cooperative Control and Data Center|2021-05-24|2021-08-01|Williamson|Leander|22|pn:data center;fn:data center
+TABS2021015470|School of Data Science and National Security Collaboration Center|School of Data Science and National Security Collaboration Center|2021-05-12|2021-04-23|Bexar|San Antonio|64|pn:data center;fn:data center
+TABS2027001701|Colovore Alliance|Data Center|2026-09-22|2026-12-01|Denton|Fort Worth|430|fn:data center
+TABS2027000200|Colovore Hutto|Data Center|2026-09-02|2026-12-01|Williamson|Hutto|280|fn:data center
+TABS2026023834|PROJECT EAGLE - BUILDING D|Data Center|2026-06-25|2026-08-01|Wharton|Boling|300|fn:data center;own:Vantage Data;own:Stream Data
+TABS2026023832|PROJECT EAGLE - BUILDING C|Data Center|2026-06-25|2026-08-01|Wharton|Boling|300|fn:data center;own:Vantage Data;own:Stream Data
+TABS2026023826|PROJECT EAGLE - BUILDING B|Data Center|2026-06-25|2026-08-01|Wharton|Boling|300|fn:data center;own:Vantage Data;own:Stream Data
+TABS2026023825|PROJECT EAGLE - BUILDING A|Data Center|2026-06-25|2026-08-01|Wharton|Boling|300|fn:data center;own:Vantage Data;own:Stream Data
+TABS2026020144|Project Ditto|Riot Platforms Corsicana Data Center|2026-05-13|2026-04-27|Navarro|Corsicana|400|fn:data center
+TABS2026016734|AREP Power House Grand Prairie|Data Center Building 1|2026-04-02|2026-04-01|Ellis|Midlothian|72.6|fn:data center
+TABS2026014835|Project Pumpkin 3A|Data Center Building 3A|2026-03-12|2026-03-09|Gray|Miami|400|fn:data center
+TABS2026014814|Project Pumpkin 1A|Data Center Building 1A|2026-03-12|2025-12-19|Gray|Miami|400|fn:data center
+TABS2026011989|Project Pumpkin 2A|Data Center Building 2A|2026-02-08|2026-02-06|Gray|Miami|400|fn:data center
+TABS2025013924|AREP Powerhouse Las Colinas|Power House Data Center|2025-03-11|2025-09-23|Dallas|Irving|47|fn:data center
+TABS2025012188|SAT94|SAT94 Data Center|2025-02-18|2025-05-13|Medina|Medina|350|fn:data center
+TABS2025012185|SAT93|SAT93 Data Center|2025-02-18|2025-05-13|Medina|Medina|350|fn:data center
+TABS2023024474|SAT 81 - Package 2|SAT 81 Data Center|2023-07-26|2022-07-28|Medina|Castroville|95|fn:data center
+TABS2023024471|SAT 80 - Package 1|SAT 80 Data Center|2023-07-26|2022-07-28|Medina|Castroville|135|fn:data center
+TABS2023013247|SAT40|SAT40 Data Center|2023-03-03|2023-06-15|Bexar|San Antonio|175.9|fn:data center
+TABS2023010309|Bastrop Project|Data Center|2023-01-26|2022-10-03|Bastrop|Elgin|10|fn:data center
+TABS2023008613|NTT GDCA-PDC TX3|TX3 Data Center|2023-01-03|2023-03-01|Dallas|Garland|110|fn:data center;own:Vantage Data
+TABS2023003319|NTT GDCA-PDC TX2|TX2 Data Center|2022-10-17|2022-11-30|Dallas|Garland|110|fn:data center
+TABS2023000811|Ezell Drive Campus|Data Center|2022-09-13|2023-04-01|Dallas|De Soto|6|fn:data center;own:Vantage Data
+TABS2022026535|SAT15|SAT15 Data Center|2022-08-18|2022-10-01|Bexar|San Antonio|215.9|fn:data center
+TABS2027007064|ESD 2 - Socorro Fire Station #2|Fire Station 2|2026-12-02|2027-01-11|El Paso|Socorro|8.5|
+TABS2027006107|Apex HB3|Apex HB3|2026-11-17|2026-08-31|Hill|Hubbard|400|own:Vantage Data;own:Stream Data
+TABS2027006105|Apex HB4|Apex HB4|2026-11-17|2026-08-31|Hill|Hubbard|400|own:Vantage Data;own:Stream Data
+TABS2027004106|HHS Mexia Patient Care Living Quarters|Texas Health and Human Services Commission|2026-10-21|2027-01-01|Limestone|Mexia|7|
+TABS2027003891|Project Toaster - Core and Shell|Office, Factory, Casting, CUP|2026-10-19|2026-11-16|Travis|Austin|100|
+TABS2027003602|Project Eagle|Building L|2026-10-14|2026-11-01|Wharton|Boling|16|own:Vantage Data;own:Stream Data
+TABS2027002367|Skybox Hutto 4 - Core/Shell|Building 4|2026-09-30|2027-01-20|Williamson|Hutto|550|own:Vantage Data;own:Stream Data
+TABS2027000733|DataBank Red Oak - DFW15 Base Building|DB DFW15|2026-09-10|2027-02-01|Ellis|Red Oak|425|own:Vantage Data;own:Stream Data
+TABS2026028130|Horizon Junction|Building L|2026-08-18|2026-09-01|Floyd|Floydada|16|own:Vantage Data;own:Stream Data
+TABS2026028129|Horizon Junction|Building N|2026-08-18|2026-09-01|Floyd|Floydada|16|own:Vantage Data;own:Stream Data
+TABS2026027681|DataBank Red Oak - DFW14 Base Building|DB DFW14|2026-08-12|2026-12-01|Ellis|Red Oak|325|own:Vantage Data;own:Stream Data
+TABS2026027289|HCESD21 Spring Creek Station 56|Spring Creek Station 56|2026-08-07|2027-01-01|Harris|Tomball|11|
+TABS2026027116|Project Eagle|Building K|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027115|Project Eagle|Building E|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027114|Project Eagle|Building F|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027113|Project Eagle|Building G|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027112|Project Eagle|Building H|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027111|Project Eagle|Building J|2026-08-05|2026-09-01|Wharton|Boling|300|own:Vantage Data;own:Stream Data
+TABS2026027105|Horizon Junction|Building D|2026-08-05|2026-08-01|Floyd|Floydada|300|own:Vantage Data;own:Stream Data
+TABS2026027104|Horizon Junction|Building C|2026-08-05|2026-08-01|Floyd|Floydada|300|own:Vantage Data;own:Stream Data
+TABS2026027103|Horizon Junction|Building B|2026-08-05|2026-08-01|Floyd|Floydada|300|own:Vantage Data;own:Stream Data
+TABS2026026127|Kaufman Co ESD No. 6 Fire Station No. 4|Kaufman Co ESD No. 6 Fire Station No. 4|2026-07-24|2026-11-12|Kaufman|Forney|14|
+TABS2026024548|SUS3 SSD Facility|SUS3 SSD Facility|2026-07-06|2026-08-24|Williamson|Georgetown|48|
+TABS2026024113|Vantage DC Abilene - TX3 - Project Frontier|TX311|2026-06-30|2026-06-01|Shackelford|Abilene|74|own:Vantage Data;own:Stream Data
+TABS2026024112|Vantage DC Abilene - TX3 - Project Frontier|TX310|2026-06-30|2026-06-26|Shackelford|Abilene|945|own:Vantage Data;own:Stream Data
+TABS2026024111|Vantage DC Abilene - TX3 - Project Frontier|TX309|2026-06-29|2026-04-22|Shackelford|Abilene|1161|own:Vantage Data;own:Stream Data
+TABS2026024110|Vantage DC Abilene - TX3 - Project Frontier|TX308|2026-06-29|2026-09-04|Shackelford|Abilene|965|own:Vantage Data;own:Stream Data
+TABS2026024102|Vantage DC Abilene - TX3 - Project Frontier|TX307|2026-06-29|2026-11-13|Shackelford|Abilene|1150|own:Vantage Data;own:Stream Data
+TABS2026024095|Vantage DC Abilene - TX3 - Project Frontier|TX306|2026-06-29|2027-01-22|Shackelford|Abilene|950|own:Vantage Data;own:Stream Data
+TABS2021008977|EX West Green Data Center Phase 2|EX West Green Data Center|2021-02-08|2021-01-31|Bexar|San Antonio|280|pn:data center;fn:data center
+TABS2021001306|FTW4 Data Center|4500 Like Way|2020-09-23|2020-11-07|Tarrant|Fort Worth|6|pn:data center
+TABS2020019741|Compass Datacenters DFW III-I, LLC|DFW III-I|2020-06-29|2019-11-14|Ellis|Red Oak|5|pn:data center;pn:datacenter;own:Vantage Data;own:Compass Datacenters
+TABS2019012848|MDN Sharka Data Center - Building 3|Sharka Data Center|2019-05-30|2019-07-01|Ellis|Midlothian|300|pn:data center;fn:data center
+TABS2019008945|Sharka Data Center - Phase 2|Sharka Data Center|2019-04-09|2019-04-09|Ellis|Midlothian|300|pn:data center;fn:data center
+EABPRJB9805926|RICHARDSON DATA CENTER|RICHARDSON DATA CENTER|2018-11-27|2018-12-01|Collin|Richardson|12|pn:data center;fn:data center
+EABPRJB8824712|SHARKA DATA CENTER|SHARKA DATA CENTER|2018-08-28|2018-10-01|Ellis|Midlothian|300|pn:data center;fn:data center
+EABPRJB8820869|EX WEST GREEN DATA CENTER|EX WEST GREEN DATA CENTER|2018-07-05|2018-08-01|Bexar|San Antonio|22.5|pn:data center;fn:data center
+EABPRJB8816773|EDGECORE DATA CENTERS - COLD SHELL|BUILDING 1 - COLD SHELL|2018-05-09|2018-05-01|Dallas|Richardson|32|pn:data center
+EABPRJB6814671|GCCISD / NEW DATA CENTER|NEW DATA CENTER|2016-04-19|2016-06-01|Harris|Baytown|11.1|pn:data center;fn:data center
+EABPRJB5822665|VIAWEST SHILOH DATA CENTER|VIAWEST SHILOH DATA CENTER|2015-08-26|2015-11-01|Collin|Plano|20|pn:data center;fn:data center
+EABPRJB2809452|STREAM HOUSTON PRIVATE DATA CENTER I|STREAM HOUSTON PRIVATE DATA CENTER I|2012-03-14|2012-05-01|Montgomery|The Woodlands|35|pn:data center;fn:data center
+EABPRJB2807214|SMU DATA CENTER|SMU DATA CENTER|2012-02-01|2012-03-01|Dallas|Dallas|12.5|pn:data center;fn:data center
+EABPRJB1816627|WTX MODULAR DATA CENTER|WTX MODULAR DATA CENTER|2011-08-11|2011-08-01|Dallas|Richardson|17|pn:data center;fn:data center
+EABPRJB1815124|PARKING GARAGE/DATA CENTER|PARKING GARAGE/DATA CENTER|2011-07-13|2011-09-01|Hays|San Marcos|12.3|pn:data center;fn:data center
+EABPRJB0802199|CISCO SYSTEMS DATA CENTER|CISCO SYSTEMS DATA CENTER|2009-10-21|2009-10-01|Collin|Allen|85|pn:data center;fn:data center
+TABS2021019686|SAT14 - Phase 4|SAT14 Data Center|2021-07-13|2021-10-01|Bexar|San Antonio|27.2|fn:data center
+TABS2021019588|SAT14 - Phase 3|SAT14 Data Center|2021-07-12|2021-10-01|Bexar|San Antonio|31.3|fn:data center
+TABS2021019471|SAT14 - Phase 2|SAT14 Data Center|2021-07-09|2021-10-01|Bexar|San Antonio|26.8|fn:data center
+TABS2021019142|SAT14 - Phase 1|SAT14 Data Center|2021-07-06|2021-10-01|Bexar|San Antonio|154.9|fn:data center
+EABPRJB7824091|DFW II A|COMPASS DATACENTER DFW II A|2017-08-28|2017-09-01|Collin|Allen|15|fn:data center;fn:datacenter;own:Vantage Data;own:Compass Datacenters
+EABPRJB6820639|SDC DFW VI|STREAM DATA CENTER|2016-07-14|2016-08-01|Collin|Plano|14.5|fn:data center;own:Vantage Data
+EABPRJB5803748|JOINT 911 EMERG. COMM.& INFOR.DATA CTR|CITY OF BAYTOWN 911/DATA CENTER|2014-10-28|2015-01-01|Harris|Baytown|7|fn:data center
+TABS2026024094|Vantage DC Abilene - TX3 - Project Frontier|TX305|2026-06-29|2025-10-20|Shackelford|Abilene|955|own:Vantage Data;own:Stream Data
+TABS2026024091|Vantage DC Abilene - TX3 - Project Frontier|TX304|2026-06-29|2025-09-26|Shackelford|Abilene|1315|own:Vantage Data;own:Stream Data
+TABS2026024088|Vantage DC Abilene - TX3 - Project Frontier|TX303|2026-06-29|2025-10-30|Shackelford|Abilene|990|own:Vantage Data;own:Stream Data
+TABS2026024076|Vantage DC Abilene - TX3 - Project Frontier|TX302|2026-06-29|2025-12-20|Shackelford|Abilene|1185|own:Vantage Data;own:Stream Data
+TABS2026024068|Vantage DC Abilene - TX3 - Project Frontier|TX301|2026-06-29|2026-02-16|Shackelford|Abilene|950|own:Vantage Data;own:Stream Data
+TABS2026023798|Nexus Apex HB2|Nexus Apex HB2|2026-06-25|2026-06-30|Hill|Hubbard|400|own:Vantage Data;own:Stream Data
+TABS2026023621|ADC - LBB01|LBB01|2026-06-23|2026-04-24|Hale|Abernathy|425|own:Vantage Data;own:Stream Data
+TABS2026022673|Nexus - Apex DFW HB1|Nexus - Apex DFW HB1 - Building 1|2026-06-11|2026-01-06|Hill|Hubbard|400|own:Vantage Data;own:Stream Data
+TABS2026015940|Lavender Hill|Building B|2026-03-25|2026-11-20|Bexar|San Antonio|65|own:Vantage Data;own:Stream Data
+TABS2026014987|BITTER BLUE|Building B|2026-03-15|2026-12-03|Bexar|San Antonio|65|own:Vantage Data;own:Stream Data
+TABS2026012091|TX12 TFO|TX12|2026-02-09|2026-08-19|Bexar|San Antonio|448|own:Vantage Data;own:Stream Data
+TABS2026009183|Databank Red Oak - DFW13|DFW13|2026-01-05|2026-03-01|Ellis|Red Oak|325|own:Vantage Data;own:Stream Data
+TABS2026008433|TX11 OPEL Fit-Up|TX11|2025-12-18|2026-01-07|Bexar|San Antonio|95|own:Vantage Data;own:Stream Data
+TABS2026003162|Sabey Austin Building B: DH B36|Building B|2025-10-10|2025-11-01|Williamson|Round Rock|40|own:Vantage Data;own:Stream Data
+TABS2026003158|Sabey Austin Building B: DH B35|Building B|2025-10-10|2025-11-01|Williamson|Round Rock|40|own:Vantage Data;own:Stream Data
+TABS2025019022|Project Plaid|Crusoe Building 8 Tenant Improvement (TI)|2025-05-14|2025-06-23|Taylor|Abilene|384|own:Vantage Data
+TABS2025019019|Project Plaid|Crusoe Building 7 Tenant Improvement (TI)|2025-05-14|2025-06-02|Taylor|Abilene|384|own:Vantage Data
+TABS2025019017|Project Plaid|Crusoe Building 6 Tenant Improvement (TI)|2025-05-14|2025-05-26|Taylor|Abilene|384|own:Vantage Data
+TABS2025018970|Project Plaid|Crusoe Building 5 Tenant Improvement (TI)|2025-05-14|2025-05-26|Taylor|Abilene|384|own:Vantage Data
+TABS2025018769|Databank Red Oak - DFW12|DFW12|2025-05-12|2026-11-15|Ellis|Red Oak|325|own:Vantage Data;own:DataBank
+TABS2025016967|Project Plaid|Crusoe Building 8|2025-04-17|2025-06-09|Taylor|Abilene|292|own:Vantage Data
+TABS2025016966|Project Plaid|Crusoe Building 7|2025-04-17|2025-06-09|Taylor|Abilene|292|own:Vantage Data
+TABS2025016964|Project Plaid|Crusoe Building 6|2025-04-17|2025-06-09|Taylor|Abilene|292|own:Vantage Data
+TABS2025016961|Project Plaid|Crusoe Building 5|2025-04-17|2025-05-26|Taylor|Abilene|292|own:Vantage Data
+TABS2025016916|Databank Red Oak - DFW11|DFW11|2025-04-17|2025-12-15|Ellis|Red Oak|325|own:Vantage Data;own:DataBank
+TABS2025013785|Project Plaid|Crusoe Building 4|2025-03-10|2025-03-21|Taylor|Abilene|292|own:Vantage Data
+TABS2025012653|Skybox - LAN01 - Fit Out|Building 1|2025-02-25|2025-04-01|Dallas|Lancaster|172.1|own:Vantage Data
+TABS2025010445|Skybox - Lancaster 1 Initial Improvements|Building 1|2025-01-27|2025-03-01|Dallas|Lancaster|214.3|own:Vantage Data
+TABS2025010215|Compass Operations Facility|Compass Operations Facility|2025-01-23|2025-02-03|Ellis|Red Oak|16.9|own:Vantage Data;own:Compass Datacenters
+TABS2025004396|Sabey Austin Building B: DH B35|Building B|2024-10-29|2025-03-01|Williamson|Round Rock|40|own:Vantage Data
+TABS2025004394|Sabey Austin Building B: Core & Shell|Building B|2024-10-29|2025-03-01|Williamson|Round Rock|95|own:Vantage Data
+TABS2025004329|Databank Red Oak - DFW10|DFW10|2024-10-29|2025-02-15|Ellis|Red Oak|256|own:Vantage Data;own:DataBank
+TABS2025000574|DFW III-III Building 7|Building 7|2024-09-10|2024-06-20|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2025000572|DFW III-III Building 6|Building 6|2024-09-10|2024-04-02|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2025000567|DFW III-II Building 5|Building 5|2024-09-10|2022-12-05|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2024021896|DFW04|DFW04|2024-06-27|2024-10-01|Collin|Plano|161|own:Vantage Data
+TABS2024020821|Databank Red Oak - DFW9|DFW9|2024-06-13|2024-09-15|Ellis|Red Oak|256|own:Vantage Data;own:DataBank
+TABS2024020371|Skybox - LAN01|Building 1|2024-06-07|2024-06-01|Dallas|Lancaster|85|own:Vantage Data
+TABS2024018570|ADC DFW03|DFW03|2024-05-15|2024-06-24|Tarrant|Mansfield|120.5|own:Vantage Data
+TABS2024018308|Skybox - Hutto 3 Core Shell|Building 3|2024-05-10|2024-07-01|Williamson|Hutto|283|own:Vantage Data
+TABS2024017291|NTT TX4|TX4|2024-04-29|2024-09-01|Dallas|Garland|42|own:Vantage Data
+TABS2024017055|DFW III-II Building 4|Building 4|2024-04-25|2022-11-30|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2024017051|DFW III-II Building 3|Building 3|2024-04-25|2022-11-30|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2024016342|Skybox - Austin 2 Fit Out|Building 2|2024-04-16|2024-10-09|Williamson|Pflugerville|86.4|own:Vantage Data
+TABS2024016331|SKYBOX - HUTTO 1 Fit Out|Building 1|2024-04-16|2024-06-01|Williamson|Hutto|163|own:Vantage Data
+TABS2024015381|Skybox - Hutto 2 Core/Shell|Building 2|2024-04-03|2024-06-01|Williamson|Hutto|78.3|own:Vantage Data
+TABS2024010980|Compass - Schneider Electric Manufacturing Facility|Schneider Electric|2024-02-06|2023-07-05|Ellis|Red Oak|32|own:Vantage Data;own:Compass Datacenters
+TABS2024010542|Skybox - Hutto 1 Initial Improvements|Building 1|2024-01-31|2024-01-01|Williamson|Hutto|149|own:Vantage Data
+TABS2024006356|Data Bank DFW03|Data Bank DFW03|2023-11-30|2024-01-17|Collin|Plano|280|own:Vantage Data
+TABS2024005533|Skybox - Austin 1 Fit Out|Building 1|2023-11-16|2023-12-01|Travis|Pflugerville|48|own:Vantage Data
+TABS2024003560|Skybox - Austin 2|Building 2|2023-10-19|2023-12-01|Travis|Pflugerville|63|own:Vantage Data
+TABS2024003524|Skybox - Hutto 1|Building 1|2023-10-19|2024-01-01|Williamson|Hutto|86|own:Vantage Data
+TABS2024001885|Stream SAT03|Stream SAT03|2023-09-27|2023-12-27|Dallas|San Antonio|400|own:Vantage Data
+TABS2023007528|QTS DFW1-DC4|QTS DFW1-DC4|2022-12-14|2023-05-31|Dallas|Irving|65|own:Vantage Data;own:QTS
+TABS2023003826|Aligned DFW02 Expansion|DFW02|2022-10-24|2022-11-15|Collin|Plano|154.3|own:Vantage Data
+TABS2023002358|DFW III-II Building 2 (Roadrunner)|Roadrunner Bldg 2|2022-10-04|2021-12-31|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2022018979|Project Ficus|Stream Ficus|2022-05-13|2022-06-03|Dallas|Wilmer|50|own:Vantage Data
+TABS2022015987|Skybox-Austin 1|Building 1|2022-04-07|2022-06-01|Travis|Pflugerville|25|own:Vantage Data
+TABS2022003972|DFW III-II Building 1 (Roadrunner)|Roadrunner Bldg 1|2021-10-27|2021-12-01|Ellis|Red Oak|100|own:Vantage Data;own:Compass Datacenters
+TABS2021009523|DPS Megacenter Eagle Pass|DPS Megacenter|2021-02-18|2021-02-01|Maverick|Eagle Pass|6|own:Vantage Data
+TABS2021007232|QTS SAT2-DC1|QTS SAT2-DC1|2021-01-11|2021-04-01|Bexar|San Antonio|60|own:Vantage Data;own:QTS
+TABS2021003295|AWS Rockfish|ALE062|2020-10-27|2021-01-01|Bexar|San Antonio|56|own:Vantage Data
+TABS2021003294|AWS Rockfish|ALE060 - TI|2020-10-27|2021-04-01|Bexar|San Antonio|31|own:Vantage Data
+TABS2021001485|AWS Rockfish|ALE061|2020-09-28|2021-01-01|Colorado|San Antonio|56|own:Vantage Data
+TABS2020002947|DFW III-I-1 Thunderball 6000|DFW III Red Oak, TX|2019-10-10|2019-11-01|Ellis|Red Oak|45|own:Vantage Data;own:Compass Datacenters
+TABS2019006627|Advantage Self Storage Colleyville|Advantage Self Storage Colleyville|2019-03-09|2019-04-01|Tarrant|Colleyville|5|own:Vantage Data
+TABS2019004197|GDT Addition to Building 8000|8000 Ambassador Row|2019-02-05|2019-04-01|Dallas|Dallas|12|own:Vantage Data
+EABPRJB9800941|ATAC TRADEWIND HANGAR|ATAC TRADEWIND HANGAR|2018-09-14|2018-09-01|Tarrant|Haslet|7.5|own:Vantage Data
+EABPRJB7824292|STREAM DFW VII|STREAM DFW VII|2017-09-01|2017-10-01|Dallas|Garland|18.6|own:Vantage Data
+EABPRJB7802311|DALLAS 2|DALLAS 2|2016-10-10|2016-10-01|Collin|Allen|15|own:Vantage Data;own:Compass Datacenters
+EABPRJB6809214|SAN FELIPE RESIDENTIAL|SAN FELIPE RESIDENTIAL|2016-02-02|2016-08-01|Harris|Houston|120|own:Vantage Data
+EABPRJB2803885|DATA FOUNDRY TEXAS - 1 POD 3|DATA FOUNDRY TEXAS - 1|2011-11-21|2011-12-01|Travis|Austin|8.3|own:Vantage Data
+TABS2026025457|SAT14A|SAT14A|2026-07-16|2026-01-12|Medina|Castroville|500|own:CyrusOne
+TABS2026007326|CyrusOne DFW17C|DFW17C|2025-12-05|2026-02-02|Bosque|Whitney|430|own:CyrusOne
+TABS2026005307|CyrusOne DFW17B|DFW17B|2025-11-06|2026-01-15|Bosque|Whitney|500|own:CyrusOne
+TABS2025024095|CyrusOne DFW17 / Shell & Core|DFW17|2025-07-22|2025-10-01|Bosque|Clifton|375|own:CyrusOne
+TABS2025019469|CyrusOne DFW11 / Shell & Upfit|DFW11|2025-05-21|2025-07-01|Bosque|Whitney|400|own:CyrusOne
+TABS2025005284|CyrusOne DFW10 / Shell & Upfit|DFW10|2024-11-11|2024-12-01|Bosque|Whitney|750|own:CyrusOne
+TABS2024005161|CyrusOne SAT 8 & 9|SAT 8 & 9|2023-11-10|2024-04-01|Bexar|San Antonio|15|own:CyrusOne
+TABS2024002257|Cyrusne DFW4 / Shell & Upfit|DFW4|2023-10-03|2024-01-02|Collin|Allen|31.5|own:CyrusOne
+TABS2021014441|CyrusOne-SAT VI TRP 2|CyrusOne-SAT VI TRP2|2021-04-29|2021-07-01|Bexar|San Antonio|50|own:CyrusOne
+TABS2020000302|Cyrusone - SAT TRP USAA|Cyrusone - SAT TRP USAA|2019-09-05|2019-09-01|Bexar|San Antonio|64|own:CyrusOne
+EABPRJB8802729|CYRUSONE AUSTIN|CLOUD CENTER|2017-10-12|2018-10-01|Travis|Austin|50|own:CyrusOne
+EABPRJB7824042|CYRUSONE ALLEN CLOUDCENTER|CYRUSONE ALLEN CLOUDCENTER - BUILDING 2|2017-08-25|2017-09-01|Collin|Allen|47|own:CyrusOne
+EABPRJB7822271|CYRUSONE ALLEN BUILDING 1|CYRUSONE ALLEN BUILDING 1|2017-07-31|2017-09-01|Collin|Allen|45|own:CyrusOne
+EABPRJB6812851|CYRUSONE SAT BUILDING 3|CYRUSONE SAT BUILDING 3|2016-03-24|2016-05-01|Bexar|San Antonio|22|own:CyrusOne
+EABPRJB4809809|CYRUSONE SAT WESTOVER HILLS|CYRUSONE SAT WESTOVER HILLS|2014-02-24|2014-02-01|Bexar|San Antonio|35|own:CyrusOne
+TABS2026018165|Encompass Health Inpatient RehabilitationFacility of Haslet|Encompass Health Inpatient RehabilitationFacility of Haslet|2026-04-21|2026-08-17|Tarrant|Haslet|40.9|own:Compass Datacenters
+TABS2025018068|Encompass Health Rehabilitation Hospital of Westover Hills|Encompass Health Rehabilitation Hospital of Westover Hills|2025-05-02|2026-02-01|Bexar|San Antonio|35|own:Compass Datacenters
+TABS2023024097|Blue Compass RV Beaumont|Blue Compass RV Beaumont|2023-07-20|2023-08-30|Jefferson|Beaumont|6.5|own:Compass Datacenters
+TABS2022027150|Encompass Health Amarillo IRF|Encompass Health Rehabilition Hospital of Amarillo|2022-08-26|2024-05-06|Potter|Amarillo|34.6|own:Compass Datacenters
+TABS2022020128|Encompass Health Houston IRF|Encompass Health Rehabilitation Hospital of Houston|2022-05-27|2023-02-20|Harris|Houston|20.9|own:Compass Datacenters
+TABS2022002018|Encompass Health Rehabilitation Hospital of Prosper|Encompass Health Rehabilitation Hospital of Prosper|2021-09-29|2022-01-06|Collin|Prosper|19.5|own:Compass Datacenters
+TABS2021013239|Encompass Health Rehabilitation Hospital of Katy - 20 Bed Expansion|Encompass Health Rehabilitation Hospital of Katy|2021-04-13|2021-06-01|Harris|Katy|7|own:Compass Datacenters
+TABS2020016510|Encompass Health Waco 40 Bed IRF|Encompass Health Rehabilitation Hospital of Waco|2020-04-29|2020-06-01|McLennan|Robinson|15.7|own:Compass Datacenters
+TABS2020008402|COMPASS CHRISTIAN CHURCH NORTH FORT WORTH|COMPASS CHRISTIAN CHURCH NORTH FORT WORTH|2020-01-03|2020-04-12|Tarrant|Haslet|12|own:Compass Datacenters
+TABS2020001285|Encompass City View - Rehabilitation Hospital - 15 Bed Addition / Fort WorthTexas|Encompass Fort Worth Texas|2019-09-19|2019-12-30|Tarrant|Fort Worth|8.5|own:Compass Datacenters
+EABPRJB8821594|40 BED DE NOVO ENCOMPASS HEALTH REHAB|ENCOMPASS HEALTH 40 BED REHABILITATION|2018-07-16|2018-08-01|Harris|Katy|15.2|own:Compass Datacenters
+EABPRJB8815816|40-BED ACUTE REHAB HOSPITAL|SOUTH PLAINS REHABILITATION HOSPITAL|2018-04-26|2018-05-01|Lubbock|Lubbock|14.7|own:Compass Datacenters
+TABS2027001648|QTS DFW2-DC7|DFW2 DC7|2026-09-22|2026-09-01|Dallas|Lancaster|290|own:QTS
+TABS2026022992|QTS FTW1 DC1 Expansion|QTS FTW1 DC1 Expansion|2026-06-16|2026-07-01|Tarrant|Fort Worth|300|own:QTS
+TABS2026016944|QTS DFW2-DC7|DFW2-DC7|2026-04-06|2026-09-01|Dallas|Lancaster|290|own:QTS
+TABS2026013132|QTS DFW2-DC5|DFW2 DC5|2026-02-20|2026-07-01|Dallas|Wilmer|290|own:QTS
+TABS2026013130|QTS DFW2-DC6|DFW2 DC6|2026-02-20|2026-07-01|Dallas|Wilmer|290|own:QTS
+TABS2026003168|DFW1 Campus Enclosure|QTS Irving DC6|2025-10-10|2025-11-01|Dallas|Irving|8|own:QTS
+TABS2025021441|QTS DFW2-DC4|QTS DFW2-DC4|2025-06-17|2025-11-15|Dallas|Dallas|175|own:QTS
+TABS2025016368|QTS DFW2 DC3|QTS DFW2 DC3|2025-04-10|2025-11-01|Dallas|Wilmer|350|own:QTS
+TABS2025016366|QTS DFW2 DC2|QTS DFW2 DC2|2025-04-10|2025-05-01|Dallas|Wilmer|300|own:QTS
+TABS2025000600|QTS DFW2-DC1|QTS DFW2-DC1|2024-09-10|2024-11-15|Dallas|Dallas|288|own:QTS
+TABS2024010121|QTS FTW1 DC2|QTS FTW1 DC2|2024-01-25|2024-03-01|Tarrant|Fort Worth|220|own:QTS

@@ -1,0 +1,13 @@
+# County FIPS for EPA ICIS-Air data center records that EPA lists with county "Undetermined" (found 2026-12-03).
+# Applied by refresh/fix_epa_counties.py after epa_datacenter_air_inventory.csv is rebuilt (Notebook 09).
+epa_air_id,facility_name,county_fips,basis
+CT0000000900308203,NU - WETHERSFIELD DATA CENTER,09110,"Wethersfield (ID embeds 09003 Hartford Co.); 2023 Census uses planning regions: Capitol Planning Region"
+NJ0000003402161252,MCGRAW HILL INC,34021,EPA ID embeds county code 34021 (Mercer); Princeton-Hightstown Rd
+NJ0000003402318574,BLOOMBERG DATA CENTER,34023,EPA ID embeds county code 34023 (Middlesex); 431 Ridge Rd
+OH0000000145000544,CMH050,39089,8833 Smith's Mill Rd New Albany: Cleanview lists AWS New Albany Smith's Mill Road in Licking County
+OH0000000145000554,SIDECAT LLC,39089,1300-1700 Beech Rd SW = Meta New Albany campus (Licking County)
+OH0000000145000570,MONTAUK INNOVATIONS LLC,39089,Morse Rd / Beech Rd SW = Google New Albany campus (Licking County)
+OH0000000145000591,CMH070 CAMPUS,39089,2675 Newton Ct Johnstown 43031 near Harrison Rd NW (Licking County business park)
+OH0000000145000602,"QTS NEW ALBANY I, LLC",39089,1225 Beech Rd SW (QTS lists DC1 as Etna OH; Etna Twp is Licking County)
+OH0000000145000603,"QTS NEW ALBANY I, LLC",39089,785 Beech Rd SW = QTS New Albany 2 DC1 in Etna Township Licking County (Baxtel)
+OH0000000145000606,CMH082 CAMPUS,39089,2890-2970 Beech Rd NW = Amazon Beech/Miller Rd campus; New Albany reports Amazon investment in Licking County

@@ -1,0 +1,197 @@
+list,data_center,effective_date,owner,occupant,county,county_confidence,county_basis
+QDC,1102 McKinzie LLC Data Center,2024-02-23,1102 McKinzie LLC,1102 McKinzie LLC,Nueces,low,McKinzie Rd (Corpus Christi) - not verified
+QDC,1242 McKinzie LLC Data Center,2024-06-11,1242 McKinzie LLC,1242 McKinzie LLC,Nueces,low,McKinzie Rd (Corpus Christi) - not verified
+QDC,3301 Hibbetts Road Data Center,2024-02-20,,"Coreweave, Inc.",Denton,medium,Core Scientific Denton site (Hibbetts Rd)
+QDC,ALE60 Data Center,2021-01-01,COPT San Antonio LP,Amazon Data Services Inc.,Bexar,high,TDLR TABS AWS Rockfish ALE060 (Bexar)
+QDC,ALE61 Data Center,2021-01-01,Amazon Data Services Inc.,Amazon Data Services Inc.,Bexar,high,TDLR TABS AWS Rockfish ALE061 (San Antonio)
+QDC,ALE62 Data Center,2021-01-01,Amazon Data Services Inc.,Amazon Data Services Inc.,Bexar,high,TDLR TABS AWS Rockfish ALE062 (Bexar)
+QDC,Austin Data Center 2 LLC,2025-01-15,Austin Data Center 2 LLC,"Design, LLC",,unknown,Google affiliate; location not found
+QDC,Bastrop Project One,2023-12-06,Ocean Blockchain LLC,Ocean Blockchain LLC,Bastrop,medium,name
+QDC,Bexar 1,2026-07-24,"Amazon Data Services, Inc.","Amazon Data Services, Inc.",Bexar,high,name
+QDC,C1 Dallas - Allen (LOT 1) LLC,2024-11-01,C1 Dallas - Allen (LOT 1) LLC,Oracle America Cloud Services LLC,Collin,high,Allen is in Collin County
+QDC,C1 Richardson LLC Data Center,2025-05-08,C1 Richardson LLC,"Coreweave, Inc.",Dallas,low,Richardson (Dallas/Collin) - not verified
+QDC,Canadian Breaks Data Center,2024-09-05,Zephyr Infrastructure LLC,American Bitcoin Operating LLC,Oldham,medium,Canadian Breaks wind area near Vega
+QDC,"Cedarvale, Barslow/Pyote TX Data Center",2024-01-30,Ionic Digital Cedarvale LLC,Ionic Digital Mining LLC,Ward,high,Barstow/Pyote are in Ward County
+QDC,Cipher Black Pearl LLC Data Center,2024-02-15,Cipher Black Pearl LLC,Cipher Black Pearl LLC,Winkler,high,TDLR TABS Black Pearl Data Center (Winkler)
+QDC,Cipher Mining Technologies Inc. - Odessa Site,2023-01-24,Cipher Mining Technologies Inc.,Cipher Mining Technologies Inc.,Ector,medium,Odessa
+QDC,Comanche AIDC,2026-11-05,InnoMatrix Comanche AIDC LLC,Comanche Cloud LLC,Comanche,medium,name
+QDC,DFW 9,2025-10-01,"DB Data Center Red Oak, LLC",Oracle America Cloud Services LLC,Ellis,high,TDLR TABS DataBank Red Oak (Ellis)
+QDC,DFW 10,2025-10-01,"DB Data Center Red Oak, LLC",Oracle America Cloud Services LLC,Ellis,high,TDLR TABS DataBank Red Oak (Ellis)
+QDC,DFW 11,2025-10-01,"DB Data Center Red Oak, LLC",Oracle America Cloud Services LLC,Ellis,high,TDLR TABS DataBank Red Oak (Ellis)
+QDC,DFW 12,2025-10-01,"DB Data Center Red Oak, LLC",Oracle America Cloud Services LLC,Ellis,high,TDLR TABS DataBank Red Oak (Ellis)
+QDC,DFW 37,2025-05-14,"Digital Garland Campbell, L.P.",LinkedIn Corporation,Dallas,medium,Garland
+QDC,Digital Garland,2022-06-13,"DDI Garland, LLC","Wells Fargo Bank, NA",Dallas,medium,Garland
+QDC,Dory Creek LLC Data Center,2023-04-03,Bitdeer Inc.,Dory Creek LLC,Milam,medium,Bitdeer Rockdale
+QDC,Fort Blocks LLC Data Center,2022-01-01,Fort Blocks LLC,Fort Blocks LLC,,unknown,not found
+QDC,Fort Haskell Data Center,2024-01-16,Fort Haskell LLC,Fort Haskell LLC,Haskell,low,name
+QDC,Giga Texas Datacenter,2024-03-25,"Tesla, Inc.","Tesla, Inc.",Travis,high,Tesla Giga Texas (Austin)
+QDC,Glasscock County TX-158 Data Center,2026-11-02,Ionic Digital Mining LLC,Ionic Digital Mining LLC,Glasscock,high,name
+QDC,Hackberry Data Center,2025-12-15,Silver Basin Digital Infrastructure LLC,American Bitcoin Operating LLC,,unknown,not found
+QDC,HELO1 DC,2021-06-08,GALAXY HELIOS I,"COREWEAVE, INC.",Dickens,medium,Galaxy Helios (Dickens County)
+QDC,Hockley Data Center,2024-07-20,SF HOUH LLC,SF HOUH LLC,Harris,low,Hockley (Harris/Waller)
+QDC,Independence Data Center,2024-08-20,,Core42 Holding US LLC,,unknown,not found
+QDC,Innomatrix Downing AIDC 1 LLC,2026-10-30,Innomatrix Downing AIDC I LLC,Downing Cloud LLC,,unknown,not found
+QDC,Lancium Fort Stockton Clean Campus,2022-07-20,Lancium LLC,Lancium LLC,Pecos,high,Fort Stockton
+QDC,Legacy Data Center SAT-1,2026-09-14,"1000 Bolton Rd Owner, LLC","1000 Bolton Rd Owner, LLC",Bexar,medium,SAT code
+QDC,Leon Creek,2026-09-09,"DDH-Lonestar-1, LLC","DDH-Lonestar-1, LLC",Bexar,low,Leon Creek (San Antonio) - not verified
+QDC,Lewisville DFW38,2022-04-01,"DDI Lewisville, LLC",Wells Fargo Bank National Association,Denton,high,Lewisville
+QDC,LBB01 Data Center,2026-07-10,"ALIGNED DATA CENTERS (ABERNATHY) PROPCO, LLC","Lambda Procurement, LLC",Hale,high,TDLR TABS ADC LBB01 (Hale)
+QDC,LinkedIn Richardson Texas Data Center,2014-02-20,Collins Technology Park Partners LLC,LinkedIn Corporation,Dallas,medium,Richardson
+QDC,Lonestar Taproot LLC - Pyote,2022-02-15,Lonestar Dream Inc.,Lonestar Dream Inc.,Ward,high,Pyote
+QDC,Lonestar Taproot LLC - Tarbush,2022-02-15,Lonestar Dream Inc.,Lonestar Dream Inc.,Ward,low,Tarbush - not verified
+QDC,Microsoft Corporation,2013-12-01,Microsoft Corporation,Microsoft Corporation,Bexar,medium,Microsoft San Antonio
+QDC,Microsoft San Antonio (SAT14),2021-08-18,Microsoft Corporation,Microsoft Corporation,Bexar,high,TDLR TABS SAT14 (Bexar)
+QDC,NADC,2013-09-01,Microsoft Corporation,Chevron USA Inc.,,unknown,not found
+QDC,NTT Global Data Centers Americas - Dallas TX2,2022-10-20,NTT Global Data Centers TX,Amazon Data Services,Dallas,high,TDLR TABS NTT TX2 (Garland)
+QDC,NTT Global Data Centers Americas - Dallas TX3,2022-10-01,NTT Global Data Centers TX,Amazon Data Services,Dallas,high,TDLR TABS NTT TX3 (Garland)
+QDC,NTT Global Data Centers Americas - Dallas TX4,2024-04-18,NTT Global Data Centers TX,Amazon Data Services,Dallas,high,TDLR TABS NTT TX4 (Garland)
+QDC,Princeton ProjectCo LLC,2026-06-30,Princeton ProjectCo LLC,Princeton ProjectCo LLC,Collin,low,Princeton TX - not verified
+QDC,Project Dorothy 3A,2026-09-08,STX-01 LLC,Chronoscale Corporation,,unknown,not found
+QDC,Project Royse,2026-09-14,GIGA AFM LLC,"The Constant Company, LLC",Hunt,low,Royse City - not verified
+QDC,Project Star,2026-05-26,3350 Marquis LP,3350 Marquis LP,,unknown,not found
+QDC,QTS Irving DC3 Data Center,2024-02-09,"QTS Irving DC3, LLC",Microsoft Corporation,Dallas,high,Irving
+QDC,Rellis Campus Data and Research Center,2020-09-15,Rellis Campus Data and Research Center LLC,Rellis Campus Data and Research Center LLC,Brazos,high,TDLR TABS (Brazos)
+QDC,SA01 DATA CENTER,2026-10-01,"Decennial TX, LLC","Decennial TX, LLC",Bexar,medium,SA code
+QDC,San Antonio Data Center II,2016-05-04,CyrusOne LLC,Microsoft Corporation,Bexar,high,San Antonio
+QDC,San Antonio Data Center III,2017-05-25,CyrusOne LLC,Microsoft Corporation,Bexar,high,San Antonio
+QDC,SDC Austin III LLC dba SDC Austin IV LLC,2026-08-24,SDC Austin III LLC,JS Data Center LLC,Williamson,medium,Sabey Austin (Round Rock)
+QDC,SDC - Austin Tandem Data Center,2024-03-13,SDC - Austin LLC,"Cirrascale Cloud Services, LLC",Williamson,medium,Sabey Austin (Round Rock)
+QDC,"SDC DFW VIII, L.P.",2023-03-27,"SDC DFW VIII, L.P.",GOOGLE LLC,Dallas,low,Stream DFW (Garland) - not verified
+QDC,SDC SATB1,2024-03-10,"SDC SA III, L.P.",Microsoft Corporation,Bexar,medium,SAT code
+QDC,State Farm Richardson Data Center,2015-06-01,JDM III SF Dallas DC LLC,State Farm Mutual Auto Ins. Co.,Collin,low,Richardson - not verified
+QDC,Stream DFW VII Data Center,2022-02-07,SDC DFW VII LP,OBOE LLC,Dallas,high,TDLR TABS STREAM DFW VII (Garland)
+QDC,Stingray,2026-06-26,Cipher Stingray LLC,"Amazon Data Services, Inc.",,unknown,not found
+QDC,Switch AUS 4,2025-06-26,"Switch, LTD","Coreweave, Inc.",Williamson,medium,Switch The Rock (Round Rock)
+QDC,Temple Green Data Center,2021-07-23,Rowan Moriah LLC.,Rhodium Renewables LLC,Bell,high,Temple
+QDC,Terisys Thompsons,2026-09-15,Terisys LLC,Terisys LLC,Fort Bend,medium,Thompsons
+QDC,TX11 Data Center,2024-03-06,"Vantage Data Centers TX11, LLC",Microsoft Corporation,Bexar,high,TDLR TABS TX11 (Bexar)
+QDC,USBTC Pecos Data Center,2022-04-01,"U.S. Data Lone Star, Inc.","U.S. Data Lone Star, Inc.",Reeves,medium,Pecos city is in Reeves County
+QDC,Walnut Springs ProjectCo LLC,2026-06-30,Walnut Springs ProjectCo LLC,Walnut Springs ProjectCo LLC,Bosque,medium,Walnut Springs
+QDC,West Texas Data Center,2022-05-04,WTDM OZB LLC,WTDM OZB LLC,,unknown,not found
+QDC,Whinstone US Data Center,2020-06-30,Whinstone US Inc.,Whinstone US Inc.,Milam,high,Rockdale
+LARGE,Alamo Data Center,2022-11-02,Alamo Mission LLC,Design LLC,Ellis,high,TCEQ: Alamo Mission Data Center in Red Oak (Ellis)
+LARGE,Alpha Digital Campus,2026-10-19,Powerbridge LLC,Powerbridge LLC,Reeves,medium,tracker: PowerBridge Alpha Digital Campus (Reeves)
+LARGE,AUS 01 02 03 Data Center,2026-08-17,Lockhart Property LLC,Paile LLC,Caldwell,medium,Lockhart
+LARGE,"AUS01-04, 05, 06 Data Center",2026-10-27,Lockhart Property LLC,Lockhart Property LLC,Caldwell,medium,Lockhart
+LARGE,Beacon Point 1 Data Center,2026-04-16,Beacon Point DC LLC,"Beacon Point DC, LLC",Nueces,high,TDLR TABS Beacon Point (Nueces)
+LARGE,Beacon Point 2 Data Center,2026-11-09,Beacon Point DC 2 LLC,Beacon Point DC 2 LLC,Nueces,high,TDLR TABS Beacon Point (Nueces)
+LARGE,Borden County Data Center,2025-11-11,"BDC Building I, LLC","Borden County DC, LLC",Borden,high,name
+LARGE,Borden County Data Center Phase 2,2026-07-31,"BDC Building 2, LLC","Borden County DC, LLC",Borden,high,name
+LARGE,Bull Data Center,2024-11-04,IE US Development Holdings 5 Inc.,IE US Hardware 1 Inc.,,unknown,IREN site not identified
+LARGE,C1 Bosque I,2026-04-07,"Bosque Parcel 2, LLC","Google, LLC",Bosque,high,name
+LARGE,C1 Bosque II LLC,2026-04-13,C1 Bosque II LLC,"Amazon Data Services, Inc.",Bosque,high,name
+LARGE,C1 Fort Worth LLC,2026-03-06,C1 Fort Worth LLC,Google LLC,Tarrant,medium,Fort Worth
+LARGE,"Cedarvale, Barslow/Pyote TX Data Center",2026-03-16,Ionic Digital Cedarvale LLC,"Nscale Ward County Borrower SPV, LLC",Ward,high,name
+LARGE,"Cedarvale MAF-2 Data Center Barstow, TX",2026-11-06,Ionic Digital Cedarvale LLC,Ionic Digital Mining LLC,Ward,high,Barstow
+LARGE,Childress Data Center,2022-08-10,IE US Development Holdings 3 Inc.,IE US Hardware 4 LLC,Childress,high,name
+LARGE,Cinco Data Center,2025-09-11,Rowan Cinco LLC,"Crux Cinco Tenant, LLC",,unknown,not found
+LARGE,Cipher Barber Lake LLC Data Center,2025-11-07,Cipher Barber Lake LLC,"Anthropic, PBC",Mitchell,medium,Barber Lake (Colorado City)
+LARGE,Cipher Black Pearl LLC Data Center,2026-01-23,"Cipher Black Pearl, LLC","Amazon Data Services, Inc.",Winkler,high,TDLR TABS Black Pearl (Winkler)
+LARGE,Clocktower Quanah,2026-08-24,Osprey Land Holdings LLC,Paile LLC,Hardeman,high,Quanah
+LARGE,Cottonwood Data Center,2025-09-12,Core Scientific Inc.,Core Scientific Inc.,,unknown,not found
+LARGE,Cutten Data Center,2024-10-10,"SF HOUC, LLC","SF HOUC, LLC",Harris,low,Cutten Rd (Houston) - not verified
+LARGE,Cyrusone LLC - Houston West III Data Center,2022-01-31,Cyrusone LLC,Paile LLC,Harris,high,Houston West
+LARGE,Denton Data Center,2024-09-19,,Coreweave Compute Acquisition Co V LLC,Denton,high,name
+LARGE,DFW02 LANCASTER (STACK),2025-10-31,"SI DFW02A, LLC","SI DFW02A, LLC",Dallas,high,Lancaster
+LARGE,DFW-04 Data Center,2026-01-27,"Aligned Data Centers (Plano) Propco, LLC","Lambda Cloud Fund II MCI DAL, LLC",Collin,high,TDLR TABS DFW04 (Plano)
+LARGE,East Prairie Ridge 1,2026-11-19,"East Prairie Ridge Holdings I, LLC","East Prairie Ridge Holdings I, LLC",Ellis,low,AREP Prairie Ridge (Midlothian) - not verified
+LARGE,East Prairie Ridge 2,2026-11-19,"East Prairie Ridge Holdings I, LLC","East Prairie Ridge Holdings I, LLC",Ellis,low,AREP Prairie Ridge (Midlothian) - not verified
+LARGE,East Prairie Ridge 3,2026-11-19,"East Prairie Ridge Holdings I, LLC","East Prairie Ridge Holdings I, LLC",Ellis,low,AREP Prairie Ridge (Midlothian) - not verified
+LARGE,ECX AUS11-16,2026-04-24,"EdgeConnex MCN Austin Property 5, LLC",Microsoft Corporation,Bastrop,high,EdgeConneX Cedar Creek (Bastrop)
+LARGE,ECX AUS31-36,2026-07-08,"EdgeConnex MCN Austin Property 7, LLC","EdgeConnex MCN Austin Operations 7, LLC",Bastrop,high,EdgeConneX Cedar Creek (Bastrop)
+LARGE,"EDC AUSTIN, LLC",2026-01-09,"EDC Austin, LLC","EDC Austin, LLC",,unknown,not found
+LARGE,"EDC Fort Worth, LLC",2026-01-09,EDC Fort Worth LLC,Oracle America Cloud Services LLC,Tarrant,medium,Fort Worth
+LARGE,EdgeConneX AU02,2025-07-11,"DFW33220N, LLC","Coreweave, Inc.",Bastrop,medium,EdgeConneX AUS02 (Cedar Creek)
+LARGE,Fermi Data Center 1,2025-09-05,Fermi Inc.,"Fermi Equipment Holdco, LLC",Carson,high,Fermi America near Amarillo (Carson County)
+LARGE,Flamingo,2026-08-10,"Amazon Data Services, Inc.","Amazon Data Services, Inc.",,unknown,not found
+LARGE,Fluidstack Abernathy Data Center,2026-01-20,FS AB LLC,"Anthropic, PBC",Hale,medium,Abernathy (Hale/Lubbock)
+LARGE,Freestone Data Center,2026-03-24,"C1 Freestone 1, LLC","Paile, LLC",Freestone,high,name
+LARGE,Giga Texas Datacenter,2024-04-10,"Tesla, Inc.","Tesla, Inc.",Travis,high,Tesla Giga Texas
+LARGE,Gulf Horizon Data Center,2026-05-04,"Amazon Data Services, Inc.","Amazon Data Services, Inc.",Wharton,high,Cleanview: AWS IAH100 Gulf Horizon (Wharton)
+LARGE,HEL02 DC,2025-11-07,Galaxy Helios II LLC,"Coreweave, Inc.",Dickens,medium,Galaxy Helios
+LARGE,HEL05,2026-08-21,Galaxy Helios III LLC,"Coreweave, Inc.",Dickens,medium,Galaxy Helios
+LARGE,Hicks Field Data Center,2026-08-18,"ACS DC Hicks Field Road, LLC",Paile LLC,Tarrant,medium,Hicks Field Rd (Fort Worth)
+LARGE,Hockley Data Center,2024-08-20,SF HOUH LLC,SF HOUH LLC,Harris,low,Hockley (Harris/Waller)
+LARGE,Horizon,2025-07-24,IE US Development Holdings 3 Inc.,IE US HARDWARE 3 LLC,Childress,low,IREN Horizon (Childress) - not verified
+LARGE,Hutto Data Center 3 LLC,2025-03-10,Hutto Data Center 3 LLC,Google LLC,Williamson,high,Hutto
+LARGE,Hutto Data Center 4 LLC,2026-09-11,Hutto Data Center 4 LLC,Google LLC,Williamson,high,Hutto
+LARGE,Hutto Data Center Campus LLC,2025-03-10,Hutto Data Center 1 LLC,Google LLC,Williamson,high,Hutto
+LARGE,Jewett Data Solutions,2026-11-10,Jewett Data Solutions LLC,Jewett Data Solutions LLC,Leon,medium,Jewett
+LARGE,Journey Data Center,2026-10-21,"Google, LLC","Design, LLC",Haskell,high,DCD: Journey site in north Haskell County
+LARGE,Lancium Abilene Clean Campus,2022-05-26,Lancium LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus II,2022-05-26,"Abilene DC 1, LLC","Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus III,2025-01-28,Abilene DC 3 LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus IV,2025-03-16,"Abilene DC 4, LLC","Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus V,2025-03-16,Abilene DC 5 LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus VI,2025-03-16,Abilene DC 6 LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus VII,2025-03-16,Abilene DC 7 LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus VIII,2025-03-16,Abilene DC 8 LLC,"Oracle America Cloud Services, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus IX,2026-06-17,"Abilene DC 9, LLC","Abilene DC 9, LLC",Taylor,high,Abilene
+LARGE,Lancium Abilene Clean Campus X,2026-06-17,"Abilene DC 10, LLC","Abilene DC 10, LLC",Taylor,high,Abilene
+LARGE,Lancium Clean Campus - Childress 1,2025-03-25,Lancium LLC,Lancium LLC,Childress,high,Childress
+LARGE,Lancium Clean Campus - Turkey 1,2026-01-25,Lancium Turkey LLC,Lancium Turkey LLC,Hall,high,Turkey TX is in Hall County
+LARGE,Lincoln Rackhouse,2023-03-21,,"Coreweave, Inc.",,unknown,not found
+LARGE,Long Draw Data Center,2026-04-30,"DDH-LONESTAR-4, LLC","DDH-LONESTAR-4, LLC",Borden,low,Long Draw (Borden) - not verified
+LARGE,MAFA Data Center,2026-11-16,,"Eagle MAFA Holdings, LLC",,unknown,not found
+LARGE,Meitner Data Center,2026-04-27,"IP Meitner DTC, LLC",Google LLC,Gray,high,Google: Meitner Energy Center (Gray/Roberts)
+LARGE,Microsoft Corporation (SAT09 - SAT13),2015-12-15,Microsoft Corporation,Microsoft Corporation,Bexar,high,San Antonio
+LARGE,Microsoft Corporation (SAT 15-17),2023-04-04,Microsoft Corporation,Microsoft Corporation,Bexar,high,TDLR TABS SAT15 (Bexar)
+LARGE,Microsoft Corporation (SAT 80-85),2022-03-31,Microsoft Corporation,Microsoft Corporation,Medina,high,TDLR TABS SAT80/81 (Medina)
+LARGE,Microsoft Corporation (SAT 89-90),2024-04-04,Microsoft Corporation,Microsoft Corporation,Medina,high,TDLR TABS SAT89/90 (Medina)
+LARGE,Milam County Data Center,2025-12-09,"MDC Building 1, LLC","Orion DC I, LLC",Milam,high,name
+LARGE,Milam County Data Center Phase 2,2026-06-10,"MDC Building 2, LLC","Orion DC I, LLC",Milam,high,name
+LARGE,Nexus Data Centers,2025-07-21,"Nexus Data Centers, LLC","Anthropic, PBC",Hill,high,TDLR TABS Nexus Apex (Hubbard)
+LARGE,Pecos Ranch Data Center,2026-08-10,"Amazon Data Services, Inc.","Amazon Data Services, Inc.",Pecos,medium,TDLR TABS Pecos County Data Center (Fort Stockton)
+LARGE,Polmer LLC Data Center,2022-02-11,Polmer LLC,Polmer LLC,,unknown,not found
+LARGE,"Poolside Data Center, Pecos County I",2025-10-23,"Poolside LF Phase 1 DC OPS, LLC","Poolside LF Phase 1 DC OPS, LLC",Pecos,high,name
+LARGE,"Poolside Data Center, Pecos County II",2026-03-06,"Poolside LF Phase 2 DC OPS, LLC","Poolside LF Phase 2 DC OPS, LLC",Pecos,high,name
+LARGE,PowerCampus Dallas by Lancaster Data Center Campus LP,2025-02-21,Lancaster Data Center Campus LP,"Design, LLC",Dallas,high,Lancaster
+LARGE,Project Goldeneye,2026-08-25,"Montera Infrastructure II, LLC","Montera Infrastructure II, LLC",,unknown,not found
+LARGE,Project Goodnight,2025-06-20,"GN DC1, LLC","GN DC1, LLC",Armstrong,low,Goodnight TX (Armstrong) - not verified
+LARGE,Project Kati II,2026-10-27,"Soluna MB Kati 2 OPCO, LLC","Soluna MB Kati 2 OPCO, LLC",,unknown,not found
+LARGE,Project Lightning,2026-06-04,"Vector Lightning, LLC","Vector Lightning, LLC",,unknown,not found
+LARGE,Project Sunrise,2026-11-16,Stonewall DC Owner 1 LLC,Stonewall DC Owner 1 LLC,Stonewall,low,owner name - not verified
+LARGE,Project Watertower,2026-03-24,"Redwood Dallas SPV, LLC","Yondr USA, LLC",Dallas,low,owner name - not verified
+LARGE,Project Woodrow,2026-04-15,Nolan Ranch DC Owner LLC,Nolan Ranch DC Owner LLC,,unknown,not found
+LARGE,Pyote Data Center,2022-07-11,DDH (North America) Inc.,DDH (North America) Inc.,Ward,high,Pyote
+LARGE,Quest Data Center,2026-11-17,"Google, LLC","Design, LLC",,unknown,not found
+LARGE,QTS Irving 1,2024-02-09,"QTS Irving DC3, LLC",Microsoft Corporation,Dallas,high,Irving
+LARGE,Ranger Data Center,2026-10-21,"Google, LLC","Design, LLC",Eastland,low,Ranger TX - not verified
+LARGE,Red Oak Texas Data Center,2022-02-14,Compass Datacenters DFW IIIA,Microsoft Corporation,Ellis,high,TDLR TABS Compass DFW III (Red Oak)
+LARGE,Red Oak Texas Data Center 2,2024-03-14,Compass Datacenters DFW IIIJ,Microsoft Corporation,Ellis,high,TDLR TABS Compass DFW III (Red Oak)
+LARGE,Riot Corsicana Data Center,2023-08-22,"Riot Corsicana, LLC","Riot Corsicana, LLC",Navarro,high,Corsicana
+LARGE,Riot Corsicana Data Center I,2025-12-12,"Riot Platforms, Inc.","Riot Platforms, Inc.",Navarro,high,Corsicana
+LARGE,Riot Corsicana Data Center 02,2026-05-21,"Riot Platforms, Inc.","Riot Platforms, Inc.",Navarro,high,Corsicana
+LARGE,Riot Rockdale,2025-10-03,"Riot Platforms, Inc.","Riot Platforms, Inc.",Milam,high,Rockdale
+LARGE,Riot Rockdale Data Center 1,2025-11-18,"Riot Platforms, Inc.","Riot Platforms, Inc.",Milam,high,Rockdale
+LARGE,Riot Rockdale Data Center 2,2026-06-01,"Riot Platforms, Inc.","Riot Platforms, Inc.",Milam,high,Rockdale
+LARGE,Rise Data Center,2026-08-10,Platon Investments LLC,Google LLC,,unknown,not found
+LARGE,ROMAN,2026-09-29,Google LLC,"Design, LLC",,unknown,not found
+LARGE,Scurry County Data Center Building,2026-07-31,"SDC Building 1, LLC","Scurry County DC, LLC",Scurry,high,name
+LARGE,Scurry County Data Center Building 2,2026-07-31,"SDC Building 2, LLC","Scurry County DC, LLC",Scurry,high,name
+LARGE,Sharka Data Center,2018-10-01,Sharka LLC,Design LLC,Ellis,high,TDLR TABS Sharka (Midlothian)
+LARGE,South Monahans Datacenter,2026-10-08,"Circe Monahans, LLC","Circe Monahans, LLC",Ward,high,Monahans
+LARGE,Spectrum Data Center,2026-05-21,"Amazon Data Services, Inc.","Amazon Data Services, Inc.",Hood,medium,Cleanview: Project Spectrum (Hood)
+LARGE,Stampede Data Center,2026-05-21,Rowan Stampede LLC,Polmer LLC,,unknown,not found
+LARGE,Starbase Super Compute Facility,2026-11-16,Space Exploration Technologies Corp.,Space Exploration Technologies Corp.,Cameron,high,Starbase
+LARGE,STN OD1 - Project Landman,2026-06-18,"RXT POWER, LLC","RXT POWER, LLC",,unknown,not found
+LARGE,Sweetwater II,2025-07-15,IE US DEVELOPMENT HOLDINGS 7 INC.,IE US HARDWARE 1 INC.,Nolan,high,Sweetwater
+LARGE,Temple Data Center,2026-01-21,Rowan Temple LLC,Polmer LLC,Bell,high,TDLR TABS Temple Data Center (Bell)
+LARGE,Thelma Data Center,2026-08-11,Homebound Group LLC,Google LLC,Haskell,high,Cleanview/DCD: Google Thelma (south Haskell County)
+LARGE,TX4,2026-11-16,"Vantage Data Centers TX41, LLC","Vantage Data Centers TX41, LLC",,unknown,not found
+LARGE,TX5,2026-11-16,"Vantage Data Centers TX51, LLC","Vantage Data Centers TX51, LLC",,unknown,not found
+LARGE,TX11-12 Data Center,2025-11-05,"Vantage Data Centers TX11, LLC",Oracle America Cloud Services LLC,Bexar,high,TDLR TABS TX11/TX12 (San Antonio)
+LARGE,TX21-22 Data Center,2025-11-05,"Vantage Data Centers TX21, LLC",Oracle America Cloud Services LLC,Bexar,high,TDLR TABS TX21/TX22 (San Antonio)
+LARGE,TX 301 Data Center,2025-10-08,"Vantage Data Centers TX301, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX301 (Shackelford)
+LARGE,TX 302 Data Center,2025-10-08,"Vantage Data Centers TX302, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX302 (Shackelford)
+LARGE,TX 303 Data Center,2025-10-08,"Vantage Data Centers TX303, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX303 (Shackelford)
+LARGE,TX 304 Data Center,2025-10-08,"Vantage Data Centers TX304, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX304 (Shackelford)
+LARGE,TX 305 Data Center,2025-10-08,"Vantage Data Centers TX305, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX305 (Shackelford)
+LARGE,TX 306 Data Center,2025-10-08,"Vantage Data Centers TX306, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX306 (Shackelford)
+LARGE,TX 307 Data Center,2025-10-08,"Vantage Data Centers TX307, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX307 (Shackelford)
+LARGE,TX 308 Data Center,2025-10-08,"Vantage Data Centers TX308, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX308 (Shackelford)
+LARGE,TX 309 Data Center,2025-10-08,"Vantage Data Centers TX309, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX309 (Shackelford)
+LARGE,TX 310 Data Center,2025-10-08,"Vantage Data Centers TX310, LLC",Oracle America Cloud Services LLC,Shackelford,high,TDLR TABS TX310 (Shackelford)
+LARGE,Winner LLC d/b/a Ernst LLC,2015-06-22,Winner LLC d/b/a Ernst LLC,Winner LLC d/b/a Ernst LLC,,unknown,not found
+LARGE,Wurldwide LLC DBA Statue LLC,2025-09-17,Wurldwide LLC,Roadrunner Leap LLC,,unknown,not found
+LARGE,NTT Global Data Centers Americas DALLASTX2/TX3/TX4,2022-10-01,NTT Global Data Centers TX,Amazon Data Services,Dallas,high,"same Garland campus as QDC rows NTT Dallas TX2-TX4 (TDLR TABS); Comptroller large list LD315452, read 2026-12-06"

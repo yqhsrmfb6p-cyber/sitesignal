@@ -1,0 +1,39 @@
+# Environments and editor files
+.venv/
+.venv-old/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Data: about 1.5 GB in total. Downloaded sources and intermediate tables stay local;
+# the notebooks rebuild them. Hand-collected source files, sourced fixes and exclusions,
+# frozen forecasts and prediction logs are kept, because they show where each decision came from.
+data/interim/
+data/refresh_history/
+
+data/raw/*
+!data/raw/state_permits/
+!data/raw/state_incentives/
+!data/raw/monthly/
+!data/raw/crypto_ai_conversions.csv
+!data/raw/epa_county_fixes.csv
+!data/raw/epa_record_exclusions.csv
+!data/raw/epa_icis_air_source.csv
+!data/raw/hifld_transmission_lines_source.json
+!data/raw/incentive_outcome_verification_step166.csv
+!data/raw/va_air_permits_sources.csv
+!data/raw/va_air_permits_bangsund.csv
+!data/raw/va_deq_datacenter_air_permits.csv
+
+data/processed/*
+!data/processed/forecast_2026_12_national.csv
+!data/processed/forecast_2026_12_four_states.csv
+!data/processed/early_warning_watchlist_national.csv
+!data/processed/live_signals_all_counties.csv
+!data/processed/state_dc_incentive_contracts.csv
+!data/processed/tx_local_dc_agreements.csv
+!data/processed/incentive_signal_backtest.csv
+
+# Plotly HTML maps: each embeds its own ~4.8 MB copy of plotly.js (61.5 MB in all).
+# The notebooks regenerate them.
+visualizations/*.html

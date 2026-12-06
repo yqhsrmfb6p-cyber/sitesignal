@@ -1,0 +1,17 @@
+# Indiana Economic Development Corp. transparency portal, fund type DATA (data center sales tax exemption).
+# Source: https://transparencyportal.iedc.in.gov/searchtaxgrantloancontracts (Fund Type = DATA), read 2026-12-03.
+# contract_date is the executed contract date; Microsoft Mishawaka is "Pending Accepted Offer" (no date yet).
+project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs
+423333,Blocke LLC,Jeffersonville,Clark,2023-12-11,Executed,3200000000,1146235261,50
+420889,Jumping Bison LLC,Wilmington,Decatur,2024-12-19,Executed,3200000000,0,50
+424313,Hatchworks LLC,Ft. Wayne,Allen,2024-01-26,Executed,830000000,3140821294.68,30
+424557,Orla LLC,Lebanon,Boone,2024-12-19,Executed,6400000000,837418750,50
+423626,"Digital Egg Investments, LLC",Peru,Miami,2023-07-18,Executed,15411500,28923803.46,8
+423583,"Digital Egg Investments, LLC",Rochester,Fulton,2023-06-22,Executed,27351574,18087291.73,8
+419963,"DX Hammond Opco, LLC",Indianapolis,Lake,2019-04-17,Post Term Reporting Period,47505944.56,186954143,
+425828,Woodland Caribou LLC,Monrovia,Morgan,2025-11-06,Executed,1000000000,99572972,50
+427314,Lavender Fields Holdings LLC,Michigan City,La Porte,2025-11-06,Executed,831960985,0,30
+427651,"Amazon Data Services, Inc.",Hobart,Lake,2026-05-20,Executed,1250000000,0,50
+427753,Terra Industry LLC,Hillsdale,Vermillion,2026-08-18,Executed,41850000,0,20
+425481,Microsoft Corporation,Mishawaka,La Porte,,Pending Accepted Offer,2980000000,0,200
+424567,"Amazon Data Services, Inc.",New Carlisle,St Joseph,2024-11-08,Executed,11176000000,8735747538,1079

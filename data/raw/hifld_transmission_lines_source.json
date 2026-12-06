@@ -1,0 +1,8 @@
+{
+  "source": "HIFLD Open \u2014 Electric Power Transmission Lines (ORNL/DHS)",
+  "service": "https://services1.arcgis.com/Hp6G80Pky0om7QvQ/arcgis/rest/services/Electric_Power_Transmission_Lines/FeatureServer/0/query",
+  "fields": "ID,TYPE,STATUS,OWNER,VOLTAGE,VOLT_CLASS,INFERRED,SUB_1,SUB_2",
+  "records": 52244,
+  "downloaded": "2026-12-03",
+  "license": "Public domain (U.S. Government work)"
+}

@@ -1,0 +1,11 @@
+{
+ "snapshot": "2026-12-03-v2",
+ "as_of": "2026-11-30",
+ "created": "2026-12-03",
+ "note": "Re-frozen after Step 159b/160 data fixes (Ohio statewide-deal sites, EPA county fixes, Texas Comptroller counties and same-site rule, crypto->AI conversions). This is the forecast to score. The original 2026-12-03 snapshot is kept unchanged for the record.",
+ "files": {
+  "early_warning_watchlist_national.csv": "c29a2450e910a7c34fb93ce823209e866577908b687225f7522c7879ff763cbe",
+  "forecast_2026_12_four_states.csv": "98096169938212c6f1c7ade29720bb5d8be1e6ca651259e248c3916b51ffee8d",
+  "forecast_2026_12_national.csv": "b8233c4ff589e032622e4fbf056a6a5ad352f86357d4e6f6c306c0b9ec5b99d5"
+ }
+}

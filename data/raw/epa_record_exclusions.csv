@@ -1,0 +1,4 @@
+# EPA air inventory records that are not real data center sites. Excluded from signals and outcomes (Step 167).
+# Checked 2026-12-03 against the EPA record itself (data/processed/epa_datacenter_air_inventory.csv).
+epa_air_id,facility_name,reason
+ND0000003801500065,1 AAA WINDSOR TEST SITE,"Placeholder/test record: name says TEST SITE, status Permanently Closed, first-record date 2028-02-01 (in the future), street address in Bismarck but county code 38065 (Oliver County)"

@@ -1,0 +1,3 @@
+source,url,file,rows,downloaded,license
+Virginia DEQ issued air permits for data centers,https://www.deq.virginia.gov/news-info/shortcuts/permits/air/issued-air-permits-for-data-centers,data/raw/va_deq_datacenter_air_permits.csv,196,2026-12-03,Public government record
+Bangsund data-center-generator-permits (air_permits_VA.csv),https://raw.githubusercontent.com/jsbangsund/data-center-generator-permits/main/data/air_permits_VA.csv,data/raw/va_air_permits_bangsund.csv,822,2026-12-03,CC-BY-4.0 (attribution required)

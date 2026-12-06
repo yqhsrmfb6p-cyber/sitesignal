@@ -1,0 +1,15 @@
+# Louisiana Economic Development FastLane public search, "Advance Notification" (https://fastlaneng.louisianaeconomicdevelopment.com/public/search/bi), read 2026-12-03.
+# Searched every year 2015-2025 for programs EZ, QJ, ITE and RTA; kept filings with NAICS 518xxx or data-center words in the name/description that are actually data centers.
+# contract_date = advance notification received date (the first public filing, not a board approval). contract_status = FastLane status on 2026-12-03.
+# FastLane stops at 2025-07-01: Quality Jobs and Enterprise Zone took no new advance notifications after 2025-06-30 (R.S. 51:2461; LDR sunset chart).
+# Louisiana's own data center sales tax rebate (Act 730 of 2024, R.S. 47:305.73) is NOT in FastLane and has no public project list.
+# Excluded matches (not data centers): Hood Container mill generator, IDScan.net, Gutsy, EquipmentShare x3, Computer Sciences Corp/DXC x2 (IT services offices),
+#   Rasa Solutions, Cameron International "Project Pronto" (makes server racks), PTS Power Temp x2, K&B Machine Works, ProWatch, HRM Concrete x2, Accruent,
+#   Neuro.io MindMaze AI Hub x2 (pharma/AI lab), CellXion, General Informatics, Procore (software office, NAICS 518210, $100K), Saronic, Universal Data (school wireless),
+#   Louisiana Technology Group, Bell Helicopter "Project Cloud", iSeatz, LaRoque Systems x2 (telehealth software), Gron Fuels, G&J Land and Marine, Gatik AI, ASH Industries, Rogue Goliath Studios, Exxon refinery.
+# Hut 8: FastLane lists $96.72B (full 2,040 MW buildout). Phase I investment of up to $10B per LED/Entergy announcement (https://www.opportunitylouisiana.gov/news/hut-8-selects-southeast-louisiana-as-site-of-10-billion-artificial-intelligence-data-center) - $10B used.
+# Hut 8 River Bend is an AI/hyperscale campus (FastLane description; 245 MW Fluidstack lease), not crypto mining.
+state,project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs,source
+LA,20151818-EZ,"EATELCORP, LLC (Venyu data center, Selber Bros. Building)",Shreveport,Caddo,2015-11-09,Project Closed,15500000,,,FastLane 20151818-EZ
+LA,20250208-QJ,"Hut 8 DC Corp (River Bend Data Center Campus)",St. Francisville,West Feliciana,2025-05-30,Contract Active,10000000000,,608,FastLane 20250208-QJ; investment per LED announcement
+LA,20250320-QJ,"Meta (RPL Richland Parish Data Center)",,Richland,2025-06-27,Project In Review,10000000000,,300,FastLane 20250320-QJ

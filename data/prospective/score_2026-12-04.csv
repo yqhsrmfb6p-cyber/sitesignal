@@ -1,0 +1,10 @@
+log,status,group,counties,new_site,hit_rate_pct,share_of_all_new_sites_pct
+prediction_log_2026-11-30.csv,INTERIM,model top 100,100,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,model top 300,300,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,on watch list,112,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,any live signal,137,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,incentive signal,35,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,neither top 300 nor any signal,2787,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,all counties,3144,0,0.0,0.0
+prediction_log_2026-11-30.csv,INTERIM,AUC model rank,3144,0,,
+prediction_log_2026-11-30.csv,INTERIM,"AUC signal first, then model",3144,0,,

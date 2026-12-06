@@ -1,0 +1,10 @@
+# Wisconsin WEDC Data Center Sales and Use Tax Exemption certifications (program began Oct 2023).
+# Source: WEDC Annual Report on Economic Development searchable data, https://wedc.my.salesforce-sites.com/AnnualReport (read 2026-12-03),
+# filtered to Program = "Data Center Sales and Use Tax Exemption". contract_date = WEDC Award Date. WEDC lists no investment amount.
+# County check: WEDC lists Degas LLC (Beaver Dam) in Chippewa County; the site is Beaver Dam Commerce Park in DODGE County
+# (Cleanview; WPR; ENR) and WEDC's own coordinates are not in Chippewa - corrected to Dodge.
+state,project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs,source
+WI,1566277,Microsoft Corporation,Mount Pleasant,Racine,2024-07-23,Active,,,,WEDC ARED Item-871625
+WI,1570398,"Epic Hosting, LLC",Verona,Dane,2024-09-24,Active,,,,WEDC ARED Item-871745
+WI,1574833,"Degas, LLC (Meta Beaver Dam)",Beaver Dam,Dodge,2025-02-18,Active,1000000000,,,WEDC ARED Item-871855; county corrected per https://cleanview.co/data-centers/wisconsin/1624/degas-beaver-dam-data-center ; investment per https://www.enr.com/articles/62090-wisconsin-lands-1b-meta-data-center-as-mortenson-expands-hyperscale-work
+WI,1585501,Oracle America Cloud Services LLC,Port Washington,Ozaukee,2025-10-31,Active,,,,WEDC ARED Item-872133

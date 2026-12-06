@@ -1,0 +1,8 @@
+# SiteSignal prospective outcomes found by the fixed monthly searches (Step 167). See MONTHLY_REFRESH.md section 11.
+# Record EVERY new U.S. data center construction start the searches turn up, in ANY county - do not look at the county's rank or signals first.
+# new_site: yes = a new campus or a first building at a new site; no = expansion of an existing campus (kept for the record, not scored).
+# construction_start: groundbreaking / site work start, YYYY-MM-DD (use the 1st of the month if only the month is known; say so in date_basis).
+# is_crypto: yes for crypto mining (not scored). source_url: the page that gives the date. found_via: which fixed search found it.
+county_fips,state,county,site_name,company,new_site,construction_start,date_basis,is_crypto,source_url,found_via,recorded_on,notes
+01117,AL,Shelby,Digi Power X Columbiana AI data center (former foundry site),Digi Power X,yes,2026-05-01,article 2026-05-05 says construction begins immediately; month only,no,https://constructionreviewonline.com/construction-starts-on-40-mw-ai-data-center-in-columbiana-alabama-after-1-1b-deal/,data center campus construction begins December 2026,2026-12-06,"Cerebras colocation; county from city (Columbiana, Shelby County seat); before 2026-11-30 log window"
+51197,VA,Wythe,Fluidstack Progress Park Lot 35 campus,Fluidstack,yes,2026-10-01,under way by 2026-10-28 open house; exact start not given (article 2026-11-10),no,https://baxtel.com/posts/fluidstack-starts-construction-on-99-acre-wythe-county-data-center-campus,data center construction underway county December 2026,2026-12-06,acquired from Solis Arx; before 2026-11-30 log window

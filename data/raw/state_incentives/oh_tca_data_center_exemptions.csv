@@ -1,0 +1,27 @@
+# Ohio Data Center Tax Exemption (ORC 122.175) projects approved by the Tax Credit Authority, 2014–June 2026.
+# Source: Ohio Department of Development, "Ohio Data Center Tax Exemption Projects Summary (Last Updated 6/10/2026)",
+# submitted to the Ohio House Select Committee on Data Centers, 2026-06-11:
+# https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/committees/cmte_h_data_centers_1/meetings/cmte_h_data_centers_1_2026-06-11-1000_1440/submissions/dcteprojectssummary.pdf
+# contract_date = TCA approval date. Statewide agreements with no site (Vadata/Amazon 2014, Sidecat/Meta 2017,
+# Montauk/Google 2018) are left out. "Akron" (Ark Data) -> Summit County. Cologix 2026 covers two sites (Delaware, Licking).
+# The governor paused new data center exemptions in May 2026; the June 1, 2026 Cologix approval was the last.
+state,project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs
+OH,1,Cleveland Tech Holdings (H5 Rockwell),Cleveland,Cuyahoga,2014-01-27,TCA approved,100000000,,
+OH,4,AEP,Columbus,Franklin,2018-06-25,TCA approved,109498122,,
+OH,6,Progressive Insurance,,Cuyahoga,2018-12-10,TCA approved,100000000,,
+OH,7,Kroger,,Hamilton,2020-07-27,TCA approved,104847133,,
+OH,8,Ohio River Partners,,Monroe,2021-08-23,TCA approved,120000000,,
+OH,9,Cologix,,Delaware,2022-08-29,TCA approved,1319000000,,
+OH,10,Aligned Data,,Erie,2023-09-25,TCA approved,202000000,,
+OH,11,"Quality Technology Services, LLC",,Licking,2023-12-11,TCA approved,1544000000,,
+OH,12,CyrusOne,,Warren,2023-12-11,TCA approved,135000000,,
+OH,13,CyrusOne,,Licking,2024-04-01,TCA approved,285000000,,
+OH,14,Vantage,,Licking,2024-06-24,TCA approved,2285000000,,
+OH,15,Microsoft,,Licking,2024-10-27,TCA approved,1000000000,,
+OH,16,Vantage,Millersport,Fairfield,2025-10-08,TCA approved,4200000000,,
+OH,17,Constant Company (Vultr / 5C),Springfield,Clark,2025-10-27,TCA approved,901311378,,
+OH,18,EdgeConnex,New Albany,Licking,2025-10-27,TCA approved,1000000000,,
+OH,19,Crusoe Energy Systems,Springfield,Clark,2025-12-15,TCA approved,444500000,,
+OH,20,Ark Data,Akron,Summit,2026-03-02,TCA approved,136050000,,
+OH,21a,Cologix,,Delaware,2026-06-01,TCA approved,583500000,,
+OH,21b,Cologix,Johnstown,Licking,2026-06-01,TCA approved,583500000,,

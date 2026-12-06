@@ -1,0 +1,99 @@
+sic|facility_name|permit_no|issued|docs|permit_type
+7374|ADP Data Center (DC1)|7374-121-0929-S-01-0|29-Aug-2014|Narrative|SIP
+7374|Aligned Data Centers ATL01|7374-097-0098-S-01-0|19-Feb-2024|Narrative|SIP
+7374|Amazon Data Services, Inc. ATL057|7374-117-0093-B-01-0|21-Sep-2023|Narrative|SIP
+7374|Amazon Data Services, Inc. ATL068 and ATL078 Campuses|7374-097-0101-S-01-0|18-Aug-2025|Narrative|SIP
+7374|Amazon Data Services, Inc. ATL089 Campus|7374-217-0078-E-01-0|29-Jun-2026|Narrative|SIP
+7374|ATL2 Data Center|7374-217-0079-S-01-0|29-Jun-2026|Narrative|SIP
+7374|Core Scientific-Dalton 01|7374-313-0171-S-01-0|14-Aug-2026|Narrative|SIP
+7374|Core Scientific-Dalton 4 Enterprise Drive|7374-313-0172-S-01-0|11-Jun-2026|Narrative|SIP
+7374|Data Center Atlanta, LLC|7374-121-0941-S-02-0|19-Apr-2018|Narrative|SIP
+7374|Data Center Atlanta, LLC|7374-121-0941-S-01-0|5-Jan-2017|Narrative|SIP
+7374|Data Center Fulton, LLC|7374-121-0973-S-01-0|3-Jan-2024|Narrative|SIP
+7374|DB Data Center Boulder Park, LLC|7374-121-0984-S-01-0|6-Jun-2025|Narrative|SIP
+7374|DCB Atlanta East, LLC|7374-247-0076-B-01-0|26-Feb-2025|Narrative|SIP
+7374|DCB Atlanta West, LLC|7374-097-0102-S-01-0|28-Jan-2026|Narrative|SIP
+7374|Edgeconnex ATL11, LLC|7374-121-0977-S-01-1|25-Mar-2026|Narrative|SIP
+7374|Edgeconnex ATL11, LLC|7374-121-0977-S-01-0|26-Sep-2024|Narrative|SIP
+7374|Edged Energy Atlanta Data Center|7374-121-0972-S-01-1|10-Feb-2026|Narrative|SIP
+7374|Edged Energy Atlanta Data Center|7374-121-0972-S-01-0|7-Mar-2024|Narrative|SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-02-3|3-Aug-2017|Narrative|SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-02-2|27-Aug-2015|Narrative|SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-02-1|10-Dec-2013|Narrative|SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-02-0|5-Aug-2011|Narrative|SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-01-1|24-Jul-2008||SIP
+7374|Enterprise Services, LLC|7374-135-0263-S-01-0|25-Oct-2006||SIP
+7374|Equinix Atlanta Data Center|7374-151-0068-E-01-0|30-Jun-2026|Narrative|SIP
+7374|Flexential Corporation|7374-097-0100-S-01-1|5-May-2026|Narrative|SIP
+7374|Flexential Corporation|7374-097-0100-S-01-0|25-Apr-2025|Narrative|SIP
+7374|GA1|7374-157-0077-S-01-0|29-Jul-2025|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-5|20-Dec-2023|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-4|4-Mar-2022|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-3|3-Mar-2020|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-2|17-Oct-2019|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-1|22-Aug-2018|Narrative|SIP
+7374|Morning Hornet, LLC|7374-217-0072-S-01-0|14-Dec-2017|Narrative|SIP
+7374|QTS Fayetteville I, LLC|7374-113-0073-S-01-2|17-Oct-2024|Narrative|SIP
+7374|QTS Fayetteville I, LLC|7374-113-0073-S-01-1|16-Feb-2024|Narrative|SIP
+7374|QTS Fayetteville I, LLC|7374-113-0073-S-01-0|11-Oct-2023|Narrative|SIP
+7374|Rosewall Pines Holdings LLC|7374-285-0109-S-01-0|30-Jun-2026|Narrative|SIP
+7374|SDC ATLA|7374-097-0103-S-01-0|29-Jun-2026|Narrative|SIP
+7374|T5@Atlanta III, LLC|7374-097-0093-B-01-0|1-Feb-2021|Narrative|SIP
+7374|Vantage Data Centers GA1, LLC|7374-121-0981-S-01-0|6-May-2025|Narrative|SIP
+7374|Vantage Data Centers GA2, LLC|7374-121-0982-S-01-0|6-May-2025|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-03-0|25-Aug-2026|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-02-3|3-Aug-2017|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-02-2|27-Aug-2015|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-02-1|12-Dec-2013|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-02-0|5-Aug-2011|Narrative|SIP
+7374|Westside Parkway Owner LLC|7374-121-0846-S-01-0|10-Jan-2007||SIP
+7376|ATL1-NP|7376-121-0863-S-04-0|23-Sep-2026|Narrative|SIP
+7376|ATL1-NP|7376-121-0863-S-03-0|3-Nov-2025|Narrative|SIP
+7376|ATL1-NP|7376-121-0863-S-02-1|30-Jan-2024|Narrative|SIP
+7376|ATL1-NP|7376-121-0863-S-02-0|13-Dec-2017|Narrative|SIP
+7376|ATL1-NP|7376-121-0863-S-01-0|16-Nov-2009|Narrative|SIP
+7376|Equinix|7376-121-0868-S-01-0|26-Aug-2010|Narrative|SIP
+7376|Microsoft Corporation - ATL06 Facility|7376-121-0969-S-01-1|27-Nov-2024|Narrative|SIP
+7376|Microsoft Corporation - ATL06 Facility|7376-121-0969-S-01-0|30-Nov-2022|Narrative|SIP
+7376|Microsoft Corporation - FTY01 Facility|7376-097-0097-S-01-2|15-Apr-2025|Narrative|SIP
+7376|Microsoft Corporation - FTY01 Facility|7376-097-0097-S-01-1|28-Jun-2024|Narrative|SIP
+7376|Microsoft Corporation - FTY01 Facility|7376-097-0097-S-01-0|13-Oct-2022|Narrative|SIP
+7376|Microsoft Corporation- CCO06 Facility|7376-121-0968-E-02-0|4-Jun-2025|Narrative|SIP
+7376|Microsoft Corporation- CCO06 Facility|7376-121-0968-S-01-1|10-Jul-2024|Narrative|SIP
+7376|Microsoft Corporation- CCO06 Facility|7376-121-0968-S-01-0|26-Oct-2022|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-V-07-0|29-Jun-2026|Narrative|Title V
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-E-06-1|17-Apr-2025|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-E-06-0|9-Nov-2022|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-S-05-1|29-Sep-2021|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-S-05-0|26-Sep-2019|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-V-04-0|29-Jun-2017|Narrative|Title V
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-V-03-3|17-Aug-2015|Narrative|Title V
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-V-03-2|28-Jan-2014|Narrative|Title V
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-V-03-0|2-Mar-2012|Narrative|Title V
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-E-02-1|26-Mar-2010|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-E-02-0|23-Feb-2010|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-S-01-1|13-Nov-2008|Narrative|SIP
+7376|Quality Investment Properties Metro, LLC|7376-121-0847-S-01-0|8-Jun-2007||SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-08-2|6-Apr-2026|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-08-1|28-May-2024|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-08-0|2-Nov-2023|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-07-3|17-Aug-2022|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-07-2|2-Dec-2021|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-07-1|12-May-2021|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-07-0|27-Dec-2018|Narrative|SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-V-06-0|18-Jul-2014|Narrative|Title V
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-V-05-3|17-Apr-2012|Narrative|Title V
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-V-05-2|13-Jan-2010|Narrative|Title V
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-V-05-1|16-Nov-2009|Narrative|Title V
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-V-05-0|13-Nov-2008|Narrative|Title V
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-04-0|25-Jul-2007||SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-03-0|20-Apr-2006||SIP
+7376|Quality Investment Properties Suwanee, LLC|7376-135-0235-S-02-0|26-Oct-2005||SIP
+7376|SI ATL01A ABS, LLC|7376-121-0888-S-01-0|23-May-2011|Narrative|SIP
+7375|The Keep 2 Campus|7375-015-0156-E-01-1|10-Nov-2026|Narrative|SIP
+7375|The Keep 2 Campus|7375-015-0156-E-01-0|26-Sep-2025|Narrative|SIP
+7375|The Keep Campus|7375-097-0091-S-01-3|15-Apr-2025|Narrative|SIP
+7375|The Keep Campus|7375-097-0091-S-01-2|31-Jan-2022|Narrative|SIP
+7375|The Keep Campus|7375-097-0091-S-01-1|28-Jun-2019|Narrative|SIP
+7375|The Keep Campus|7375-097-0091-S-01-0|9-Feb-2018|Narrative|SIP
+7379|Ncr (Retail Prods)|7379-135-0188-S-01-0|9-Dec-2003||SIP

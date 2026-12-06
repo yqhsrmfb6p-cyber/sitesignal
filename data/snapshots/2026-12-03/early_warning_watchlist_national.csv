@@ -1,0 +1,90 @@
+county_fips,county_name,state,rank,chance_pct,signal_count,signals,evidence,prior_permitted_sites,history_source
+48113,Dallas County,TX,7,96.2,3,"construction, local_incentive, tax_registration","8 data center construction record(s) in the last 12 months, e.g. Aligned | 1 city/county incentive agreement(s) for a data center, e.g. Amazon Data Center Services, Inc with Grand Prairie (Nov 2026) | 1 Texas Comptroller data center registration(s), e.g. Project Watertower",14,state records
+48441,Taylor County,TX,83,39.1,3,"construction, local_incentive, tax_registration","2 data center construction record(s) in the last 12 months, e.g. Crusoe | 1 city/county incentive agreement(s) for a data center, e.g. Lancium Abilene LLC with Abilene City (Mar 2026) | 2 Texas Comptroller data center registration(s), e.g. Lancium Abilene Clean Campus X",2,state records
+48207,Haskell County,TX,294,8.5,3,"construction, dc_power, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Google Thelma | 2 Texas Comptroller data center registration(s), e.g. Thelma Data Center | 1,766 MW proposed by data center-linked developers (Briggs Solar, LLC)",2,state records
+48179,Gray County,TX,313,7.7,3,"construction, dc_power, tax_registration","3 data center construction record(s) in the last 12 months, e.g. Google Meitner | 1 Texas Comptroller data center registration(s), e.g. Meitner Data Center | 500 MW proposed by data center-linked developers (IP Meitner Solar)",1,state records
+48161,Freestone County,TX,342,6.8,3,"construction, ipp_gas, tax_registration","3 data center construction record(s) in the last 12 months, e.g. DFW20 Freestone | 1 Texas Comptroller data center registration(s), e.g. Freestone Data Center | 444 MW of proposed independent gas generation (Pin Oak Creek Energy Center, LLC)",1,state records
+48439,Tarrant County,TX,10,93.7,2,"construction, tax_registration","5 data center construction record(s) in the last 12 months, e.g. DAL130 | 3 Texas Comptroller data center registration(s), e.g. Hicks Field Data Center",10,state records
+48029,Bexar County,TX,16,91.0,2,"construction, tax_registration","4 data center construction record(s) in the last 12 months, e.g. Unnamed SA | 4 Texas Comptroller data center registration(s), e.g. SA01 DATA CENTER",10,state records
+48491,Williamson County,TX,45,62.4,2,"construction, tax_registration","2 data center construction record(s) in the last 12 months, e.g. Skybox | 2 Texas Comptroller data center registration(s), e.g. Hutto Data Center 4 LLC",3,state records
+48139,Ellis County,TX,50,61.0,2,"construction, tax_registration","5 data center construction record(s) in the last 12 months, e.g. DataBank | 3 Texas Comptroller data center registration(s), e.g. East Prairie Ridge 3",4,state records
+48021,Bastrop County,TX,65,49.1,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Project Longhorn | 2 Texas Comptroller data center registration(s), e.g. ECX AUS31-36",4,state records
+48027,Bell County,TX,70,46.0,2,"construction, tax_registration","2 data center construction record(s) in the last 12 months, e.g. AUS02 Temple | 1 Texas Comptroller data center registration(s), e.g. Temple Data Center",3,state records
+48355,Nueces County,TX,78,41.2,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Beacon Point | 2 Texas Comptroller data center registration(s), e.g. Beacon Point 2 Data Center",4,state records
+48371,Pecos County,TX,90,37.5,2,"construction, tax_registration","4 data center construction record(s) in the last 12 months, e.g. Amazon Pecos | 2 Texas Comptroller data center registration(s), e.g. Poolside Data Center, Pecos County II",3,state records
+48231,Hunt County,TX,124,24.8,2,"construction, tax_registration","2 data center construction record(s) in the last 12 months, e.g. Core Scientific | 1 Texas Comptroller data center registration(s), e.g. Project Royse",2,state records
+18089,Lake County,IN,144,21.3,2,"construction, local_incentive","1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Dx Hammond Jv Llc (Nov 2026) | 1 state data center tax-exemption contract(s), e.g. Amazon Data Services, Inc. ($1.2B expected, May 2026)",1,EPA air permits + atlas (approximate)
+18109,Morgan County,IN,239,12.0,2,"construction, local_incentive","2 new EPA air permit record(s) for a data center since Nov 2025, e.g. Woodland Caribou Llc (Nov 2026) | 1 state data center tax-exemption contract(s), e.g. Woodland Caribou LLC ($1.0B expected, Nov 2025)",2,EPA air permits + atlas (approximate)
+18091,LaPorte County,IN,253,10.8,2,"construction, local_incentive","1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Lavender Fields Holdings Llc (Nov 2026) | 2 state data center tax-exemption contract(s), e.g. Microsoft Corporation ($3.0B expected, pending)",1,EPA air permits + atlas (approximate)
+48475,Ward County,TX,258,10.5,2,"ipp_gas, tax_registration","3 Texas Comptroller data center registration(s), e.g. South Monahans Datacenter | 2,355 MW of proposed independent gas generation (Cedarvale Gas)",2,state records
+48189,Hale County,TX,267,9.8,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Aligned | 2 Texas Comptroller data center registration(s), e.g. Fluidstack Abernathy Data Center",2,state records
+17167,Sangamon County,IL,299,8.3,2,"construction, ipp_gas","1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Central Computing Facility, Cms (Sep 2026) | 1,277 MW of proposed independent gas generation (Lincoln Land Energy Center)",1,EPA air permits + atlas (approximate)
+48055,Caldwell County,TX,301,8.2,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Prime | 2 Texas Comptroller data center registration(s), e.g. AUS01-04, 05, 06 Data Center",1,state records
+48481,Wharton County,TX,306,8.1,2,"construction, tax_registration","11 data center construction record(s) in the last 12 months, e.g. Amazon Boling | 1 Texas Comptroller data center registration(s), e.g. Gulf Horizon Data Center",2,state records
+18011,Boone County,IN,320,7.4,2,"construction, local_incentive","1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Orla Llc (Nov 2026) | 1 state data center tax-exemption contract(s), e.g. Orla LLC ($6.4B expected, Dec 2024)",1,EPA air permits + atlas (approximate)
+48035,Bosque County,TX,386,5.8,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. CyrusOne | 3 Texas Comptroller data center registration(s), e.g. C1 Bosque II LLC",1,state records
+48065,Carson County,TX,538,3.8,2,"dc_power, ipp_gas","16,147 MW proposed by data center-linked developers (Project Matador Gas Plant (PMG)) | 11,679 MW of proposed independent gas generation (Project Matador Gas Plant (PMG))",1,state records
+48125,Dickens County,TX,662,3.0,2,"construction, tax_registration","4 data center construction record(s) in the last 12 months, e.g. Galaxy Helios | 1 Texas Comptroller data center registration(s), e.g. HEL05",2,state records
+48349,Navarro County,TX,706,2.9,2,"construction, tax_registration","1 data center construction record(s) in the last 12 months, e.g. Riot | 2 Texas Comptroller data center registration(s), e.g. Riot Corsicana Data Center 02",0,state records
+28089,Madison County,MS,105,32.4,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Amazon Data Services Inc, Madison Mega Site (Mar 2026)",4,EPA air permits + atlas (approximate)
+47157,Shelby County,TN,106,32.3,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. 5C Mem01 Inc (Dec 2025)",2,EPA air permits + atlas (approximate)
+13217,Newton County,GA,109,30.4,1,construction,"2 data center construction record(s) in the last 12 months, e.g. ATL2 Data Center",3,state records
+37063,Durham County,NC,114,28.0,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Acehost Raleigh - Durham Data Center (Oct 2026)",2,EPA air permits + atlas (approximate)
+35061,Valencia County,NM,149,20.4,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Greater Kudu - Los Lunas Facility (Nov 2026)",2,EPA air permits + atlas (approximate)
+48157,Fort Bend County,TX,155,19.9,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Terisys Thompsons",1,state records
+48325,Medina County,TX,178,17.3,1,construction,"2 data center construction record(s) in the last 12 months, e.g. Microsoft SAT",2,state records
+13151,Henry County,GA,189,16.4,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Equinix Atlanta Data Center",1,state records
+36071,Orange County,NY,197,15.1,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Kyndryl Inc - Sterling Forest (Dec 2025)",1,EPA air permits + atlas (approximate)
+48075,Childress County,TX,200,14.7,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Project Hyper",3,state records
+48217,Hill County,TX,206,14.1,1,construction,"4 data center construction record(s) in the last 12 months, e.g. Nexus",2,state records
+16027,Canyon County,ID,209,14.0,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Qlever Data Centers - Boise (Nov 2026)",1,EPA air permits + atlas (approximate)
+34021,Mercer County,NJ,227,12.8,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Qts Investments Properties Princeton Llc (Mar 2026)",1,EPA air permits + atlas (approximate)
+17093,Kendall County,IL,232,12.4,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Equinix Llc (Sep 2026)",1,EPA air permits + atlas (approximate)
+48061,Cameron County,TX,240,11.9,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Starbase Super Compute Facility",1,state records
+27139,Scott County,MN,251,10.9,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Msp 4 (Oct 2026)",1,EPA air permits + atlas (approximate)
+48415,Scurry County,TX,252,10.9,1,tax_registration,"2 Texas Comptroller data center registration(s), e.g. Scurry County Data Center Building 2",1,state records
+39151,Stark County,OH,259,10.5,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Cmh175 Campus (Nov 2026)",1,EPA air permits + atlas (approximate)
+39023,Clark County,OH,269,9.7,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Cmh01 Holdings Lp (Dec 2025)",1,EPA air permits + atlas (approximate)
+51033,Caroline County,VA,274,9.6,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Clean Arc Data Centers - VA-1 Campus",1,state records
+48389,Reeves County,TX,275,9.5,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Alpha Digital Campus",1,state records
+48221,Hood County,TX,277,9.3,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Spectrum Data Center",1,state records
+18003,Allen County,IN,278,9.2,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Hatchworks Llc (Nov 2026)",1,EPA air permits + atlas (approximate)
+13285,Troup County,GA,279,9.2,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Rosewall Pines Holdings LLC",1,state records
+01101,Montgomery County,AL,285,8.8,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Dotier, Llc (Mar 2026)",1,EPA air permits + atlas (approximate)
+06019,Fresno County,CA,314,7.7,1,dc_power,"2,586 MW proposed by data center-linked developers (Darden I Solar)",0,EPA air permits + atlas (approximate)
+48309,McLennan County,TX,346,6.7,1,local_incentive,"1 city/county incentive agreement(s) for a data center, e.g. GXMG LLC with McGregor (Jun 2026)",0,state records
+48191,Hall County,TX,354,6.5,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Lancium Clean Campus - Turkey 1",1,state records
+48495,Winkler County,TX,367,6.2,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Cipher Black Pearl LLC Data Center",2,state records
+28075,Lauderdale County,MS,368,6.2,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Compass Datacenters Jan I, Llc (Nov 2026)",1,EPA air permits + atlas (approximate)
+48331,Milam County,TX,385,5.8,1,tax_registration,"3 Texas Comptroller data center registration(s), e.g. Riot Rockdale Data Center 2",1,state records
+48133,Eastland County,TX,393,5.7,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Ranger Data Center",1,state records
+12101,Pasco County,FL,413,5.2,1,ipp_gas,612 MW of proposed independent gas generation (Shady Hills Combined Cycle Facility),0,EPA air permits + atlas (approximate)
+05035,Crittenden County,AR,416,5.1,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Groot, Llc. (Jan 2026)",1,EPA air permits + atlas (approximate)
+48093,Comanche County,TX,420,5.1,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Comanche AIDC",1,state records
+48289,Leon County,TX,503,4.0,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Jewett Data Solutions",1,state records
+48197,Hardeman County,TX,518,3.9,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Clocktower Quanah",1,state records
+48487,Wilbarger County,TX,529,3.8,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Google Rise",1,state records
+39155,Trumbull County,OH,566,3.5,1,ipp_gas,988 MW of proposed independent gas generation (Trumbull Energy Center),0,EPA air permits + atlas (approximate)
+48153,Floyd County,TX,588,3.4,1,construction,"6 data center construction record(s) in the last 12 months, e.g. Amazon Floydada",1,state records
+48417,Shackelford County,TX,614,3.3,1,construction,"8 data center construction record(s) in the last 12 months, e.g. Vantage",1,state records
+37153,Richmond County,NC,624,3.2,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. Amazon Data Services, Inc. - Energy Way Tech Campus (Sep 2026)",1,EPA air permits + atlas (approximate)
+48049,Brown County,TX,723,2.8,1,dc_power,"160 MW proposed by data center-linked developers (IP Radian, LLC)",0,state records
+48433,Stonewall County,TX,729,2.8,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Project Sunrise",1,state records
+48263,Kent County,TX,773,2.6,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Project Hyper",1,state records
+55127,Walworth County,WI,813,2.5,1,ipp_gas,324 MW of proposed independent gas generation (Foundry Ridge Energy Center LLC),0,EPA air permits + atlas (approximate)
+48033,Borden County,TX,836,2.4,1,tax_registration,"2 Texas Comptroller data center registration(s), e.g. Long Draw Data Center",2,state records
+48489,Willacy County,TX,903,2.2,1,construction,"1 data center construction record(s) in the last 12 months, e.g. Soluna Kati",1,state records
+26025,Calhoun County,MI,1012,2.0,1,ipp_gas,"1,000 MW of proposed independent gas generation (MEC North)",0,EPA air permits + atlas (approximate)
+18019,Clark County,IN,1016,2.0,1,local_incentive,"1 state data center tax-exemption contract(s), e.g. Blocke LLC ($3.2B expected, Dec 2023)",0,EPA air permits + atlas (approximate)
+42063,Indiana County,PA,1023,2.0,1,ipp_gas,"4,396 MW of proposed independent gas generation (Homer City Generating Station)",0,EPA air permits + atlas (approximate)
+48223,Hopkins County,TX,1073,1.8,1,local_incentive,"1 city/county incentive agreement(s) for a data center, e.g. SSDC1, LLC with Sulphur Springs (May 2025)",0,state records
+48071,Chambers County,TX,1330,1.5,1,ipp_gas,721 MW of proposed independent gas generation (Cedar Bayou 5),0,state records
+48287,Lee County,TX,1450,1.4,1,ipp_gas,"1,290 MW of proposed independent gas generation (Sandow Lakes Energy Station)",0,state records
+18153,Sullivan County,IN,1675,1.2,1,ipp_gas,"964 MW of proposed independent gas generation (Sycamore Riverside Energy, LLC)",0,EPA air permits + atlas (approximate)
+48117,Deaf Smith County,TX,1683,1.2,1,dc_power,"1,170 MW proposed by data center-linked developers (IP Roman Wind)",0,state records
+54033,Harrison County,WV,1958,1.0,1,ipp_gas,579 MW of proposed independent gas generation (Wolf Summit Energy),0,EPA air permits + atlas (approximate)
+18031,Decatur County,IN,1971,1.0,1,local_incentive,"1 state data center tax-exemption contract(s), e.g. Jumping Bison LLC ($3.2B expected, Dec 2024)",0,EPA air permits + atlas (approximate)
+18165,Vermillion County,IN,2204,0.8,1,local_incentive,"1 state data center tax-exemption contract(s), e.g. Terra Industry LLC ($42M expected, Aug 2026)",0,EPA air permits + atlas (approximate)
+38065,Oliver County,ND,2913,0.4,1,construction,"1 new EPA air permit record(s) for a data center since Nov 2025, e.g. 1 Aaa Windsor Test Site (Feb 2028)",0,EPA air permits + atlas (approximate)
+48393,Roberts County,TX,2980,0.4,1,dc_power,500 MW proposed by data center-linked developers (IP Meitner Wind),0,state records
+48173,Glasscock County,TX,3091,0.3,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Glasscock County TX-158 Data Center",0,state records

@@ -1,0 +1,16 @@
+{
+ "logs": {
+  "prediction_log_2026-11-30.csv": {
+   "as_of": "2026-11-30",
+   "window_end": "2028-11-30",
+   "frozen_on": "2026-12-04",
+   "sha256": "f2cce29b201f0cbc0611e2b0268e6fb1c8ed145035582056d3ebc12bba6e807a",
+   "inputs_sha256": {
+    "forecast": "b8233c4ff589e032622e4fbf056a6a5ad352f86357d4e6f6c306c0b9ec5b99d5",
+    "live_signals": "ed0e8cd0a62272f7828ddb003727cfe5c05f24202cc1b27b540278d50110457d",
+    "watch_list": "4af1a07ed56cba54b2d4b38327564e0b34c1e936264e68575e2eb9108dbe2250"
+   },
+   "counties": 3144
+  }
+ }
+}
