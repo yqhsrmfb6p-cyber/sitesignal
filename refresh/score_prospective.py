@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-project_root = Path.home() / "data-center-predictor"
+project_root = Path(__file__).resolve().parent.parent   # Step 173: was Path.home() / "data-center-predictor", which a fresh scheduled-run shell lacks
 processed = project_root / "data/processed"
 pdir = project_root / "data/prospective"
 TODAY = pd.Timestamp(date.today())

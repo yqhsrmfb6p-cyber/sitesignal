@@ -15,7 +15,9 @@ note it in the report, and continue. Never delete files. Crypto-mining sites are
 ---
 
 ## 0. Set up
-- Run date `D` = today (YYYY-MM-DD). Create `data/raw/monthly/D/`.
+- `D` = the data cut-off: the **last day of the previous month** (YYYY-MM-DD), not today. A run on 2027-01-05 uses
+  D = 2026-12-31. Steps 8 and 11 must use the same D, so a log frozen "as of D" holds only what was known on D
+  (Step 173). Create `data/raw/monthly/D/`. Records dated after D still go in this folder; they count from next month.
 - "Since last run" = after the newest `event_date` per source in
   `data/processed/live_events_monthly.csv` (if the file does not exist yet, use 2026-11-24).
 - County FIPS lookup: `data/processed/master_county_transmission.csv` (columns `state`, `county_name`, `county_fips`).
@@ -194,3 +196,17 @@ named, in a `data/raw/state_permits/` file like `wa_or_ia_records_step171.csv`.
   (city moratorium to 2026-11-24), Umatilla/Morrow/Hermiston news, The Dalles, Prineville.
 - **Iowa:** city building permits and development agreements reported by local press (Corridor Business Journal, Des Moines
   Register, Business Record); IEDA board summaries in the Legislative Services Agency fiscal updates (legis.iowa.gov).
+
+## 12. Commit and push (added Step 173, 2026-12-06)
+The project is a git repo with `origin` = https://github.com/yqhsrmfb6p-cyber/sitesignal (public). Large data stays out
+(see `.gitignore`); the refresh outputs that are tracked will show as changed.
+
+    cd $HOME/mnt/data-center-predictor && git add -A && git commit -m "Monthly refresh D"
+
+The Mac shell has no GitHub credentials, so it cannot push. Push it one of two ways:
+- **From the cloud session, if it can reach the repo:** add the repo with push access (add_repo,
+  yqhsrmfb6p-cyber/sitesignal), then on the Mac run `git bundle create .git/export/refresh.bundle main`, stage that
+  file into the cloud session, clone it there, add `origin`, and `git push origin main`. Delete `.git/export/` after.
+- **Otherwise:** tell the user to run `git push` from the project folder in Terminal.
+Never force-push. Check with `git ls-remote origin main` that GitHub matches the Mac's `git log -1`.
+

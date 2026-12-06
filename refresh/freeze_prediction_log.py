@@ -16,7 +16,7 @@ from pathlib import Path
 
 import pandas as pd
 
-project_root = Path.home() / "data-center-predictor"
+project_root = Path(__file__).resolve().parent.parent   # Step 173: was Path.home() / "data-center-predictor", which a fresh scheduled-run shell lacks
 processed = project_root / "data/processed"
 out_dir = project_root / "data/prospective"
 out_dir.mkdir(parents=True, exist_ok=True)
