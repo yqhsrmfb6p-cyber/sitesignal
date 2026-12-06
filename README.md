@@ -9,6 +9,10 @@ SiteSignal ranks all 3,144 U.S. counties using only free public data. It has two
 
 Full write-up: **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)**: the question, data, labels, model, where it fails, the watch list, the incentive tests and the prospective test.
 
+![SiteSignal dashboard: headline forecast and the "Where next" table, which combines the model's ranking with live signals](docs/dashboard-where-next.png)
+
+*The project dashboard (Dec 2026): headline forecast, and the "Where next" table combining the model's ranking with live public signals.*
+
 ## Results so far
 
 | Test | Held out | AUC |
