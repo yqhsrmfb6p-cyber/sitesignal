@@ -54,6 +54,7 @@ county_fips,county_name,state,rank,chance_pct,signal_count,signals,evidence,prio
 17093,Kendall County,IL,240,13.8,1,construction,"1 new EPA air permit record(s) for a data center since Dec 2025, e.g. Equinix Llc (Sep 2026)",1,EPA air permits + atlas (approximate)
 48035,Bosque County,TX,245,13.6,1,tax_registration,"3 Texas Comptroller data center registration(s), e.g. C1 Bosque II LLC",2,state records
 13313,Whitfield County,GA,259,12.6,1,construction,"2 data center construction record(s) in the last 12 months, e.g. Core Scientific-Dalton 4 Enterprise Drive",2,state records
+19113,Linn County,IA,261,12.4,1,construction,"1 new record(s) from the monthly refresh, e.g. CLOP LLC (Oppidan Connect) (Corridor Business Journal (Step 171), Jun 2026)",1,EPA air permits + atlas (approximate)
 27139,Scott County,MN,266,12.1,1,construction,"1 new EPA air permit record(s) for a data center since Dec 2025, e.g. Msp 4 (Oct 2026)",1,EPA air permits + atlas (approximate)
 48221,Hood County,TX,268,12.0,1,tax_registration,"1 Texas Comptroller data center registration(s), e.g. Spectrum Data Center",1,state records
 39023,Clark County,OH,271,11.9,1,local_incentive,"2 state incentive filing(s) for a data center, e.g. Crusoe Energy Systems ($444M expected, Dec 2025)",1,EPA air permits + atlas (approximate)

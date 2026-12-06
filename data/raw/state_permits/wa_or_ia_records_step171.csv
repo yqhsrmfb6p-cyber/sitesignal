@@ -1,0 +1,23 @@
+# Step 171 (2026-12-06): dated data center construction records for Washington, Oregon and Iowa, Dec 2025 - Nov 2026.
+# Why: EPA's inventory has 3 WA sites and 1 OR site, so these states had no live signals; OR state records stop Nov 2024.
+# A "construction record" here = an issued air permit for new or added generators, a building permit, a land-use application
+#   for a specific new data center, or a reported construction start. Announcements, land purchases and plans are not records.
+# EXCLUDED, by name:
+#   - CyrusOne Quincy WA, Ecology Approval Order 26AQ-E008 (2026-01-22): cuts generators from 42 to 22; not construction.
+#     https://ecology.wa.gov/getattachment/59e53690-a7af-4871-86bb-647383d38806/20260122CyrusOneNOCTSD.pdf
+#   - Sabey Intergate Columbia II Building E, East Wenatchee WA (Douglas): application dated 2025-12-12, Ecology proposed approval,
+#     comment period ended 2026-08-24; no final approval order found. Recheck monthly.
+#     https://ecology.wa.gov/events/aq/notice-of-construction-applications/sabey-comment-ends-8-24-26
+#   - Microsoft Malaga WA (Chelan): new campus, NOC approved 2024, amended Aug 2025; no record dated in the window.
+#   - STACK POR03 Hillsboro OR expansion (121 MW, announced Feb 2026): plan with a Q4 2027 completion target; no permit or start date found.
+#   - Amazon 1,300 acres in Morrow County OR (Mar 2026): land purchase. Percheron (Rowan, Morrow OR): planned, no dated filing found.
+#   - QTS Clinton IA (Clinton County): QTS says it is "exploring"; no dated filing found. LightEdge Boone IA: letter of intent only.
+#   - QTS Cedar Rapids IA (Linn): construction started Aug 2025, before the 12-month window.
+#   - Hillsboro OR Enterprise Zone applications (17, before 2026-06-06): business names redacted, so they can't be placed or named.
+state,county_name,county_fips,company,site,event_date,date_basis,event_type,source,url
+WA,Grant County,53025,Sabey Data Center Properties,Intergate Quincy Building E (13 added generators),2026-04-06,approval order date,expansion_permit,WA Ecology Approval Order 26AQ-E016,https://ecology.wa.gov/getattachment/af601a75-5bd5-410c-8a47-dcef65b517ca/20260406SabeyInterNOCTSD.pdf
+OR,Umatilla County,41059,Sabey Data Centers,SDC Umatilla new campus (120 MW planned),2026-07-15,construction under way at site event on this date,new_site_construction,East Oregonian via youroregonnews.com,https://youroregonnews.com/2026/07/15/714000-square-foot-data-center-construction-under-way-in-umatilla/
+OR,Washington County,41067,Stack Infrastructure,new data center project application (details not published in the source),2026-07-27,submitted hours before the Hillsboro moratorium vote on this date,land_use_application,DCD,https://www.datacenterdynamics.com/en/news/data-center-operators-sneak-in-pair-of-projects-hours-before-moratorium-enacted-in-hillsboro-oregon/
+OR,Washington County,41067,Aligned Data Centers,new data center project application (details not published in the source),2026-07-27,submitted hours before the Hillsboro moratorium vote on this date,land_use_application,DCD,https://www.datacenterdynamics.com/en/news/data-center-operators-sneak-in-pair-of-projects-hours-before-moratorium-enacted-in-hillsboro-oregon/
+OR,Washington County,41067,Digital Realty,new data center near Liberty High School,2026-07-27,submitted just before the moratorium took effect on this date,land_use_application,KATU,https://katu.com/newsletter-daily/new-data-center-in-hillsboro-could-be-200-feet-away-from-high-school-portland-oregon-tech-controversy-environment-politics-local-community
+IA,Linn County,19113,CLOP LLC (Oppidan Connect),1515 33rd Ave Cedar Rapids; 98695 sq ft; up to 10 MW,2026-06-22,building permit approval date,new_site_building_permit,Corridor Business Journal,https://corridorbusiness.com/?p=134207

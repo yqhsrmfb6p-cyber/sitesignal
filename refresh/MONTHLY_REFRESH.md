@@ -178,3 +178,19 @@ The script never overwrites a log and records its SHA-256 in `data/prospective/M
     python refresh/build_track_record.py
 
 It writes four files to `data/dashboard/` (`track_tests`, `track_prospective`, `track_outcomes`, `track_incentive_check`), reading the newest score file, `MANIFEST.json`, `outcomes_log.csv` and the Step 166 check. Upload the changed files to the dashboard and point the matching `datasets/track_*` entries at the new uploads, with a new `updated` time. `track_tests` changes only when a new outside test is run.
+
+## Washington, Oregon and Iowa checks (added Step 171, 2026-12-06)
+
+EPA barely covers WA (3 sites) and OR (1); Oregon's state records stop Nov 2024. Each month, add dated records to
+`data/raw/monthly/<run date>/*.csv` (same columns as other monthly files) and keep the full sourced row, with exclusions
+named, in a `data/raw/state_permits/` file like `wa_or_ia_records_step171.csv`.
+
+- **WA Ecology data center permits:** https://ecology.wa.gov/air-climate/air-quality/data-centers (Quincy, Moses Lake, Wenatchee,
+  East Wenatchee, Cle Elum). Count an issued approval order that adds generators or buildings; not a revision that only changes
+  conditions or cuts generators. Proposed approvals don't count until issued.
+  - **Recheck:** Sabey Intergate Columbia II Building E (East Wenatchee, Douglas); comment period ended 2026-08-24, no final order yet.
+  - Other WA counties are permitted by local clean air agencies (Puget Sound, Benton, Spokane, etc.); not covered yet.
+- **Oregon:** DEQ's pause runs to 2027-07-01, so look for local filings and reported starts: Hillsboro land-use applications
+  (city moratorium to 2026-11-24), Umatilla/Morrow/Hermiston news, The Dalles, Prineville.
+- **Iowa:** city building permits and development agreements reported by local press (Corridor Business Journal, Des Moines
+  Register, Business Record); IEDA board summaries in the Legislative Services Agency fiscal updates (legis.iowa.gov).

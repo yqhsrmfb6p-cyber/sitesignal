@@ -1,0 +1,7 @@
+state,county_name,county_fips,company,event_date,event_type,source,url
+WA,Grant County,53025,Sabey Data Center Properties,2026-04-06,expansion_permit,WA Ecology Approval Order 26AQ-E016 (Step 171),https://ecology.wa.gov/getattachment/af601a75-5bd5-410c-8a47-dcef65b517ca/20260406SabeyInterNOCTSD.pdf
+OR,Umatilla County,41059,Sabey Data Centers,2026-07-15,new_site_construction,East Oregonian via youroregonnews.com (Step 171),https://youroregonnews.com/2026/07/15/714000-square-foot-data-center-construction-under-way-in-umatilla/
+OR,Washington County,41067,Stack Infrastructure,2026-07-27,land_use_application,DCD (Step 171),https://www.datacenterdynamics.com/en/news/data-center-operators-sneak-in-pair-of-projects-hours-before-moratorium-enacted-in-hillsboro-oregon/
+OR,Washington County,41067,Aligned Data Centers,2026-07-27,land_use_application,DCD (Step 171),https://www.datacenterdynamics.com/en/news/data-center-operators-sneak-in-pair-of-projects-hours-before-moratorium-enacted-in-hillsboro-oregon/
+OR,Washington County,41067,Digital Realty,2026-07-27,land_use_application,KATU (Step 171),https://katu.com/newsletter-daily/new-data-center-in-hillsboro-could-be-200-feet-away-from-high-school-portland-oregon-tech-controversy-environment-politics-local-community
+IA,Linn County,19113,CLOP LLC (Oppidan Connect),2026-06-22,new_site_building_permit,Corridor Business Journal (Step 171),https://corridorbusiness.com/?p=134207
