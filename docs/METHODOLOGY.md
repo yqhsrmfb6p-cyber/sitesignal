@@ -1,6 +1,6 @@
 # SiteSignal — Methodology
 
-Code & Caviar Research Lab · as of Dec 6, 2026
+Code & Caviar Research Lab · as of Dec 13, 2026
 
 ## Summary
 
@@ -8,7 +8,7 @@ SiteSignal ranks all 3,144 U.S. counties by their chance of a new data center st
 
 - **The model** is a logistic regression on a few county features: population (size, density, growth, and people within 100 km), past and nearby data center sites, and high-voltage substations within 50 km. On data it never trained on, it scores an AUC of 0.83 in Texas and 0.91 across the 38 states with EPA permit records.
 - **Its blind spot** is rural and exurban megacampuses. Their share of new sites rose from about 1 in 10 (2013–16) to about 1 in 4 (2022–23), and county-level grid and land features did not fix it.
-- **The watch list** covers that gap with dated public signals: state and local incentive records, construction records, and power plants proposed for data centers. Today it holds 113 counties, 98 of them outside the model's top 100.
+- **The watch list** covers that gap with dated public signals: state and local incentive records, construction records, and power plants proposed for data centers. Today it holds 114 counties, 99 of them outside the model's top 100.
 - **The evidence for the watch list is suggestive, not proven.** In checked cases, 75% of state incentive records were followed by a new site within 24 months, and two of those sites ranked outside the model's state top 10. A fair head-to-head test needs complete outcomes, so predictions are now frozen and scored as their windows close (first final result: December 2029).
 
 What it can't do: predict a parcel, a company or a date, or see private deals before any public record exists.
@@ -36,7 +36,7 @@ Every input is public and free. Features describe the county; labels and signals
 | VA DEQ, GA EPD, OR DEQ air permits | Dated backup-generator permits for data centers | Labels in four states |
 | TX TDLR TABS, TX Comptroller | Building registrations; data center tax registrations; local incentive deals | Labels and signals in Texas |
 | EPA ICIS-Air | 605 data center air facilities in 43 states | Labels and signals elsewhere (approximate dates) |
-| State incentive records: IN IEDC, IL DCEO, OH Tax Credit Authority, WI WEDC, LA FastLane and LED | Dated data center tax-exemption deals by county | Signals; incentive backtest |
+| State incentive records: IN IEDC, IL DCEO, OH Tax Credit Authority, WI WEDC, LA FastLane and LED, IA IEDA | Dated data center tax-exemption deals by county | Signals; incentive backtest |
 
 State electricity prices from EIA (2025) feed the dashboard's energy cost simulator but are not in the model.
 
@@ -99,13 +99,13 @@ The rate in those rural counties rose about 8×, against about 3× elsewhere. Ru
 
 ## Signals and the watch list
 
-The watch list flags counties where a dated public record says a data center project is under way or being prepared, whatever the model's rank. As of 2026-12-06, 140 counties have a live signal and 113 are on the list; 98 of those rank below 100 nationally.
+The watch list flags counties where a dated public record says a data center project is under way or being prepared, whatever the model's rank. As of 2026-12-13, 141 counties have a live signal and 114 are on the list; 99 of those rank below 100 nationally.
 
 | Signal | Source | Counts for |
 | --- | --- | --- |
 | Construction | State permits and TX registrations (new site or expansion); elsewhere, new EPA air-permit records | 12 months |
 | Tax registration | Texas Comptroller data center lists | 12 months |
-| Local incentive | Texas Ch. 380/381 agreements and Ch. 312 abatements; state incentive records in IN, IL, OH, WI, LA | While the project is pending |
+| Local incentive | Texas Ch. 380/381 agreements and Ch. 312 abatements; state incentive records in IN, IL, OH, WI, LA, IA | While the project is pending |
 | Data-center-linked power | EIA-860 proposed plants by data center developers, 50 MW+ in the county | While proposed |
 | Large gas plant | EIA-860 proposed independent-producer gas plants, 300 MW+ | While proposed |
 
