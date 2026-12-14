@@ -208,6 +208,11 @@ named, in a `data/raw/state_permits/` file like `wa_or_ia_records_step171.csv`.
   (https://pscleanair.gov public notices), and Ecology's data center General Order coverage list once it is published.
 
 ## 12. Commit and push (added Step 173, 2026-12-06)
+**Before any git command:** git deletes its own lock files, and a fresh session can't delete files in the connected folder.
+Call `device_request_delete_permission` for the `data-center-predictor` folder first. If it is declined, run git anyway, then
+move any leftover `.git/*.lock` (and `.git/objects/maintenance.lock`) to `.git/stale-<name>` so the next git command works,
+and tell the user. Never touch a lock while a git command is still running.
+
 The project is a git repo with `origin` = https://github.com/yqhsrmfb6p-cyber/sitesignal (public). Large data stays out
 (see `.gitignore`); the refresh outputs that are tracked will show as changed.
 
