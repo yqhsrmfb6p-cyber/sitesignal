@@ -30,7 +30,8 @@ files = [("IN", sdir / "in_iedc_data_center_contracts.csv"),
          ("OH", sdir / "oh_statewide_agreement_sites.csv"),       # Step 159b: sites under the Amazon/Meta/Google statewide deals
          ("WI", sdir / "wi_wedc_data_center_certifications.csv"),  # Step 162: WEDC data center sales tax certifications
          ("LA", sdir / "la_fastlane_data_center_notifications.csv"),  # Step 163: LED FastLane advance notifications
-         ("LA", sdir / "la_led_data_center_exemption_announcements.csv")]  # Step 164: LED releases naming the Act 730 data center exemption
+         ("LA", sdir / "la_led_data_center_exemption_announcements.csv"),  # Step 164: LED releases naming the Act 730 data center exemption
+         ("IA", sdir / "ia_ieda_data_center_approvals.csv")]  # Step 174: IEDA HQJ approvals of local data center tax exemptions
 parts = []
 for st, p in files:
     if p.exists():

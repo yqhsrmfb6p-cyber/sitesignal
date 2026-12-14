@@ -6,8 +6,8 @@ contract_date,state,county,county_fips,recipient,city,contract_status,expected_i
 2015-11-09,LA,Caddo,22017,"EATELCORP, LLC (Venyu data center, Selber Bros. Building)",Shreveport,Project Closed,15500000.0,no air permit yet,,,327,8.3,False
 2017-07-31,OH,Licking,39089,Meta (Sidecat) - New Albany campus,New Albany,statewide TCA agreement date (site announced 2017),750000000.0,came BEFORE the air permit,2020-08-28,37.0,19,88.6,False
 2018-06-25,OH,Franklin,39049,AEP,Columbus,TCA approved,109498122.0,came BEFORE the air permit,2024-04-19,69.9,10,96.2,False
-2018-12-10,OH,Licking,39089,Google (Montauk) - New Albany campus,New Albany,statewide TCA agreement date (groundbreaking 2019),600000000.0,came BEFORE the air permit,2020-08-28,20.6,19,88.6,False
 2018-12-10,OH,Cuyahoga,39035,Progressive Insurance,,TCA approved,100000000.0,no air permit yet,,,113,34.6,False
+2018-12-10,OH,Licking,39089,Google (Montauk) - New Albany campus,New Albany,statewide TCA agreement date (groundbreaking 2019),600000000.0,came BEFORE the air permit,2020-08-28,20.6,19,88.6,False
 2019-04-17,IN,Lake,18089,"DX Hammond Opco, LLC",Indianapolis,Post Term Reporting Period,47505944.56,came BEFORE the air permit,2026-11-23,91.3,136,26.1,False
 2020-07-01,IL,Cook,17031,"Digital Realty Trust, LP",Franklin Park,Certified (year only),404482346.0,came BEFORE the air permit,2020-09-29,3.0,2,99.6,False
 2020-07-01,IL,Cook,17031,STACK Infrastructure,Elk Grove Village,Certified (year only),250000000.0,came BEFORE the air permit,2020-09-29,3.0,2,99.6,False
@@ -21,11 +21,11 @@ contract_date,state,county,county_fips,recipient,city,contract_status,expected_i
 2021-07-01,IL,Cook,17031,Aligned Data Centers,Northlake,Certified (year only),252500000.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
 2021-07-01,IL,Cook,17031,"SDC CHI I, LLC",Elk Grove Village,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
 2021-07-01,IL,Cook,17031,"Digital Realty Trust, LP",Elk Grove Village,Certified (year only),280608349.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
-2021-07-01,IL,Cook,17031,Microsoft Corporation,Hoffman Estates,Certified (year only),275000000.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
+2021-07-01,OH,Franklin,39049,Google - Columbus (Hartman Farm) campus,Columbus,land purchase announced 2021 (year precision); build announced 2023-05-03,,came BEFORE the air permit,2024-04-19,33.7,10,96.2,False
 2021-07-01,IL,DeKalb,17037,Goldframe LLC,DeKalb,Certified (year only),800000000.0,no air permit yet,,,166,21.8,False
 2021-07-01,IL,Cook,17031,Quality Technology Service (QTS),Chicago,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
-2021-07-01,OH,Franklin,39049,Google - Columbus (Hartman Farm) campus,Columbus,land purchase announced 2021 (year precision); build announced 2023-05-03,,came BEFORE the air permit,2024-04-19,33.7,10,96.2,False
 2021-07-01,IL,Cook,17031,Microsoft Corporation,Northlake,Certified (year only),388134927.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
+2021-07-01,IL,Cook,17031,Microsoft Corporation,Hoffman Estates,Certified (year only),275000000.0,came BEFORE the air permit,2024-07-31,37.0,2,99.6,False
 2021-08-23,OH,Monroe,39111,Ohio River Partners,,TCA approved,120000000.0,no air permit yet,,,2964,0.4,False
 2022-07-01,IL,DuPage,17043,CyrusOne (C1 Chicago),Aurora,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,25.0,15,94.1,False
 2022-07-01,IL,Cook,17031,"SDC CHI II Busse, LLC",Elk Grove Village,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,25.0,2,99.6,False
@@ -43,13 +43,15 @@ contract_date,state,county,county_fips,recipient,city,contract_status,expected_i
 2023-12-11,OH,Licking,39089,"Quality Technology Services, LLC",,TCA approved,1544000000.0,came BEFORE the air permit,2025-05-23,17.4,19,88.6,False
 2023-12-11,IN,Clark,18019,Blocke LLC,Jeffersonville,Executed,3200000000.0,no air permit yet,,,1064,2.0,True
 2024-01-26,IN,Allen,18003,Hatchworks LLC,Ft. Wayne,Executed,830000000.0,came BEFORE the air permit,2026-11-23,33.9,290,10.3,False
+2024-03-22,IA,Linn,19113,Google (Cedar Rapids data center),Cedar Rapids,Approved,576000000.0,came BEFORE the air permit,2024-06-14,2.8,261,12.4,False
 2024-04-01,OH,Licking,39089,CyrusOne,,TCA approved,285000000.0,came BEFORE the air permit,2025-05-23,13.7,19,88.6,False
+2024-05-17,IA,Scott,19163,"Vemerald LLC (Meta, Davenport data center)",Davenport,Approved,800000000.0,no air permit yet,,,285,10.6,True
 2024-06-24,OH,Licking,39089,Vantage,,TCA approved,2285000000.0,came BEFORE the air permit,2025-05-23,11.0,19,88.6,False
-2024-07-01,IL,Cook,17031,"Iron Mountain Data Centers, LLC",Des Plaines,Certified (year only),320000000.0,came BEFORE the air permit,2024-07-31,1.0,2,99.6,False
 2024-07-01,IL,Kendall,17093,C1 Yorkville LLC,Yorkville,Certified (year only),250000000.0,came BEFORE the air permit,2026-09-23,26.8,240,13.8,False
 2024-07-01,IL,DuPage,17043,C1 Chicago 1 LLC - C1 Chicago 2 LLC,Wood Dale,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,1.0,15,94.1,False
 2024-07-01,IL,DuPage,17043,C1 Chicago Aurora III LLC,Aurora,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,1.0,15,94.1,False
 2024-07-01,IL,Cook,17031,"T5@Chicago III, LP",Northlake,Certified (year only),252000000.0,came BEFORE the air permit,2024-07-31,1.0,2,99.6,False
+2024-07-01,IL,Cook,17031,"Iron Mountain Data Centers, LLC",Des Plaines,Certified (year only),320000000.0,came BEFORE the air permit,2024-07-31,1.0,2,99.6,False
 2024-07-01,IL,Cook,17031,Equinix LLC,Elk Grove Village,Certified (year only),250000000.0,came BEFORE the air permit,2024-07-31,1.0,2,99.6,False
 2024-07-23,WI,Racine,55101,Microsoft Corporation,Mount Pleasant,Active,,no air permit yet,,,144,24.9,False
 2024-09-24,WI,Dane,55025,"Epic Hosting, LLC",Verona,Active,,no air permit yet,,,145,24.8,False
@@ -65,16 +67,16 @@ contract_date,state,county,county_fips,recipient,city,contract_status,expected_i
 2025-04-09,OH,Wood,39173,Meta - Bowling Green Data Center,Middleton Township,announced (JobsOhio 2025-04-09),800000000.0,no air permit yet,,,321,8.7,True
 2025-05-30,LA,West Feliciana,22125,Hut 8 DC Corp (River Bend Data Center Campus),St. Francisville,Contract Active,10000000000.0,no air permit yet,,,2483,0.7,True
 2025-06-27,LA,Richland,22083,Meta (RPL Richland Parish Data Center),,Project In Review,10000000000.0,no air permit yet,,,730,3.0,True
-2025-07-01,IL,Cook,17031,"Oracle America, Inc.",Elk Grove Village,Certified (year only),555000000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
+2025-07-01,IL,Cook,17031,"EdgeConnex, Inc.",Elk Grove Village,Certified (year only),501238000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
+2025-07-01,IL,Cook,17031,"SDC CHI III, LLC",Elk Grove Village,Certified (year only),450000000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
+2025-07-01,IL,DuPage,17043,4513 Western Avenue LLC (CenterSquare ORD4),Lisle,Certified (year only),258374703.0,came BEFORE the air permit,2025-09-29,3.0,15,94.1,True
 2025-07-01,IL,Cook,17031,HydraVault LLC,Chicago,Certified (year only),270000000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
 2025-07-01,IL,Lake,17097,"T5@Chicago IV, LP",Grayslake,Certified (year only),250000000.0,no air permit yet,,,142,25.1,True
-2025-07-01,IL,DuPage,17043,4513 Western Avenue LLC (CenterSquare ORD4),Lisle,Certified (year only),258374703.0,came BEFORE the air permit,2025-09-29,3.0,15,94.1,True
+2025-07-01,IL,Cook,17031,"Oracle America, Inc.",Elk Grove Village,Certified (year only),555000000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
 2025-07-01,IL,Cook,17031,2425 Busse Road LLC (CenterSquare ORD2),Elk Grove Village,Certified (year only),274152813.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
-2025-07-01,IL,Cook,17031,"SDC CHI III, LLC",Elk Grove Village,Certified (year only),450000000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
-2025-07-01,IL,Cook,17031,"EdgeConnex, Inc.",Elk Grove Village,Certified (year only),501238000.0,came BEFORE the air permit,2025-09-29,3.0,2,99.6,True
 2025-10-08,OH,Fairfield,39045,Vantage,Millersport,TCA approved,4200000000.0,air permit already on file,,,197,18.3,True
-2025-10-27,OH,Licking,39089,EdgeConnex,New Albany,TCA approved,1000000000.0,came BEFORE the air permit,2026-06-24,7.9,19,88.6,True
 2025-10-27,OH,Clark,39023,Constant Company (Vultr / 5C),Springfield,TCA approved,901311378.0,came BEFORE the air permit,2025-12-05,1.3,271,11.9,True
+2025-10-27,OH,Licking,39089,EdgeConnex,New Albany,TCA approved,1000000000.0,came BEFORE the air permit,2026-06-24,7.9,19,88.6,True
 2025-10-31,WI,Ozaukee,55089,Oracle America Cloud Services LLC,Port Washington,Active,,no air permit yet,,,1069,2.0,True
 2025-11-06,IN,Morgan,18109,Woodland Caribou LLC,Monrovia,Executed,1000000000.0,came BEFORE the air permit,2026-05-21,6.4,252,13.0,True
 2025-11-06,IN,La Porte,18091,Lavender Fields Holdings LLC,Michigan City,Executed,831960985.0,came BEFORE the air permit,2026-11-23,12.6,258,12.6,True
@@ -82,14 +84,14 @@ contract_date,state,county,county_fips,recipient,city,contract_status,expected_i
 2025-12-15,OH,Clark,39023,Crusoe Energy Systems,Springfield,TCA approved,444500000.0,air permit already on file,,,271,11.9,True
 2025-12-17,LA,West Feliciana,22125,Hut 8 (River Bend AI campus),St. Francisville,Act 730 rebate named,10000000000.0,no air permit yet,,,2483,0.7,True
 2026-02-15,OH,Adams,39001,Amazon - Sprigg Township campus (Buck Canyon),Manchester,US Army Corps site-work approval Feb 2026 (month precision; Baxtel),10000000000.0,no air permit yet,,,1943,1.0,True
-2026-02-23,LA,Caddo,22017,Amazon / STACK (State Line Rd campus near Blanchard; part of $12B two-campus package),Blanchard,Expected to participate in Data Center Sales Tax Exemption,,no air permit yet,,,327,8.3,True
 2026-02-23,LA,Bossier,22015,Amazon / STACK (Hwy 3 campus north of Benton; part of $12B two-campus package),Benton,Expected to participate in Data Center Sales Tax Exemption,,no air permit yet,,,751,2.9,True
+2026-02-23,LA,Caddo,22017,Amazon / STACK (State Line Rd campus near Blanchard; part of $12B two-campus package),Blanchard,Expected to participate in Data Center Sales Tax Exemption,,no air permit yet,,,327,8.3,True
 2026-03-02,OH,Summit,39153,Ark Data,Akron,TCA approved,136050000.0,air permit already on file,,,238,13.9,True
 2026-04-15,OH,Stark,39151,Amazon - Perry Township campus (Panattoni),Canton,Amazon named as end user Apr 2026 (month precision; Baxtel citing Canton Repository),,came BEFORE the air permit,2026-11-17,7.1,263,12.2,True
 2026-05-20,IN,Lake,18089,"Amazon Data Services, Inc.",Hobart,Executed,1250000000.0,came BEFORE the air permit,2026-11-23,6.2,136,26.1,True
 2026-05-26,LA,Rapides,22079,Applied Digital (Delta Forge 1 AI campus),Boyce,Qualified for Act 730 exemption,3600000000.0,no air permit yet,,,840,2.6,True
-2026-06-01,OH,Delaware,39041,Cologix,,TCA approved,583500000.0,air permit already on file,,,159,22.3,True
 2026-06-01,OH,Licking,39089,Cologix,Johnstown,TCA approved,583500000.0,came BEFORE the air permit,2026-06-24,0.8,19,88.6,True
+2026-06-01,OH,Delaware,39041,Cologix,,TCA approved,583500000.0,air permit already on file,,,159,22.3,True
 2026-07-09,OH,Butler,39017,Amazon (Prologis) - Trenton campus,Trenton,local abatement approval reported 2026-07-09 (SAVRN),,no air permit yet,,,213,16.0,True
 2026-08-04,OH,Shelby,39149,Amazon - Project Galaxy,Sidney,site demolition began 2026-08-04 (SAVRN); CRA 30 yrs,3000000000.0,no air permit yet,,,1389,1.5,True
 2026-08-18,IN,Vermillion,18165,Terra Industry LLC,Hillsdale,Executed,41850000.0,no air permit yet,,,2230,0.8,True

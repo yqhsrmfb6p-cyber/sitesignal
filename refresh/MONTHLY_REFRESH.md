@@ -197,6 +197,16 @@ named, in a `data/raw/state_permits/` file like `wa_or_ia_records_step171.csv`.
 - **Iowa:** city building permits and development agreements reported by local press (Corridor Business Journal, Des Moines
   Register, Business Record); IEDA board summaries in the Legislative Services Agency fiscal updates (legis.iowa.gov).
 
+## Step 174 findings for the Washington, Oregon and Iowa checks (2026-12-13)
+- **Iowa:** IEDA board approvals of local data center tax exemptions are in `data/raw/state_incentives/ia_ieda_data_center_approvals.csv`
+  (read by `state_incentive_contracts.py`). The High Quality Jobs program made its final awards in fiscal 2026, so no new IEDA
+  rows are expected; keep checking city development agreements and building permits as construction records instead.
+- **Oregon:** on 2026-10-09 the governor directed DEQ to pause air and water permits for new or expanded data centers until
+  2027-07-01. Expect no DEQ permits until then; record local land-use and building filings and reported starts.
+- **Washington, local agencies:** Puget Sound Clean Air Agency (King, Kitsap, Pierce, Snohomish), Benton, Spokane and the other
+  local agencies were checked; no data center approval orders were found for 2025-2026. Re-check Puget Sound monthly
+  (https://pscleanair.gov public notices), and Ecology's data center General Order coverage list once it is published.
+
 ## 12. Commit and push (added Step 173, 2026-12-06)
 The project is a git repo with `origin` = https://github.com/yqhsrmfb6p-cyber/sitesignal (public). Large data stays out
 (see `.gitignore`); the refresh outputs that are tracked will show as changed.

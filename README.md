@@ -53,7 +53,7 @@ All of these are public and free:
 - **Existing sites:** IM3 Data Center Atlas.
 - **Power:** EIA-860 (2013–2025) and HIFLD transmission lines and substations.
 - **Labels:** state air permits (VA DEQ, GA EPD, OR DEQ), Texas TDLR TABS and the Texas Comptroller, and EPA ICIS-Air for the other states.
-- **Incentives:** Texas Ch. 380/381 agreements and Ch. 312 abatements, Indiana IEDC, Illinois DCEO, the Ohio Tax Credit Authority, Wisconsin WEDC, and Louisiana FastLane and LED.
+- **Incentives:** Texas Ch. 380/381 agreements and Ch. 312 abatements, Indiana IEDC, Illinois DCEO, the Ohio Tax Credit Authority, Wisconsin WEDC, Louisiana FastLane and LED, and Iowa IEDA board approvals.
 - **Washington, Oregon, Iowa (signals only):** WA Ecology data center approval orders, local filings and reported construction starts, added by hand each month (Step 171).
 - **Electricity prices:** EIA Electric Power Annual, average retail price by state and sector (data for 2025).
 

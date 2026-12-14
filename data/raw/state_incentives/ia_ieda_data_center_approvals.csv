@@ -1,0 +1,12 @@
+# Iowa Economic Development Authority (IEDA) board approvals of local property tax exemptions for data centers,
+# through the High Quality Jobs (HQJ) program (Step 174, read 2026-12-13). contract_date = IEDA board vote.
+# HQJ made its final awards in state fiscal year 2026 (https://opportunityiowa.gov/2027-9-round-appendices/appendix-i-high-quality-jobs),
+# so this list will not grow. Iowa's data center sales and property tax exemptions are claimed through Revenue and assessors, not published per project.
+# EXCLUDED, by name:
+#   - QTS Cedar Rapids I LLC (Linn): Cedar Rapids city development agreement ($750M, 70% TIF rebate over 20 years), reported by the
+#     Gazette 2025-01-29 (https://www.thegazette.com/?p=392828); a city-only agreement with no IEDA approval found, and the vote date is not
+#     stated. This file holds state approvals only. Linn already has a live signal.
+#   - Meta / Siculus LLC, Altoona (Polk): IEDA HQJ approval May 2019 (Business Record, https://businessrecord.com/?p=411350); outside the 36-month window and an existing campus.
+state,project_id,recipient,city,county,contract_date,contract_status,expected_investment_usd,actual_investment_usd,expected_new_jobs,source
+IA,,Google (Cedar Rapids data center),Cedar Rapids,Linn,2024-03-22,Approved,576000000,,31,IEDA board vote; Business Record https://www.businessrecord.com/ieda-approves-56m-local-tax-break-for-googles-576m-cedar-rapids-data-center/ ; Corridor Business Journal https://corridorbusiness.com/data-centers-bringing-big-numbers-to-iowa/
+IA,,"Vemerald LLC (Meta, Davenport data center)",Davenport,Scott,2024-05-17,Approved,800000000,,35,IEDA press release https://opportunityiowa.gov/press-release/2024-05-17/ieda-board-approves-assistance-established-company-two-startups-iowa
